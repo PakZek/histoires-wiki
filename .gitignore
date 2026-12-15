@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Android
+app/.gradle/
+app/build/
+app/local.properties
+*.apk
+*.keystore
+*.jks
