@@ -8,6 +8,20 @@ lues en cartes verticales dans une app Android.
 - `app/` : application Android (Kotlin + Jetpack Compose) — à venir.
 - `PLAN.md` : plan d'implémentation.
 
+## Collecter les articles (sur ton PC)
+
+Wikimedia limite les IP de cloud partagées : lance la collecte depuis ta machine.
+
+```bash
+pip install -r pipeline/requirements.txt
+python pipeline/fetch_articles.py --nombre 25 --graine 1   # tirage parmi AdQ + BA
+python pipeline/fetch_articles.py --titres "Tour Eiffel"   # articles précis
+```
+
+Chaque article retenu est figé dans `pipeline/sources/<id>.json` (texte nettoyé,
+révision, images Commons sous licence autorisée). Le script est idempotent : il saute
+les sources déjà présentes (sauf `--forcer`) et respecte une pause d'1 s entre requêtes.
+
 ## Valider le contenu
 
 ```bash

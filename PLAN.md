@@ -1,6 +1,6 @@
 # Plan d'implémentation — App « Histoires Wikipédia »
 
-> Statut : design validé. Étape 2 faite (schéma + `validate.py` + tests + CI contenu).
+> Statut : design validé. Étapes 2 et 3a faites (schéma, `validate.py`, `fetch_articles.py`, 55 tests, CI contenu).
 > Niveaux de confiance : [Certain] vérifié · [Likely] inférence forte · [Guessing] à vérifier.
 
 ## 0. Décisions figées (rappel)
@@ -137,7 +137,7 @@ lecture OK en mode avion après téléchargement.
 
 1. Créer le dépôt GitHub + arborescence. *(arborescence faite ; création du dépôt GitHub à faire par toi)*
 2. ~~Écrire `story.schema.json` + `validate.py` (+ tests).~~ Fait.
-3. Écrire `fetch_articles.py`, le lancer **sur ton PC** pour 25 articles.
+3. ~~Écrire `fetch_articles.py`~~ (fait, testé sur réponses simulées) → le lancer **sur ton PC** pour 25 articles.
 4. Rédiger `generate.md` / `verify.md`, générer 3 histoires, ajuster, puis les 17 autres.
 5. Valider, relire 4, publier `content/`.
 6. Squelette app : sync + Room + accueil.
