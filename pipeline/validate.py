@@ -7,7 +7,7 @@ Bloque toute histoire qui ne respecte pas le contrat :
 - chaque `extrait_source` est une citation exacte du texte source figé ;
 - la révision Wikipédia correspond à celle de la source ;
 - les images ont une licence autorisée, un auteur, et sont référencées correctement ;
-- content/index.json est cohérent avec les fichiers d'histoires.
+- content/index.json liste exactement les histoires vérifiées (rapport publiable ou corrigée).
 
 Usage :
     python pipeline/validate.py                 # toutes les histoires + index
@@ -32,6 +32,8 @@ SCHEMA_PATH = RACINE / "pipeline" / "schema" / "story.schema.json"
 DOSSIER_HISTOIRES = RACINE / "content" / "stories"
 DOSSIER_SOURCES = RACINE / "pipeline" / "sources"
 INDEX_PATH = RACINE / "content" / "index.json"
+DOSSIER_RAPPORTS = RACINE / "pipeline" / "rapports"
+VERDICTS_PUBLIABLES = {"publiable", "corrigee"}
 
 # Bornes dures. La cible donnée au générateur est plus étroite (50-70 mots, ~18 cartes).
 MIN_CARTES = 15
@@ -150,8 +152,27 @@ def valider_histoire(
     return erreurs
 
 
-def valider_index(index: dict, histoires: dict[str, dict]) -> list[str]:
-    """Vérifie que content/index.json liste exactement les histoires présentes, sans divergence."""
+def est_verifiee(histoire: dict, rapport: dict | None) -> bool:
+    """Une histoire est publiable si son rapport de vérification l'accepte pour la même révision."""
+    return (
+        rapport is not None
+        and rapport.get("verdict") in VERDICTS_PUBLIABLES
+        and rapport.get("revision_wiki") == histoire.get("revision_wiki")
+    )
+
+
+def charger_rapports(dossier: Path = DOSSIER_RAPPORTS) -> dict[str, dict]:
+    if not dossier.exists():
+        return {}
+    return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(dossier.glob("*.json"))}
+
+
+def valider_index(index: dict, histoires: dict[str, dict], rapports: dict[str, dict]) -> list[str]:
+    """Vérifie que content/index.json liste exactement les histoires vérifiées, sans divergence.
+
+    Une histoire présente dans content/stories mais pas encore vérifiée n'est pas une erreur :
+    elle attend sa relecture et ne doit simplement pas être dans l'index.
+    """
     erreurs: list[str] = []
     if not isinstance(index.get("version"), int) or index["version"] < 0:
         erreurs.append("index : « version » doit être un entier ≥ 0")
@@ -159,6 +180,7 @@ def valider_index(index: dict, histoires: dict[str, dict]) -> list[str]:
     if not isinstance(entrees, list):
         return erreurs + ["index : « histoires » doit être une liste"]
 
+    verifiees = {id_ for id_, h in histoires.items() if est_verifiee(h, rapports.get(id_))}
     vus: set[str] = set()
     for entree in entrees:
         id_ = entree.get("id")
@@ -169,12 +191,14 @@ def valider_index(index: dict, histoires: dict[str, dict]) -> list[str]:
         if histoire is None:
             erreurs.append(f"index : « {id_} » listé mais fichier absent")
             continue
+        if id_ not in verifiees:
+            erreurs.append(f"index : « {id_} » listé sans rapport de vérification publiable")
         for champ in ("titre", "theme"):
             if entree.get(champ) != histoire.get(champ):
                 erreurs.append(f"index : « {id_} » : {champ} différent du fichier d'histoire")
 
-    for id_ in sorted(set(histoires) - vus):
-        erreurs.append(f"index : « {id_} » présent dans content/stories mais absent de l'index")
+    for id_ in sorted(verifiees - vus):
+        erreurs.append(f"index : « {id_} » vérifiée mais absente de l'index (lancer build_index.py)")
     return erreurs
 
 
@@ -219,7 +243,9 @@ def main(argv: list[str] | None = None) -> int:
 
     if tout_valider:
         if INDEX_PATH.exists():
-            erreurs_index = valider_index(json.loads(INDEX_PATH.read_text(encoding="utf-8")), histoires)
+            erreurs_index = valider_index(
+                json.loads(INDEX_PATH.read_text(encoding="utf-8")), histoires, charger_rapports()
+            )
         else:
             erreurs_index = ["index : content/index.json absent"]
         for e in erreurs_index:

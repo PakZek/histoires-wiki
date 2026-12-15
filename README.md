@@ -22,6 +22,18 @@ Chaque article retenu est figé dans `pipeline/sources/<id>.json` (texte nettoy�
 révision, images Commons sous licence autorisée). Le script est idempotent : il saute
 les sources déjà présentes (sauf `--forcer`) et respecte une pause d'1 s entre requêtes.
 
+## Générer, vérifier, publier
+
+Dans Claude Code, à la racine du dépôt :
+
+1. **Générer** : « Suis `pipeline/prompts/generate.md` pour les sources `<id1>`, `<id2>`… »
+   → `content/stories/<id>.json`, validé mécaniquement.
+2. **Vérifier**, dans une **nouvelle session** : « Suis `pipeline/prompts/verify.md` pour
+   `<id1>`, `<id2>`… » → corrections + `pipeline/rapports/<id>.json` (verdict).
+3. **Relire** toi-même au moins une histoire sur cinq.
+4. **Publier** : `python pipeline/build_index.py`, puis commit et push. Seules les histoires
+   au verdict `publiable` ou `corrigee` entrent dans `content/index.json`, donc dans l'app.
+
 ## Valider le contenu
 
 ```bash

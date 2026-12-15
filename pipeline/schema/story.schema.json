@@ -23,7 +23,19 @@
       "description": "Identifiant en kebab-case, identique au nom du fichier."
     },
     "titre": { "type": "string", "minLength": 3, "maxLength": 120 },
-    "theme": { "type": "string", "minLength": 2, "maxLength": 40 },
+    "theme": {
+      "enum": [
+        "Histoire",
+        "Sciences",
+        "Nature",
+        "Arts et culture",
+        "Architecture",
+        "Géographie",
+        "Techniques",
+        "Société",
+        "Sport"
+      ]
+    },
     "url_source": {
       "type": "string",
       "pattern": "^https://fr\\.wikipedia\\.org/wiki/[^\\s]+$"

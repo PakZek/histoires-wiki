@@ -162,30 +162,59 @@ def test_image_hors_upload_wikimedia_rejetee(histoire, source, validateur):
 
 # --- index ---------------------------------------------------------------
 
+RAPPORT_OK = {"verdict": "corrigee", "revision_wiki": REVISION}
+
+
+def entree(histoire, **surcharges):
+    return {"id": "tour-eiffel", "titre": histoire["titre"], "theme": histoire["theme"], **surcharges}
+
 
 def test_index_coherent(histoire):
-    index = {"version": 1, "histoires": [{"id": "tour-eiffel", "titre": histoire["titre"], "theme": "Architecture"}]}
-    assert validate.valider_index(index, {"tour-eiffel": histoire}) == []
+    index = {"version": 1, "histoires": [entree(histoire)]}
+    assert validate.valider_index(index, {"tour-eiffel": histoire}, {"tour-eiffel": RAPPORT_OK}) == []
 
 
-def test_index_histoire_manquante(histoire):
+def test_index_histoire_verifiee_manquante(histoire):
     index = {"version": 1, "histoires": []}
-    assert any("absent de l'index" in e for e in validate.valider_index(index, {"tour-eiffel": histoire}))
+    erreurs = validate.valider_index(index, {"tour-eiffel": histoire}, {"tour-eiffel": RAPPORT_OK})
+    assert any("absente de l'index" in e for e in erreurs)
+
+
+def test_index_histoire_non_verifiee_hors_index_toleree(histoire):
+    index = {"version": 1, "histoires": []}
+    assert validate.valider_index(index, {"tour-eiffel": histoire}, {}) == []
+
+
+@pytest.mark.parametrize(
+    "rapport",
+    [None, {"verdict": "rejetee", "revision_wiki": REVISION}, {"verdict": "publiable", "revision_wiki": REVISION + 1}],
+)
+def test_index_refuse_histoire_sans_rapport_publiable(histoire, rapport):
+    index = {"version": 1, "histoires": [entree(histoire)]}
+    rapports = {"tour-eiffel": rapport} if rapport else {}
+    erreurs = validate.valider_index(index, {"tour-eiffel": histoire}, rapports)
+    assert any("sans rapport de vérification publiable" in e for e in erreurs)
 
 
 def test_index_fichier_manquant():
-    index = {"version": 1, "histoires": [{"id": "fantome", "titre": "x", "theme": "y"}]}
-    assert any("fichier absent" in e for e in validate.valider_index(index, {}))
+    index = {"version": 1, "histoires": [{"id": "fantome", "titre": "x", "theme": "Histoire"}]}
+    assert any("fichier absent" in e for e in validate.valider_index(index, {}, {}))
 
 
 def test_index_titre_divergent(histoire):
-    index = {"version": 1, "histoires": [{"id": "tour-eiffel", "titre": "Autre", "theme": "Architecture"}]}
-    assert any("titre" in e for e in validate.valider_index(index, {"tour-eiffel": histoire}))
+    index = {"version": 1, "histoires": [entree(histoire, titre="Autre")]}
+    erreurs = validate.valider_index(index, {"tour-eiffel": histoire}, {"tour-eiffel": RAPPORT_OK})
+    assert any("titre" in e for e in erreurs)
 
 
 def test_index_vide_initial_valide():
     chemin = validate.INDEX_PATH
-    assert validate.valider_index(json.loads(chemin.read_text(encoding="utf-8")), {}) == []
+    assert validate.valider_index(json.loads(chemin.read_text(encoding="utf-8")), {}, {}) == []
+
+
+def test_theme_hors_liste_rejete(histoire, source, validateur):
+    histoire["theme"] = "Divers"
+    assert any("theme" in e for e in erreurs(histoire, source, validateur))
 
 
 # --- CLI -----------------------------------------------------------------

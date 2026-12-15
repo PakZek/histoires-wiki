@@ -1,6 +1,6 @@
 # Plan d'implémentation — App « Histoires Wikipédia »
 
-> Statut : design validé. Étapes 2 et 3a faites (schéma, `validate.py`, `fetch_articles.py`, 55 tests, CI contenu).
+> Statut : design validé. Étapes 2, 3a et 4a faites (schéma, `validate.py`, `fetch_articles.py`, prompts, `build_index.py`, 65 tests, CI).
 > Niveaux de confiance : [Certain] vérifié · [Likely] inférence forte · [Guessing] à vérifier.
 
 ## 0. Décisions figées (rappel)
@@ -95,7 +95,7 @@ histoires-wiki/
    - Sémantique (prompt `verify.md`, 2e session Claude) : pour chaque carte, « l'extrait
      soutient-il l'affirmation ? » → OK / reformuler / supprimer.
    - Humaine : tu lis 4 histoires sur 20.
-5. **Publication** : régénérer `index.json`, commit, push.
+5. **Publication** : `build_index.py` (n'indexe que les histoires au rapport `publiable`/`corrigee`), commit, push.
 
 *Fini quand* : 20 histoires passent `validate.py`, 4 relues sans erreur factuelle.
 
@@ -138,7 +138,7 @@ lecture OK en mode avion après téléchargement.
 1. Créer le dépôt GitHub + arborescence. *(arborescence faite ; création du dépôt GitHub à faire par toi)*
 2. ~~Écrire `story.schema.json` + `validate.py` (+ tests).~~ Fait.
 3. ~~Écrire `fetch_articles.py`~~ (fait, testé sur réponses simulées) → le lancer **sur ton PC** pour 25 articles.
-4. Rédiger `generate.md` / `verify.md`, générer 3 histoires, ajuster, puis les 17 autres.
+4. ~~Rédiger `generate.md` / `verify.md`~~ (fait, + `build_index.py`) → générer 3 histoires, ajuster, puis les 17 autres.
 5. Valider, relire 4, publier `content/`.
 6. Squelette app : sync + Room + accueil.
 7. Lecteur + progression + lu + favoris.
