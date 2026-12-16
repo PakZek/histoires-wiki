@@ -1,4 +1,21 @@
 {
-  "version": 0,
-  "histoires": []
+  "version": 2,
+  "histoires": [
+    {
+      "id": "nancy-stewart",
+      "titre": "Nancy Stewart, l'héritière de l'Ohio devenue princesse de Grèce",
+      "theme": "Histoire",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Princess_Anastasia_of_Greece_and_Denmark.jpg"
+    },
+    {
+      "id": "sittelle-a-poitrine-blanche",
+      "titre": "La Sittelle à poitrine blanche, l'oiseau qui peut descendre les troncs tête la première",
+      "theme": "Nature",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sitta-carolinensis-001.jpg"
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "sittelle-a-poitrine-blanche",
+  "revision_wiki": 235989006,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 18,
+      "verdict": "imprecis",
+      "probleme": "« Le Congrès ornithologique international […] en reconnaît pour sa part sept » : le pronom « en » renvoie au dernier nom, « espèces à part entière », donc la carte se lit comme « le COI reconnaît sept espèces », alors que la source dit « reconnaissent sept sous-espèces » ; « pour sa part » ajoute en outre une opposition au résultat de 2012 que la source ne formule pas",
+      "action": "dernière phrase réécrite : « Le Congrès ornithologique international, dans sa version de janvier 2014, reconnaît sept sous-espèces. » (extrait inchangé, il couvre déjà la phrase)"
+    }
+  ],
+  "omissions": [],
+  "images_retirees": [],
+  "remarques": "Les 19 autres cartes sont conformes à leur extrait. Images vérifiées contre images[] de la source : img1 (couverture, Sitta-carolinensis-001.jpg), img10 (White-Breasted Nuthatch, carte 3 description), img12 (nesting, carte 7 nid), img14 (with fecal sac, carte 8 sacs fécaux), img6 (feeding fledgeling, carte 9 jeunes envolés), img9 (Lunch, carte 12 alimentation), img2 (NuthatchThreat, carte 14 réaction aux prédateurs), img7 (map, carte 16 répartition) : toutes pertinentes. Titre : « l'oiseau qui peut descendre les troncs tête la première » est soutenu (« elle descend parfois le long des troncs tête la première ») et « peut » garde la nuance de « parfois », mais la source précise « Comme les autres sittelles » : le titre peut suggérer un trait propre à l'espèce ; la carte 11 rétablit le « comme les autres sittelles », donc conservé. Aucune omission qui fausse : les menaces locales et déclins (cartes 19-20) sont rendus ; non repris mais sans effet sur le fil : nombre de sous-espèces discuté (« Sept à neuf », validité de deux sous-espèces de Harrap discutée), révision phylogénétique de 2014 (rapprochement avec la Sittelle géante), interprétation de l'étude sur les prédateurs (« Ce résultat conforte la théorie… »), parasites. Carte 20 : la source écrit « dans le Sud-Est des États-Unis, à l'Ouest du Texas » (localisation incohérente dans la source) ; la carte ne garde que « Sud-Est des États-Unis », ce qui reste contenu dans la source."
+}

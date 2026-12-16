@@ -84,7 +84,7 @@
       "extrait_source": "La présence d'arbres mûrs ou sénescents, offrant des cavités aux oiseaux, est essentielle pour la nidification. Dans l'est, les chênes (Quercus), les hêtres et les caryers sont aussi appréciés des Sittelles à poitrine blanche pour leurs graines. Ces habitats sont disponibles partout en Amérique du Nord mais discontinus. L'espèce n'étant pas migratrice, les différentes populations, ne communiquant pas entre elles, forment de nombreuses sous-espèces locales."
     },
     {
-      "texte": "En 2012, une équipe américaine montre que l'espèce, qui compte alors sept sous-espèces, réunit en réalité au moins quatre lignées sans flux de gènes entre elles. Distinguables par leur morphologie et leur chant, ces lignées pourraient constituer autant d'espèces à part entière. Le Congrès ornithologique international, en janvier 2014, en reconnaît pour sa part sept.",
+      "texte": "En 2012, une équipe américaine montre que l'espèce, qui compte alors sept sous-espèces, réunit en réalité au moins quatre lignées sans flux de gènes entre elles. Distinguables par leur morphologie et leur chant, ces lignées pourraient constituer autant d'espèces à part entière. Le Congrès ornithologique international, dans sa version de janvier 2014, reconnaît sept sous-espèces.",
       "extrait_source": "En 2012, une équipe américaine montre que la Sittelle à poitrine blanche, qui compte alors sept sous-espèces, est en réalité composée d'au moins quatre lignées sans flux de gènes entre elles, distinguables par leur morphologie et leur chant et qui pourraient donc constituer autant d'espèces à part entière. Le Congrès ornithologique international dans sa version 4.1 (janvier 2014) et Alan P. Peterson reconnaissent sept sous-espèces :"
     },
     {
@@ -99,56 +99,56 @@
   "images": [
     {
       "id": "img1",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sitta-carolinensis-001.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sitta-carolinensis-001.jpg",
       "auteur": "Mdf",
       "licence": "CC BY-SA 3.0",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Sitta-carolinensis-001.jpg"
     },
     {
       "id": "img2",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/NuthatchThreat122713.jpg/1280px-NuthatchThreat122713.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/NuthatchThreat122713.jpg/1280px-NuthatchThreat122713.jpg",
       "auteur": "Amos Oliver Doyle",
       "licence": "CC BY-SA 3.0",
       "page_commons": "https://commons.wikimedia.org/wiki/File:NuthatchThreat122713.jpg"
     },
     {
       "id": "img6",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg/1280px-Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg/1280px-Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg",
       "auteur": "Putneypics from Putney, Vermont, U.S.",
       "licence": "CC BY 2.0",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg"
     },
     {
       "id": "img7",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sitta_carolinensis_map.png/1280px-Sitta_carolinensis_map.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sitta_carolinensis_map.png/1280px-Sitta_carolinensis_map.png",
       "auteur": "derivative work: Jimfbleak ( talk ) \n North_america_blank_range_map.png : 2007-05-02T23:57:30Z Alan Rockefeller",
       "licence": "CC BY-SA 3.0",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Sitta_carolinensis_map.png"
     },
     {
       "id": "img9",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/White-Breasted_Nuthatch_Lunch.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/White-Breasted_Nuthatch_Lunch.jpg",
       "auteur": "Yurko sur Wikipédia anglais",
       "licence": "Public domain",
       "page_commons": "https://commons.wikimedia.org/wiki/File:White-Breasted_Nuthatch_Lunch.jpg"
     },
     {
       "id": "img10",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/White-Breasted_Nuthatch.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/White-Breasted_Nuthatch.jpg",
       "auteur": "http://www.naturespicsonline.com/",
       "licence": "CC BY-SA 2.5",
       "page_commons": "https://commons.wikimedia.org/wiki/File:White-Breasted_Nuthatch.jpg"
     },
     {
       "id": "img12",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/White-breasted_Nuthatch_%28nesting%29_-NMP_6-11-12_3.jpg/1280px-White-breasted_Nuthatch_%28nesting%29_-NMP_6-11-12_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/White-breasted_Nuthatch_%28nesting%29_-NMP_6-11-12_3.jpg/1280px-White-breasted_Nuthatch_%28nesting%29_-NMP_6-11-12_3.jpg",
       "auteur": "HarmonyonPlanetEarth",
       "licence": "CC BY 2.0",
       "page_commons": "https://commons.wikimedia.org/wiki/File:White-breasted_Nuthatch_(nesting)_-NMP_6-11-12_3.jpg"
     },
     {
       "id": "img14",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/White-breasted_Nuthatch_%28with_fecal_sac_%29_-NMP_6-11-12_9.jpg/1280px-White-breasted_Nuthatch_%28with_fecal_sac_%29_-NMP_6-11-12_9.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/White-breasted_Nuthatch_%28with_fecal_sac_%29_-NMP_6-11-12_9.jpg/1280px-White-breasted_Nuthatch_%28with_fecal_sac_%29_-NMP_6-11-12_9.jpg",
       "auteur": "HarmonyonPlanetEarth",
       "licence": "CC BY 2.0",
       "page_commons": "https://commons.wikimedia.org/wiki/File:White-breasted_Nuthatch_(with_fecal_sac_)_-NMP_6-11-12_9.jpg"

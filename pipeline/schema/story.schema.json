@@ -82,7 +82,7 @@
           "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
           "url": {
             "type": "string",
-            "pattern": "^https://(upload|thumb)\\.wikimedia\\.org/[^\\s]+$"
+            "pattern": "^https://(upload|thumb)\\.wikimedia\\.org/[^\\s?#]+$"
           },
           "auteur": { "type": "string", "minLength": 1 },
           "licence": { "type": "string", "minLength": 1 },

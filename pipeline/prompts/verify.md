@@ -33,24 +33,50 @@ Pour chaque carte :
 |---|---|
 | `conforme` | toutes les affirmations sont dans l'extrait, avec les mêmes nuances |
 | `extrait_incomplet` | tout est dans la source, mais une partie hors de l'extrait |
-| `imprecis` | appui réel mais déformé : chiffre arrondi, nuance perdue (« probablement » disparu), superlatif ajouté, causalité ajoutée, chronologie inversée |
+| `imprecis` | appui réel mais déformé : chiffre arrondi, nuance perdue (« probablement » disparu), superlatif ajouté, causalité ou finalité ajoutée, chronologie inversée, **référent ambigu** (un pronom, « le couple », « en » qui se rattache au mauvais nom, y compris en lisant la carte à la suite de la précédente) |
 | `non_soutenu` | au moins une affirmation absente de la source : fait extérieur, détail inventé, dialogue, pensée, émotion |
 
 Sois littéral. « Construite en deux ans » n'est pas soutenu par « les travaux débutent en 1887
 et s'achèvent en 1889 » si les mois montrent autre chose. Une émotion n'est soutenue que si la
 source la nomme.
 
+Seuils :
+- **Lis chaque carte à la suite de la précédente**, comme le lecteur : c'est là que les
+  référents ambigus apparaissent.
+- **Connecteurs** : « pourtant », « car », « comme », « pour » (finalité), « ensuite »,
+  « aussitôt » sont des affirmations. Non soutenus par la source → `imprecis`.
+- **Qualificatif omis** sans changer le sens (« bois ouverts » → « bois ») : `conforme`.
+  Omis en changeant le sens (« extra-conjugale », « parfois », « selon certaines sources ») :
+  `imprecis`.
+- **Résumé qui regroupe** des faits de la carte (« elle intervient dans la politique grecque »
+  pour un financement de campagne de presse) : `conforme` s'il ne juge pas et que les faits
+  regroupés sont dans la carte ; `imprecis` s'il ajoute une appréciation ou élargit la portée.
+- **Erreur ou contradiction de la source** : une carte qui l'évite est `conforme`. Une carte qui
+  la recopie, ou qui la « corrige » avec une connaissance extérieure, est `imprecis` ou
+  `non_soutenu`. Note l'erreur de la source dans `remarques`.
+
 ## 2. Contrôle d'ensemble
 
 - **Omissions qui faussent** : la source contient-elle une controverse, une critique, un échec,
   un bilan humain, une incertitude ou un débat qui touche le fil raconté et qu'aucune carte ne
-  reflète ? Liste chaque omission avec le passage source concerné.
-- **Titre** : promet-il ce que l'histoire tient, sans exagérer ?
+  reflète ? Test : un lecteur qui ne lit que l'histoire aurait-il une idée fausse du sujet ?
+  Si oui, c'est une omission : liste-la avec le passage source concerné. Une coupe qui laisse
+  seulement le lecteur moins informé n'en est pas une (note-la dans `remarques` si utile).
+- **Fait contesté** : une anecdote dont la source doute doit garder ce doute, et ne doit
+  servir ni d'accroche ni de titre.
+- **Titre** : promet-il ce que l'histoire tient, sans exagérer ? Ne présente-t-il pas comme
+  propre au sujet un trait que la source attribue à tout un groupe ?
 - **Accroche et fin** : la carte 1 et la dernière carte respectent-elles les mêmes règles que
   les autres (elles sont les plus tentées d'en rajouter) ?
 - **Images** : pour chaque carte illustrée, retrouve l'image dans `images[]` de la source
-  (même `id`) et vérifie que son `fichier` correspond au sujet de la carte. Une image
-  hors sujet ou trompeuse (un autre lieu, une autre époque) est à retirer de la carte.
+  (même `id`) et vérifie que son `fichier` correspond au sujet de la carte. À retirer :
+  - une image hors sujet ;
+  - une image trompeuse : autre lieu ; personne absente du récit qui passerait pour un
+    personnage de la carte ; photo actuelle sur une carte qui raconte un événement passé
+    (elle passerait pour une image d'époque). Une photo actuelle convient à une carte qui
+    décrit le lieu en général ou aujourd'hui ;
+  - une image dont l'`auteur` mentionne des droits de tiers (« permission », © d'une œuvre
+    ou d'un éclairage).
 
 ## 3. Corrections
 
@@ -60,11 +86,12 @@ source la nomme.
 | `imprecis` | réécris le `texte` pour coller à la source, nuance comprise |
 | `non_soutenu` | retire l'affirmation, la remplace par un fait soutenu, ou supprime la carte |
 | omission qui fausse | ajoute ou remplace une carte qui en rend compte, avec son extrait exact |
-| image hors sujet | retire `image` de la carte ; retire l'image de `images` si plus personne ne l'utilise |
+| image hors sujet ou trompeuse | retire `image` de la carte ; retire l'image de `images` si plus personne ne l'utilise ; note-la dans `images_retirees` |
+| titre qui exagère | réécris-le, note-le dans `titre` du rapport |
 
 Garde les règles de forme de `generate.md` (50-70 mots par carte, 16-20 cartes, mêmes temps et
-voix). Après les corrections, lance `python pipeline/validate.py content/stories/<id>.json` et
-corrige jusqu'au ✓.
+voix). Après les corrections, lance `python3 pipeline/validate.py content/stories/<id>.json`
+(ou `python` selon ta machine) et corrige jusqu'au ✓.
 
 ## 4. Verdict global
 
@@ -100,12 +127,20 @@ Une histoire `rejetee` n'est pas corrigée plus avant : elle sera régénérée.
       "action": "carte 6 ajoutée"
     }
   ],
-  "images_retirees": ["img4"],
-  "remarques": "…"
+  "titre": { "verdict": "conforme", "probleme": "", "action": "" },
+  "images_retirees": [
+    { "id": "img4", "raison": "montre une autre princesse, absente du récit" }
+  ],
+  "erreurs_source": ["la source donne neuf ans en 1908 à un enfant né en 1902"],
+  "remarques": ["…"]
 }
 ```
 
 `cartes` ne liste que les cartes qui n'étaient pas `conforme` au départ (avec leur numéro
-d'avant correction). Listes vides si rien à signaler.
+d'avant correction). `titre.verdict` vaut `conforme` ou `modifie`. Listes vides si rien à
+signaler. `remarques` est une liste de phrases courtes.
+
+Si tu as besoin de fichiers de travail, mets-les dans un dossier temporaire dédié à cet `<id>`,
+hors du dépôt : d'autres vérifications peuvent tourner en parallèle.
 
 À la fin, résume en une ligne par histoire : verdict, nombre de cartes corrigées, omissions.

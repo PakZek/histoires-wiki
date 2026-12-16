@@ -248,6 +248,11 @@ def recuperer_images(client: ClientWiki, titre: str) -> list[dict]:
         params = {**params, **suite}
 
 
+def sans_parametres(url: str) -> str:
+    """Retire la query string (Wikimedia ajoute des paramètres de suivi utm_*)."""
+    return urllib.parse.urlunsplit(urllib.parse.urlsplit(url)._replace(query="", fragment=""))
+
+
 _AUTEUR_INCONNU = re.compile(r"^auteur inconnu\s*unknown author$", re.IGNORECASE)
 
 
@@ -277,7 +282,7 @@ def filtrer_images(pages: list[dict], image_principale: str | None) -> list[dict
             if not LICENCES_DOMAINE_PUBLIC.match(licence):
                 continue
             auteur = "Auteur inconnu"
-        url = infos.get("thumburl") or infos.get("url") or ""
+        url = sans_parametres(infos.get("thumburl") or infos.get("url") or "")
         page_commons = infos.get("descriptionurl") or ""
         if not url.startswith(HOTES_IMAGES):
             continue

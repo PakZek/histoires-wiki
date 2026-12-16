@@ -343,3 +343,9 @@ def test_section_galerie_coupee():
 def test_titres_vides_en_fin_retires():
     texte = fa.nettoyer_texte("Intro.\n\n== Émetteurs ==\nTNT.\n\n===== Répartition =====\n\n")
     assert texte.endswith("TNT.")
+
+
+def test_parametres_de_suivi_retires():
+    img = image("Fichier:A.jpg")
+    img["imageinfo"][0]["thumburl"] += "?utm_source=fr.wikipedia.org&utm_campaign=imageinfo"
+    assert "?" not in fa.filtrer_images([img], None)[0]["url"]

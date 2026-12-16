@@ -63,8 +63,7 @@
     },
     {
       "texte": "Exilé en Suisse en 1917, Christophe obtient enfin de son neveu, le roi Alexandre Ier, le droit d'épouser Nancy sans renoncer à son appartenance à la famille royale. Le mariage est célébré le 1er février 1920, à l'église russe de Vevey, en présence notamment de la reine douairière Olga. Trois jours plus tard, Nancy embrasse la religion orthodoxe et adopte le prénom d'Anastasia.",
-      "extrait_source": "Exilé en Suisse en 1917, Christophe est finalement autorisé par son neveu, le roi Alexandre Ier de Grèce, à épouser Nancy sans renoncer à son appartenance à la famille royale. Leur union est donc célébrée le 1er février 1920, à l'église russe de Vevey, en Suisse, en présence de plusieurs membres de la famille royale de Grèce, dont la reine douairière Olga. Trois jours plus tard, Nancy embrasse la religion orthodoxe et adopte le prénom d'Anastasia.",
-      "image": "img3"
+      "extrait_source": "Exilé en Suisse en 1917, Christophe est finalement autorisé par son neveu, le roi Alexandre Ier de Grèce, à épouser Nancy sans renoncer à son appartenance à la famille royale. Leur union est donc célébrée le 1er février 1920, à l'église russe de Vevey, en Suisse, en présence de plusieurs membres de la famille royale de Grèce, dont la reine douairière Olga. Trois jours plus tard, Nancy embrasse la religion orthodoxe et adopte le prénom d'Anastasia."
     },
     {
       "texte": "Malgré son caractère notoirement inégal, le mariage est reconnu par la couronne. Absent aux noces, le roi Constantin Ier accorde pourtant à sa belle-sœur, au lendemain de son retour au pouvoir, le titre de princesse de Grèce et de Danemark et le prédicat d'altesse royale. Nancy devient la première Américaine à entrer, de plein droit, dans une famille royale.",
@@ -76,7 +75,7 @@
       "extrait_source": "Née en 1878, la nouvelle princesse Anastasia se « rajeunit » pour l'occasion. Son époux, le prince Christophe (né en 1888) écrit ainsi dans ses mémoires : « On me représentait comme ayant épousé une riche veuve considérablement plus âgée que moi uniquement pour m’emparer de son argent. Au vrai, ma femme n’était que de quatre ans mon aînée et c’est par amour, et pour nulle autre raison que nous nous épousâmes »."
     },
     {
-      "texte": "Nancy renforce encore ses liens avec le monde des familles royales. Le 19 octobre 1921, à Paris, son fils unique, William B. Leeds Jr, épouse une nièce de son époux, la princesse Xenia de Russie. La situation de la Grèce restant très instable, le couple conserve sa résidence à Londres. Après Kenwood House, il loue Spencer House.",
+      "texte": "Nancy renforce encore ses liens avec le monde des familles royales. Le 19 octobre 1921, à Paris, son fils unique, William B. Leeds Jr, épouse une nièce de son époux, la princesse Xenia de Russie. La situation de la Grèce restant très instable, Nancy et Christophe conservent leur résidence à Londres. Après Kenwood House, ils louent Spencer House.",
       "extrait_source": "En dépit de ce refus, Nancy renforce encore ses liens avec le monde des familles royales après le mariage, célébré à Paris le 19 octobre 1921, de son fils unique, William B. Leeds Jr, avec une nièce de son époux, la princesse Xenia de Russie.\nLa situation de la Grèce restant très instable, Nancy et Christophe conservent leur résidence à Londres, où le couple loue Spencer House après avoir vécu un temps à Kenwood House."
     },
     {
@@ -96,28 +95,21 @@
   "images": [
     {
       "id": "img1",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Princess_Anastasia_of_Greece_and_Denmark.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Princess_Anastasia_of_Greece_and_Denmark.jpg",
       "auteur": "Philip Alexius de László",
       "licence": "Public domain",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Princess_Anastasia_of_Greece_and_Denmark.jpg"
     },
     {
       "id": "img2",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Prince_Christopher_of_Greece_and_Denmark.jpg/1280px-Prince_Christopher_of_Greece_and_Denmark.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Prince_Christopher_of_Greece_and_Denmark.jpg/1280px-Prince_Christopher_of_Greece_and_Denmark.jpg",
       "auteur": "Auteur inconnu",
       "licence": "Public domain",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Prince_Christopher_of_Greece_and_Denmark.jpg"
     },
     {
-      "id": "img3",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Princess_Aspacia%2C_Prince_Christopher_and_Dowager_Queen_of_Greece.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "auteur": "The Library of Congress",
-      "licence": "Public domain",
-      "page_commons": "https://commons.wikimedia.org/wiki/File:Princess_Aspacia,_Prince_Christopher_and_Dowager_Queen_of_Greece.jpg"
-    },
-    {
       "id": "img4",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Spencer_House.JPG/1280px-Spencer_House.JPG?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Spencer_House.JPG/1280px-Spencer_House.JPG",
       "auteur": "Bluedog423",
       "licence": "Public domain",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Spencer_House.JPG"

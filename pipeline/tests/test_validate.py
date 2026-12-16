@@ -207,9 +207,13 @@ def test_index_titre_divergent(histoire):
     assert any("titre" in e for e in erreurs)
 
 
-def test_index_vide_initial_valide():
-    chemin = validate.INDEX_PATH
-    assert validate.valider_index(json.loads(chemin.read_text(encoding="utf-8")), {}, {}) == []
+def test_index_vide_valide():
+    assert validate.valider_index({"version": 0, "histoires": []}, {}, {}) == []
+
+
+def test_image_avec_parametres_rejetee(histoire, source, validateur):
+    histoire["images"][0]["url"] += "?utm_source=fr.wikipedia.org"
+    assert any(e.startswith("schéma") for e in erreurs(histoire, source, validateur))
 
 
 def test_theme_hors_liste_rejete(histoire, source, validateur):
