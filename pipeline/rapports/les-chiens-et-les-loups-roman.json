@@ -1,0 +1,60 @@
+{
+  "id": "les-chiens-et-les-loups-roman",
+  "revision_wiki": 225478017,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 16,
+      "verdict": "imprecis",
+      "probleme": "Pas de remplissage, mais une énumération déformée et une portée rétrécie. La phrase « Anissimov énumère des lieux communs des romans « juifs » de Némirovsky : l'hystérie, l'âpreté au gain, le riche assimilé et le miséreux opposés de façon simpliste » présente comme close une liste que la source donne ouverte (« etc. ») et tronque : « atavisme de l'âpreté au gain ou de l'habileté au commerce » devient « l'âpreté au gain » (l'atavisme, c'est-à-dire le trait héréditaire, disparaît), « le riche bien assimilé et le miséreux assoiffé de réussite » devient « le riche assimilé et le miséreux ». En outre « déjà présents dans David Golder » omet « ou d'autres de ses romans ».",
+      "action": "Texte réécrit : « ou d'autres de ses romans » rétabli ; liste introduite par « dont » (partielle), avec « l'atavisme de l'âpreté au gain » et « des types opposés de façon simpliste ». La portée reste celle de la source : les romans « juifs » de Némirovsky en général, pas ce seul roman. Extrait inchangé."
+    }
+  ],
+  "omissions": [
+    {
+      "sujet": "Défenses de l'autrice (Weiss, Kershaw) et accusation de « haine de soi » par Anissimov. L'histoire donnait le constat des stéréotypes, les lieux communs d'Anissimov, puis la critique du TLS en dernière carte, avec comme seule réponse le principe général de Suleiman, qui n'était pas appliqué à ce roman. Or la source présente le débat comme contradictoire et appuie les défenses sur ce roman précisément. Le lecteur gardait une accusation sans réponse.",
+      "passage_source": "Pour Myriam Anissimov, les préjugés antisémites « cruels et péjoratifs » que Némirovsky semble faire siens révèlent une terrible « relation de haine à soi-même ». Jonathan Weiss, lui, pense que la romancière a intériorisé des clichés négatifs qui au fond la révulsent, et qu'elle les projette dans son œuvre tout en tâchant d'inventer une autre image, spécialement dans Les Chiens et les Loups. Il souligne que l'histoire s'y clôt sur la naissance d'un enfant « sans aucun trait connu », affranchi des stéréotypes. Angela Kershaw, dans son étude sur Némirovsky, récuse l'idée qu'elle aurait été en proie à la haine de soi en s'appuyant notamment sur ce roman-ci.",
+      "action": "Carte 17 ajoutée (Anissimov, Weiss et Kershaw, chaque jugement attribué). L'ancienne carte 17 (Suleiman) est déplacée en dernière position (20), comme dans l'ordre de la source : elle suit désormais les polémiques américaines (carte 19) auxquelles elle répond (Ruth Franklin). Aucune carte retirée (19 → 20 cartes)."
+    }
+  ],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "Caricature des préjugés antisémites dans le roman (monologue de Delarcher, Weiss : « le discours antisémite est miné de l'intérieur »)",
+      "raison": "la nouvelle carte 17 rend compte de la lecture de Weiss ; l'histoire n'affirme rien de contraire"
+    },
+    {
+      "sujet": "Suleiman s'appuie longuement sur ce roman pour démontrer l'absence de « système cohérent de sens qui cherche à discréditer les Juifs »",
+      "raison": "la défense appliquée à ce roman est désormais portée par la carte 17 (Weiss, Kershaw) ; la carte 20 garde le principe de Suleiman, attribué"
+    },
+    {
+      "sujet": "Phrase d'introduction de la source : le roman « offre cependant une pièce littéraire maîtresse contre ceux qui voudraient voir en elle une romancière juive cultivant simplement une détestation d'elle-même »",
+      "raison": "même sens que les défenses désormais rapportées en carte 17"
+    },
+    {
+      "sujet": "Naturalisation refusée, baptême de 1939, inquiétude d'être expulsée",
+      "raison": "contexte biographique ; l'histoire ne dit rien de contraire"
+    },
+    {
+      "sujet": "Préjugés antisémites du père de Laurence (carte 8), refus de Harry de danser avec Ada, Conférencia",
+      "raison": "détails du récit ou de la réception, leur absence ne fausse pas le sujet"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : feuilleton « dans l'hebdomadaire Gringoire » (introduction) contre « paraît en feuilleton dans Candide entre le 11 octobre 1939 et le 17 janvier 1940 » (Rédaction et première réception). L'histoire ne nomme pas le journal du feuilleton et ne tranche pas ; Gringoire n'apparaît qu'en carte 15 pour la critique de Lœwel, comme dans la source.",
+    "l'introduction situe le feuilleton « à la fin de l'année 1939 », alors que la section détaillée le fait courir jusqu'au 17 janvier 1940 ; l'histoire garde les dates détaillées"
+  ],
+  "remarques": [
+    "Aucune carte ne contient de remplissage (appréciation, commentaire, transition ou adverbe d'insistance absents de la source) ; seule la carte 16 était non conforme, pour une énumération déformée.",
+    "Carte 15 : « une lecture antisémite enthousiaste » est mot pour mot dans la source (« Pierre Lœwel en fait pour Gringoire une lecture antisémite enthousiaste »), à la voix de l'article, sans auteur nommé ; la carte garde la même voix. Conforme.",
+    "Carte 14 : le rapprochement Ben-Stavisky est attribué au journal de Némirovsky, comme dans la source. Cartes 4 à 13 : l'intrigue est introduite par « Le récit suit » et n'est jamais présentée comme réelle.",
+    "Pour rester sous 1 200 mots, des cartes conformes ont été raccourcies sans changer leur sens : carte 3 (« pendant la drôle de guerre », déjà dit en carte 2), carte 5 (grand-père et Lilla), carte 7 (Lilla au music-hall), carte 8 (« de son côté » → « lui »), carte 10 (« Tous deux passent bientôt des souvenirs aux confidences »), carte 15 (titre de Cestre), cartes 16 et 18 (prénom).",
+    "Image img7 (portrait de l'autrice, carte 2 et couverture) conforme à la source : auteur, licence et page Commons identiques.",
+    "Total final : 20 cartes, 1 199 mots."
+  ]
+}

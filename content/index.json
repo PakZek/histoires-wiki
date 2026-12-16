@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -40,6 +40,22 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Banquet_Euaion_Louvre_G467_n2_cropped.jpg"
+    },
+    {
+      "id": "les-chiens-et-les-loups-roman",
+      "titre": "Les Chiens et les Loups, le roman d'Irène Némirovsky sur l'exil et l'identité juive",
+      "theme": "Arts et culture",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Irene_Nemirovsky_25yo.jpg"
+    },
+    {
+      "id": "les-saisons-james-thomson",
+      "titre": "Les Saisons, quatre poèmes de James Thomson",
+      "theme": "Arts et culture",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_Seasons%2C_by_James_Thomson_%28frontispiece%29.jpg/1280px-The_Seasons%2C_by_James_Thomson_%28frontispiece%29.jpg"
     },
     {
       "id": "super-mario-galaxy-2",
