@@ -1,0 +1,69 @@
+{
+  "id": "pile-monument",
+  "revision_wiki": 242344912,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "« Les piles de Saintonge sont parfois parées de grands blocs » : le « parfois » de la source porte sur le parement des piles en général (« mais parfois en grands blocs (piles de Saintonge) ou en briques ») ; la carte le rattache aux piles de Saintonge, alors que la source dit ailleurs que les trois piles de Charente-Maritime semblent toutes parementées en grand appareil. « La maçonnerie repose sur un noyau » ajoutait aussi une idée d'assise absente de « fait appel à un noyau ».",
+      "action": "texte réécrit : noyau recouvert d'un parement, le plus souvent en petits moellons, parfois en grands blocs (piles de Saintonge) ou en briques (Cinq-Mars) ; extrait inchangé"
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "« De nombreuses statues de divinités sont retrouvées près des piles » omet « surtout dans les enclos funéraires associés » : sur la carte des temples, la nuance qui rattache ces statues au contexte funéraire disparaissait, et les statues semblaient appuyer l'hypothèse du temple.",
+      "action": "ajout de « surtout dans leurs enclos funéraires » ; « leur nature » remplacé par « Ces statues » pour éviter le rattachement à « enclos » ; « dédiés à divers dieux, notamment Mercure » condensé en « dédiés notamment à Mercure » pour rester sous 75 mots ; extrait inchangé"
+    },
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "« Elle témoigne aussi de sa romanisation » : sujet « Elle » (la pile), « sa » se lit comme la romanisation de la pile ; la source parle de la romanisation de la famille commanditaire.",
+      "action": "« de la romanisation de cette famille » ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "exceptions à la tour pleine : « la presque totalité d'entre elles sont dépourvues de chambre funéraire » (résumé) ; monuments de l'Aude (Mézolieux, Villelongue-d'Aude, Roubia) pourvus d'une « loge ou chambre funéraire au-dessous de leur niche »",
+      "raison": "la source adopte la définition restrictive de Clauss-Balty (« monument en forme de tour, massif »), qui exclut explicitement la tour de Mézolieux (« monument creux pourvu d'une chambre funéraire ») ; l'histoire parle de « plan type » et la particularité de l'Aude est « non rencontrée ailleurs » : le lecteur n'a pas d'idée fausse sur les piles au sens de la source"
+    },
+    {
+      "sujet": "compatibilité de la fonction funéraire avec les hypothèses précédentes (« n'est pas forcément en contradiction », tombeaux aux carrefours) et usage secondaire comme repère visuel ou borne (Roques)",
+      "raison": "nuance utile mais l'histoire ne présente aucune hypothèse comme réfutée au-delà de ce que dit la source ; ne fausse pas le sujet"
+    },
+    {
+      "sujet": "pile de la Montjoie, qui pourrait être la cella d'un fanum",
+      "raison": "cas isolé, hors du fil ; n'affecte pas la fonction funéraire de l'ensemble"
+    },
+    {
+      "sujet": "débat sur la définition (Lauzun 1898, Audin, Clauss-Balty 2016) qui exclut la pile de Cinq-Mars (sans niche)",
+      "raison": "la source elle-même traite Cinq-Mars comme une pile (hauteur, parement, fouilles de 2005) ; le lecteur est moins informé, pas trompé"
+    },
+    {
+      "sujet": "monuments comparables ailleurs dans l'Empire (Italie, Igel, Tunisie, Libye)",
+      "raison": "l'origine italienne est couverte par la carte 15 ; le reste est hors du fil"
+    }
+  ],
+  "erreurs_source": [
+    "hauteurs : « celle de Cinq-Mars […] la plus haute, atteint 29,40 mètres » contre « L'accès au sommet (7 à 24 m) » (section Phares) ; la carte 4 suit le passage consacré aux hauteurs et la carte 10 ne reprend pas la fourchette",
+    "plus petite pile : Clergué « sans doute la plus petite » (6 à 7 m) alors que la pile de Mirabeau est donnée « haute de 2,15 m » et celle de Vielle-Adour « six mètres environ » ; la carte 4 ne reprend pas « la plus petite »",
+    "datation : le résumé dit les piles « élevées entre le Ier et le IVe siècle », la section Chronologie dit qu'elles sont construites « à partir de la seconde moitié du Ier siècle » et « cessent d'être fréquentés vers la fin du IVe siècle » (le IVe siècle y est la fin de l'usage, pas de la construction) ; pas de contradiction formelle, la carte 3 suit le résumé et la carte 16 précise"
+  ],
+  "remarques": [
+    "Les 16 autres cartes sont conformes à leur extrait.",
+    "Carte 1 : « Aucune de ces excavations ne révèle jamais la moindre cavité intérieure » reprend à la lettre « n'ont jamais révélé la moindre cavité intérieure », avec la même portée (fouilles clandestines et « chercheurs de trésors ») ; la carte garde « plan type » et « généralement » : conservée.",
+    "Titre : « funéraires » est soutenu par la définition (« constituant un monument funéraire »), par « Il est communément admis aujourd'hui » et par les confirmations de Betbèze et de Cinq-Mars ; le résumé dit « très probable », et la carte 12 garde « communément admis » ; les autres hypothèses (bornes, phares, temples) sont écartées ou réinterprétées par la source : consensus, pas une hypothèse parmi d'autres.",
+    "Titre : « tours pleines » suit la définition restrictive retenue par la source et « une pile est pleine » (section Phares) ; voir les omissions écartées pour les exceptions de l'Aude.",
+    "Carte 10 : la source précise ailleurs qu'en Saintonge « fanal » vient en réalité de fanum (temple) ; la carte dit seulement que l'idée de phare est « liée au terme fanal », sans contredire.",
+    "Images vérifiées contre images[] de la source (fichier, auteur, licence, page_commons identiques) : img1 (Pile romaine Labarthe 2, couverture et carte 1, plan type général), img6 (Cinq-Mars, carte 4 qui la nomme), img2 (décor de briques de Cinq-Mars, carte 7 qui le nomme), img9 (pile de Labarthe-Rivière, carte 11), img11 (plan de la pile 1 de Betbèze, carte 13), img5 (Tombeau des guirlandes, carte 15).",
+    "img9 sur la carte 11 conservée : elle montre le lieu même que la carte nomme (la pile que l'oiseau couronnait), aujourd'hui, et la carte ne raconte pas un événement daté ; elle ne montre pas l'aile, mais le nom de fichier n'y prétend pas.",
+    "Carte 11 : 72 mots, au-dessus de la cible de 70 mais sous le plafond du validateur (75)."
+  ]
+}

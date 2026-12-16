@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -8,6 +8,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg"
+    },
+    {
+      "id": "pile-monument",
+      "titre": "Les piles, tours pleines et funéraires de la Gaule romaine",
+      "theme": "Architecture",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pile_romaine_Labarthe_2.jpg/1280px-Pile_romaine_Labarthe_2.jpg"
     },
     {
       "id": "aulos-instrument",
