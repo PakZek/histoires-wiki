@@ -1,0 +1,85 @@
+{
+  "id": "chartreux-cheval",
+  "revision_wiki": 241092268,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« défient les ordres du roi » est soutenu (« au point de défier les ordres royaux »), mais la carte détachait le défi de ce qui le motive dans la source (la lignée « est gardée […] au point de ») et en faisait un geste autonome. Elle passait aussi du présent au passé composé (« n'ont cependant pas fermé la porte », « ont introduit ») : selon generate.md, cela présente l'introduction de l'Arabe et du Barbe comme antérieure au défi, ce que la source ne dit pas. « pas fermé la porte à tout apport » est une image qui n'est pas dans la source.",
+      "action": "texte réécrit au présent : « gardent leur lignée de chevaux au point de défier les ordres royaux », « Les moines ne s'y plient pas », « Ils introduisent cependant l'Arabe et le Barbe dans leur cheptel, pour l'améliorer » ; extrait inchangé"
+    },
+    {
+      "numero": 2,
+      "verdict": "imprecis",
+      "probleme": "« Son registre d'élevage, créé en 1476 » : dans la source, « Créé en 1476 » peut se rapporter au Chartreux ou au registre. La date se heurte aussi à « véritablement créée au début du XVIIIe siècle » et au stud-book (« registre d'élevage ») fondé « au XIXe siècle ».",
+      "action": "date retirée de la carte : « Son registre d'élevage est l'un des plus anciens du monde » ; « PRE » développé pour tenir 45 mots ; extrait inchangé"
+    },
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "« élèvent puis préservent cette lignée au moins depuis 1476 » est fidèle à l'extrait, mais d'autres passages disent la lignée « véritablement créée au début du XVIIIe siècle » et donnent Esclavo pour « père fondateur ». Avec la carte 4 d'origine, l'histoire affirmait les deux sans signaler la tension.",
+      "action": "texte inchangé : c'est la datation que donne la source. La carte 4, qui suit directement, donne désormais l'autre datation (« aussi dite « véritablement créée » »). Aucune des deux cartes ne tranche."
+    },
+    {
+      "numero": 4,
+      "verdict": "extrait_incomplet",
+      "probleme": "« Au début du XVIIIe siècle » était hors de l'extrait, qui commençait à « lorsque » ; la carte omettait aussi « véritablement créée », qui situe la naissance de la lignée à cette date.",
+      "action": "extrait étendu à la phrase entière « La lignée chartreuse est véritablement créée au début du XVIIIe siècle, lorsque… » ; texte réécrit : « La lignée chartreuse est aussi dite « véritablement créée » au début du XVIIIe siècle. Deux frères […] achètent alors… »"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu : « le stock est considérablement appauvri », juste après Carrera, se lisait comme le stock de Carrera ; la source parle du « stock initial de chevaux Chartreux ». « avant les guerres napoléoniennes » avait disparu.",
+      "action": "« le stock initial de chevaux Chartreux » ; « avant les guerres napoléoniennes » rétabli ; extrait inchangé"
+    },
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "La carte recopiait une incohérence de la source : des bosses « sur le chanfrein » qui seraient des dépôts de calcium « situés sous les oreilles ».",
+      "action": "« situés sous les oreilles » retiré (le chanfrein est confirmé par la section Diffusion) ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "étude de 2005 : « La distinction entre les deux n'est pas étayée par une preuve génétique. »",
+      "raison": "même conclusion que l'étude de 2006, que rapporte la carte 18"
+    },
+    {
+      "sujet": "forme de la tête : « plus « oriental » ou concave » puis « généralement rectiligne ou légèrement convexe »",
+      "raison": "contradiction de la source ; la carte 14 l'évite, et la coupe ne fausse pas le sujet"
+    },
+    {
+      "sujet": "tailles divergentes selon les auteurs (1,50 m à 1,57 m)",
+      "raison": "détail morphologique hors du fil"
+    },
+    {
+      "sujet": "hypothèse d'une origine chartreuse du Moyle",
+      "raison": "présentée comme une supposition, hors du fil"
+    },
+    {
+      "sujet": "« Yeguada de la Cartuja », plus de 700 animaux en 1700",
+      "raison": "coupe qui laisse le lecteur moins informé sans lui donner d'idée fausse"
+    }
+  ],
+  "erreurs_source": [
+    "origine : « Créé en 1476 » et « élevée puis préservée par des moines Chartreux au moins depuis 1476 » contre « La lignée chartreuse est véritablement créée au début du XVIIIe siècle » ; le registre « créé en 1476 » se heurte aussi au stud-book, « registre d'élevage (au XIXe siècle) »",
+    "Esclavo « devenu la propriété des moines Chartreux d'Andalousie » (résumé) contre « Esclavo est vendu à Don Pedro Picado, au Portugal, mais un groupe de juments qu'il a engendrées est remis aux moines » (Histoire) ; la carte 7 suit la section Histoire",
+    "bosses « sur le chanfrein » décrites comme des dépôts de calcium « situés sous les oreilles »",
+    "tête « plus « oriental » ou concave » puis « généralement rectiligne ou légèrement convexe » ; le résumé parle d'un « profil de tête plus droit »"
+  ],
+  "remarques": [
+    "Carte 1 : « défier » et « ordres royaux » sont dans la source ; seuls le cadrage et le passage au passé composé posaient problème.",
+    "La carte 1 ne date pas le défi : la source dit « Au cours du siècle suivant », sans repère clair (après 1736, ou le XIXe siècle). La date n'a pas été ajoutée pour ne pas trancher.",
+    "Carte 19 laissée conforme : la carte nomme chaque base (12 % des chevaux andalous enregistrés de la fondation du stud-book à 1998, 3,6 % de l'ensemble des reproducteurs, 14,2 % des étalons effectivement utilisés), comme la source, sans les fusionner. La source ne date pas les deux derniers chiffres et ne dit pas comment ils s'articulent avec les 12 %. C'est une faiblesse de la source, que la carte n'aggrave pas.",
+    "Les 13 autres cartes sont conformes ; images img1 et img3 conformes à la source (fichier, auteur, licence, page_commons).",
+    "19 cartes, 979 mots, duree_min 4 (inchangé)."
+  ]
+}

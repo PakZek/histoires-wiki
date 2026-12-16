@@ -1,0 +1,92 @@
+{
+  "id": "a-l-olympia-album-d-alan-stivell",
+  "revision_wiki": 239987810,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "« Le concert se déroule en deux parties » suit immédiatement la carte 8, qui raconte le concert de l'automne 1971 au Vieux-Colombier : le lecteur peut rattacher « le concert » au Vieux-Colombier (référent ambigu)",
+      "action": "texte commencé par « À l'Olympia, le concert se déroule… » (concert de la section « 28 février 1972 : la Bretagne à l'Olympia », neuf musiciens comme en carte 2)"
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "« Cette fusion aurait provoqué un électrochoc » : le conditionnel présente le fait comme une rumeur non confirmée ; la source l'affirme au futur antérieur rétrospectif (« aura provoqué chez les auditeurs bretons un électrochoc »), sans doute ni attribution, et Le Télégramme y écrit aussi que le concert « créa un véritable électrochoc en Bretagne »",
+      "action": "texte réécrit au futur antérieur de la source : « Cette fusion entre la tradition et la modernité d'alors aura provoqué un électrochoc chez les auditeurs bretons »"
+    },
+    {
+      "numero": 14,
+      "verdict": "imprecis",
+      "probleme": "« Plus de sept millions d'auditeurs » présenté comme sûr alors que la source se contredit : l'introduction donne « une audience estimée à sept millions d'auditeurs », et ce chiffre est déduit (« donc ») du souvenir de Stivell, « près du tiers des Français », soit nettement plus de sept millions ; la carte prêtait aussi au souvenir de Stivell une forme indirecte non citée",
+      "action": "chiffre remplacé par « des millions d'auditeurs », seul point commun des passages ; souvenir de Stivell rendu par sa citation exacte (« À la fin, tout le monde dansait, jusque dans la rue, les gens chantaient, on les entendait depuis l'Opéra Garnier »)"
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "« en France et en Europe, à moindre échelle et avec des décalages temporels » : la virgule étend « à moindre échelle » à toute la vague, alors que la source ne l'applique qu'à l'Europe (« en France et en Europe à moindre échelle »)",
+      "action": "texte réécrit : « en France et, à moindre échelle, en Europe, avec des décalages temporels et des répercussions… »"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "id": "img1",
+      "raison": "« Bagad Stivell Olympia » : selon Commons, concert anniversaire du 16 février 2012 avec le bagad Quic-en-Groigne ; en couverture d'une histoire sur le concert de 1972, elle passerait pour une image d'époque (et le récit ne mentionne aucun bagad sur scène) ; couverture remplacée par img8 (salle de l'Olympia, déjà sur la carte 7)"
+    },
+    {
+      "id": "img5",
+      "raison": "« Gabriel Yacoub et Alan Stivell à Paimpol août 2017 » : photo de 2017 sur la carte 5, qui raconte la formation du groupe en 1967-1971 ; elle passerait pour une image d'époque"
+    },
+    {
+      "id": "img6",
+      "raison": "« Jeudis du port 2013 - Alan Stivell 12 » : photo de 2013 sur la carte 3, qui raconte la jeunesse et la formation de Stivell ; elle passerait pour une image d'époque"
+    },
+    {
+      "id": "img9",
+      "raison": "« Théâtre du Vieux-Colombier » : photo de 2018 (Commons) sur la carte 8, qui raconte un concert précis de l'automne 1971 et ne décrit pas le lieu"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "Pop Plinn décrié comme « sacrilège » par une partie du public breton",
+      "raison": "la carte 16 rend compte de la contestation qui a suivi l'enthousiasme, parfois chez les mêmes personnes ; le lecteur ne retire pas l'idée d'une adhésion unanime. Passage : « Qui ne se souvient pas alors du Pop Plinn d'Alan Stivell élevé au rang d'hymne traditionnel et fédérateur par les uns, et décrié comme étant un sacrilège à la culture traditionnelle par les autres. »"
+    },
+    {
+      "sujet": "succès difficilement pardonné par « certaines franges du public et de la presse en Bretagne » (Vassal)",
+      "raison": "même fil que la contestation de la carte 16, qui suffit à ne pas fausser le sujet"
+    },
+    {
+      "sujet": "« faiblesses sonores » de l'album relevées par Jacques Vassal",
+      "raison": "réserve technique mineure dans une critique favorable ; ne fausse pas le sujet"
+    },
+    {
+      "sujet": "répertoire breton, irlandais et écossais, avec un air gaélique et deux chansons en anglais",
+      "raison": "la carte 9 mentionne les excursions en Irlande et en Écosse ; « récital en langue bretonne » (carte 1) reprend le texte de la source"
+    },
+    {
+      "sujet": "optimisme de Stivell face aux mises en garde (Yann Brekilien)",
+      "raison": "coupe qui laisse le lecteur moins informé sans fausser le récit"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction d'audience : « une audience estimée à sept millions d'auditeurs » (introduction) contre « près du tiers des Français […] étaient à l'écoute », dont la source tire « donc » « plus de sept millions d'auditeurs » ; un tiers des Français de 1972 dépasse largement sept millions",
+    "« Ce concert, comprenant exclusivement des titres inédits » (introduction) contre « le premier single édité peu avant le concert (avec The Wind of Keltia et Pop Plinn) » et « L'instrumental Pop Plinn, sorti peu avant en version studio » ; aucune carte ne reprend « titres inédits », mais l'extrait de la carte 19 contient la phrase",
+    "date de sortie : « À sa sortie en mai 1972 » contre « les premiers exemplaires sont vendus dès le mois de mai 1972, mais la sortie à grande échelle a lieu en septembre » ; la carte 17 ne date pas la sortie",
+    "« Il se classe à la 3e place des meilleures ventes en France » contre la catégorie « Album numéro un en France » ; aucune carte ne donne de classement"
+  ],
+  "remarques": [
+    "Carte 1 vérifiée : « bon nombre d'entre eux » désigne bien les professionnels (producteurs, journalistes), Philips y est inclus comme dans la source, « chanteur provincial » reste entre guillemets et la citation de Dan Ar Braz est exacte ; conforme.",
+    "Carte 11 : « aura provoqué » est un futur antérieur de bilan rétrospectif, pas une conjecture ; le passer au conditionnel ajoutait une atténuation absente de la source.",
+    "Carte 12 : la citation de Xavier Grall est tronquée au début et recapitalisée, sans changement de sens ; jugée conforme.",
+    "Aucune carte ne reprend « titres inédits » ni « sept millions » après correction.",
+    "Dates des photos img1, img9 vérifiées sur leurs pages Commons ; celles d'img5 et img6 figurent dans le nom de fichier.",
+    "Après retrait, une seule carte illustrée (carte 7, img8, photo de la salle sur une carte qui décrit le lieu) ; aucune image de la source ne convenait pour la remplacer avec certitude.",
+    "19 cartes, 1 112 mots : aucune carte ajoutée ni supprimée."
+  ]
+}

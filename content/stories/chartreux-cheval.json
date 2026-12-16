@@ -9,11 +9,11 @@
   "couverture": "img1",
   "cartes": [
     {
-      "texte": "Des moines chartreux défient les ordres du roi. On leur demande de croiser leurs chevaux avec le Napolitain et les races d'Europe centrale. Ils gardent pourtant leur lignée. Ils n'ont cependant pas fermé la porte à tout apport : ils ont introduit l'Arabe et le Barbe pour améliorer leur cheptel.",
+      "texte": "Des moines chartreux gardent leur lignée de chevaux au point de défier les ordres royaux. Ces ordres leur demandent de croiser ces chevaux avec le Napolitain et les races d'Europe centrale. Les moines ne s'y plient pas. Ils introduisent cependant l'Arabe et le Barbe dans leur cheptel, pour l'améliorer.",
       "extrait_source": "Au cours du siècle suivant, la lignée est gardée par les moines Chartreux, au point de défier les ordres royaux de croiser ces chevaux avec le Napolitain et les races d'Europe centrale. Les moines ont cependant introduit l'Arabe et le Barbe pour améliorer leur cheptel."
     },
     {
-      "texte": "Le Chartreux, Cartujano en espagnol, parfois nommé Andalou-Cartujano, est une lignée prestigieuse du cheval de Pure race espagnole. Son registre d'élevage, créé en 1476, est l'un des plus anciens du monde. Cette lignée est apparentée au PRE et au Lusitanien, avec lesquels elle est souvent confondue.",
+      "texte": "Le Chartreux, Cartujano en espagnol, parfois nommé Andalou-Cartujano, est une lignée prestigieuse du cheval de Pure race espagnole. Son registre d'élevage est l'un des plus anciens du monde. Cette lignée est apparentée au Pure race espagnole (PRE) et au Lusitanien, avec lesquels elle est souvent confondue.",
       "extrait_source": "Le Chartreux (espagnol : Cartujano), parfois nommé Andalou-Cartujano, est une lignée prestigieuse du cheval de Pure race espagnole. Créé en 1476, son registre d'élevage est l'un des plus anciens du monde. Apparentée au Pure race espagnole (PRE) et au Lusitanien avec lesquels elle est souvent confondue",
       "image": "img1"
     },
@@ -22,8 +22,8 @@
       "extrait_source": "Cette lignée est élevée puis préservée par des moines Chartreux au moins depuis 1476. Il existait une dimension spirituelle dans cet élevage, ainsi que l'indique un écrit relatif à la perception du visage de Dieu dans l’œil d'un cheval. Ces moines exercent une forte influence sur l'activité d'élevage équin dans leur région, leurs chevaux sont longtemps considérés comme les meilleurs de l'Europe chrétienne."
     },
     {
-      "texte": "Au début du XVIIIe siècle, deux frères espagnols, Andrés et Diego Zamora, achètent un étalon nommé El Soldado et lui présentent deux juments. Ces juments descendent de chevaux achetés par le roi d'Espagne. Elles avaient été placées à Aranjuez, l'un des plus anciens haras d'Espagne.",
-      "extrait_source": "lorsque deux frères espagnols, Andrés et Diego Zamora, ont acheté un étalon nommé El Soldado et lui ont présenté deux juments. Les juments descendaient de chevaux achetés par le roi d'Espagne et avaient été placées à Aranjuez, l'un des plus anciens haras d'Espagne."
+      "texte": "La lignée chartreuse est aussi dite « véritablement créée » au début du XVIIIe siècle. Deux frères espagnols, Andrés et Diego Zamora, achètent alors un étalon nommé El Soldado et lui présentent deux juments. Ces juments descendent de chevaux achetés par le roi d'Espagne. Elles avaient été placées à Aranjuez, l'un des plus anciens haras d'Espagne.",
+      "extrait_source": "La lignée chartreuse est véritablement créée au début du XVIIIe siècle, lorsque deux frères espagnols, Andrés et Diego Zamora, ont acheté un étalon nommé El Soldado et lui ont présenté deux juments. Les juments descendaient de chevaux achetés par le roi d'Espagne et avaient été placées à Aranjuez, l'un des plus anciens haras d'Espagne."
     },
     {
       "texte": "L'un des descendants d'El Soldado, l'étalon acheté par les frères Zamora, est un poulain gris foncé nommé Esclavo. Il devient le père fondateur de la lignée. Cet étalon gris pommelé est considéré comme le cheval parfait de l'époque. Il porte une abondante crinière et possède un excellent caractère.",
@@ -38,7 +38,7 @@
       "extrait_source": "Esclavo est vendu à Don Pedro Picado, au Portugal, mais un groupe de juments qu'il a engendrées est remis aux moines Chartreux pour régler une dette, vers 1736. D'autres animaux de ces lignées sont absorbés dans la principale race andalouse. Le stock donné aux moines est élevé comme une lignée spéciale, connue sous le nom de Zamorano."
     },
     {
-      "texte": "Un éleveur, Romualdo Carrera, fait naître des chevaux réputés. En 1803, un émissaire du roi de Prusse offre 50 000 réals pour un étalon né à Jerez. Pendant la guerre d'indépendance espagnole, le stock est considérablement appauvri : un seul poulain issu d'un étalon Chartreux est récupéré chez Carrera. La souche aurait disparu sans les efforts de la famille Zapata.",
+      "texte": "Un éleveur, Romualdo Carrera, fait naître des chevaux réputés avant les guerres napoléoniennes. En 1803, un émissaire du roi de Prusse offre 50 000 réals pour un étalon né à Jerez. Pendant la guerre d'indépendance espagnole, le stock initial de chevaux Chartreux est considérablement appauvri : un seul poulain issu d'un étalon Chartreux est récupéré chez Carrera. La souche aurait disparu sans les efforts de la famille Zapata.",
       "extrait_source": "Un éleveur du nom de Romualdo Carrera fait naître des chevaux réputés avant les guerres napoléoniennes. Un émissaire du roi de Prusse offre 50 000 réals en 1803 pour l'achat d'un étalon né à Jerez. Le stock initial de chevaux Chartreux est considérablement appauvri au cours de la guerre d'indépendance espagnole : un seul poulain issu d'un étalon Chartreux est récupéré dans l'élevage de Carrera. La souche aurait disparu sans les efforts de la famille Zapata."
     },
     {
@@ -67,7 +67,7 @@
       "image": "img3"
     },
     {
-      "texte": "Certains Chartreux ont une particularité rare : deux petites bosses sur le chanfrein, nommées des « cornes ». Ce sont des dépôts de calcium situés sous les oreilles, décrits comme des protubérances osseuses. Cette caractéristique est réputée héritée d'ancêtres asiatiques. Elle ne constitue pas un critère de reconnaissance de la lignée.",
+      "texte": "Certains Chartreux ont une particularité rare : deux petites bosses sur le chanfrein, nommées des « cornes ». Ce sont des dépôts de calcium, décrits comme des protubérances osseuses. Cette caractéristique est réputée héritée d'ancêtres asiatiques. Elle ne constitue pas un critère de reconnaissance de la lignée.",
       "extrait_source": "Il peut présenter une particularité rare, la présence de deux petites bosses sur le chanfrein, nommées des « cornes », et décrites comme des protubérances osseuses. Il s'agit de dépôts de calcium situés sous les oreilles. Cette caractéristique est réputée être héritée d'ancêtres asiatiques. Elle ne constitue pas un critère de reconnaissance de la lignée."
     },
     {

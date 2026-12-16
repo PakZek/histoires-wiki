@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 14,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -42,6 +42,14 @@
       "couverture_url": null
     },
     {
+      "id": "a-l-olympia-album-d-alan-stivell",
+      "titre": "À l'Olympia : Alan Stivell et la Bretagne sur la scène parisienne",
+      "theme": "Arts et culture",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Olympia_salle.jpg/1280px-Olympia_salle.jpg"
+    },
+    {
       "id": "reichsgau-danzig-westpreuen",
       "titre": "Dantzig et Prusse-Occidentale, une zone de non-droit nazie",
       "theme": "Histoire",
@@ -72,6 +80,14 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/MatinCatastrophedOstende.jpg/1280px-MatinCatastrophedOstende.jpg"
+    },
+    {
+      "id": "chartreux-cheval",
+      "titre": "Chartreux, les chevaux des moines d'Andalousie",
+      "theme": "Nature",
+      "duree_min": 4,
+      "nb_cartes": 19,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kart%C3%A4user-Pferd_Andalucia%2C_Spain_Private_Tour_-_June_2007-1.jpg"
     },
     {
       "id": "flore-du-massif-des-vosges",
