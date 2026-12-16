@@ -1,0 +1,82 @@
+{
+  "id": "david-golder",
+  "revision_wiki": 241405105,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "L'accroche repose sur l'épisode de l'annonce « Cherche auteur… sous nom Epstein ». La source ouvre la section par « celui-ci a sa part de légende », dit de cette annonce « C'est probablement une manœuvre publicitaire » et range l'inconnu révélé fin novembre dans la « légende dorée ». La carte garde « probablement », mais pose « mystérieux », « Toujours sans nouvelles » et le suspense comme réels : un épisode dont la source doute sert d'accroche, ce que verify.md interdit. En outre, « Bernard Grasset reçoit un manuscrit » est hors de l'extrait.",
+      "action": "Accroche remplacée par l'ancienne carte 9 (Œuvres Libres, envoi chez Grasset sous le nom d'épouse, en poste restante), non contestée par la source. L'annonce passe en carte 9, à sa place chronologique, avec « probablement une manœuvre publicitaire » et la « légende dorée » au conditionnel ; l'ancienne carte 10 est scindée (légende en carte 9, contrat en carte 10)."
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "La dernière phrase (« En 1929 et même après, Irène Némirovsky ne pouvait prévoir… ») est détachée de Weiss et énoncée par le narrateur, alors que la source la donne comme l'argument de Weiss. Placée en dernière carte, elle donnait le dernier mot à la défense, alors que la source conclut que le roman et son auteure « continuent à faire débat » en 2016.",
+      "action": "Attribution rétablie (« Selon lui »), stéréotypie négative des figures secondaires énoncée comme dans la source, carte déplacée en 19 ; nouvelle dernière carte 20 sur le débat toujours ouvert."
+    }
+  ],
+  "omissions": [
+    {
+      "sujet": "Critique de la presse juive en 1930 et défense de l'autrice (elle a décrit les Juifs qu'elle a connus, pas tous les Juifs). Sans elle, l'histoire ne montrait que la récupération par la droite antisémite et l'aveu de 1935, sans les arguments de l'autrice que l'introduction de la source met en avant",
+      "passage_source": "Au demeurant charmée par celle-ci, Nina Gourfinkel tente de lui démontrer qu'en peignant des juifs dépourvus de sens moral, elle a pris le risque de fournir des armes à leurs ennemis. Ce à quoi la jeune romancière répond que juive et fière de l'être, elle ne saurait être taxée d'antisémitisme ; et qu'elle ne prétend pas avoir décrit tous les Juifs mais ceux qu'elle a connus (« C'est ainsi que je les ai vus »).",
+      "action": "carte 14 ajoutée"
+    },
+    {
+      "sujet": "Débat non tranché : en 2016, le roman et son auteure font encore débat (l'histoire s'achevait sur un argument de la défense)",
+      "passage_source": "En 2016, alors que David Golder et son auteure continuent à faire débat chez les lecteurs juifs et aux États-Unis, où tous ses livres ne sont pas encore traduits, l'universitaire américaine espère contribuer à éclairer et apaiser La Question Némirovsky.",
+      "action": "carte 20 ajoutée (vue de Suleiman, attribuée et au conditionnel, puis débat persistant)"
+    }
+  ],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "id": "img7",
+      "raison": "Caricature de Sem « La Roulette, from Monte-Carlo » : montre un autre lieu (Monte-Carlo) que le casino de Biarritz de la carte 5, et des joueurs qui passeraient pour Golder ou Joyce"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "Contenu précis des accusations des années 2000 (« self-hating Jew », Ruth Franklin : « parodie raciste de roman », Allen Barra)",
+      "raison": "résumées par la carte 18 (« accusations d'antisémitisme, spécialement dans la presse américaine ») ; le lecteur n'en retire pas d'idée fausse"
+    },
+    {
+      "sujet": "Autres arguments des défenseurs (Kershaw, Suleiman sur l'absence de « système cohérent de sens », contexte des stéréotypes, Nelly Wolf)",
+      "raison": "la défense est déjà représentée par les cartes 18-20 ; en ajouter déséquilibrerait le récit"
+    },
+    {
+      "sujet": "Griefs biographiques (conversion en 1939, supplique à Pétain, Gringoire, Paul Morand)",
+      "raison": "touchent l'autrice plus que le roman ; l'histoire ne dit rien de contraire"
+    },
+    {
+      "sujet": "Adaptation théâtrale de Nozière, échec après une vingtaine de représentations ; réception du film (« péril juif » pour certains, Paul Renard)",
+      "raison": "hors du fil principal ; aucune carte ne prétend le contraire"
+    },
+    {
+      "sujet": "Grasset rajeunit l'autrice de trois ans dans sa présentation",
+      "raison": "détail de lancement, ne fausse pas le sujet"
+    },
+    {
+      "sujet": "Critiques contre le succès de Suite française (Savigneau, Kaplan)",
+      "raison": "porte sur Suite française, pas sur David Golder"
+    }
+  ],
+  "erreurs_source": [
+    "date de la redécouverte : « La polémique a ressurgi aux États-Unis, dans les années 1990 et 2000 » (introduction) contre « Lorsqu'elle est redécouverte dans les années 2000 » ; la carte 18 n'en donne aucune décennie",
+    "Suleiman : « En 2016 […] l'universitaire américaine espère contribuer à éclairer et apaiser La Question Némirovsky » alors que la bibliographie date La question Némirovsky de 2017 (édition française) ; la carte 20 date seulement le débat (2016), comme le texte"
+  ],
+  "remarques": [
+    "Les cartes 2 à 8 (genèse et intrigue), 11 à 13, 15 à 18 de la version initiale sont conformes ; les cartes d'intrigue (4 à 8) sont bien introduites par « Le roman s'ouvre… » et ne se confondent pas avec la vie de l'autrice (cartes 2-3, au conditionnel pour l'origine de l'idée).",
+    "Ancienne carte 14 (films de 1931 et 1950) : conforme, la distribution « Harry Baur, Paule Andral, Jackie Monnier et Jacques Grétillat » est recopiée de la section Adaptations ; aucune carte ne parlait du « couple » Baur-Andral. Elle a été retirée pour faire place aux deux omissions (plafond de 20 cartes).",
+    "La source écrit « Harry Baur et Paule Andral reprennent leurs rôles tandis que Jackie Monnier incarne leur fille » : « leur » désigne les personnages, pas les acteurs ; toute carte future sur le film devrait éviter « le couple ».",
+    "Ancienne carte 15 (1935) : « défend encore » s'appuie sur « tout en complétant sa défense » ; elle suit désormais la carte 14 qui montre la défense de 1930.",
+    "Équilibre de la controverse après correction : récupération par la droite (13), critique de Nina Gourfinkel et réponse de l'autrice (14), aveu de 1935 (15), accusations des années 2000 et mise en garde des universitaires (18), Weiss attribué (19), Suleiman au conditionnel puis débat toujours ouvert (20). La source donne plus de place aux défenseurs, mais ne tranche pas.",
+    "Image img2 (« Economie, aandelen, beurzen ») conservée sur la carte 11 (krach, succès de 1929) : nom de fichier générique sur la Bourse, auteur et licence identiques à la source ; date et lieu de la photo non vérifiables hors ligne.",
+    "img6 (photo d'Irène Némirovsky vers 25 ans, couverture et carte 2) : conforme à la source.",
+    "duree_min passé de 5 à 6 (1276 mots ÷ 220)."
+  ]
+}

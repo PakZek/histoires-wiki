@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -16,6 +16,14 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pile_romaine_Labarthe_2.jpg/1280px-Pile_romaine_Labarthe_2.jpg"
+    },
+    {
+      "id": "david-golder",
+      "titre": "David Golder, le roman qui a révélé Irène Némirovsky, entre succès et accusations d'antisémitisme",
+      "theme": "Arts et culture",
+      "duree_min": 6,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Irene_Nemirovsky_25yo.jpg"
     },
     {
       "id": "aulos-instrument",
