@@ -47,7 +47,8 @@ Ne modifie jamais ce fichier, ni `pipeline/validate.py`, ni `pipeline/schema/`, 
 8. **Un fait contesté reste contesté.** Une anecdote dont la source doute (« l'existence n'est
    pas prouvée », « selon la légende ») n'apparaît qu'avec ce doute, et ne sert jamais
    d'accroche ni de titre.
-9. **Pas de remplissage.** Chaque phrase porte un fait de son extrait. Une phrase qui
+9. **Pas de remplissage.** Chaque phrase porte un fait de son extrait. Reformuler pour
+   vulgariser reste permis et souhaité : la règle vise les ajouts, pas la réécriture. Une phrase qui
    commente, apprécie, insiste ou fait transition est interdite, même pour atteindre la
    longueur : une carte courte mais exacte vaut mieux. Exemples refusés en relecture :
    « Ce lieu est riche d'une histoire ancienne », « Une page se tourne », « Dès cette période,
@@ -55,7 +56,9 @@ Ne modifie jamais ce fichier, ni `pipeline/validate.py`, ni `pipeline/schema/`, 
    les adverbes d'insistance (« bel et bien », « véritablement », « déjà ») absents de la source.
 10. **Garde le temps et le mode de la source quand ils portent le sens.** « Aura provoqué »
    (bilan) n'est pas « aurait provoqué » (rumeur). Le conditionnel est réservé à ce que la
-   source présente elle-même comme incertain ou rapporté.
+   source présente elle-même comme incertain ou rapporté. Cette règle ne vise que le mode et
+   ce qui change le sens : pour le reste, passe au présent de narration (« a été détenteur »
+   devient « détient »).
 
 ## Quand la source se contredit ou se trompe
 
@@ -88,6 +91,8 @@ Chaque carte porte un `extrait_source` : le passage de la source qui prouve ce q
 - Un extrait peut franchir un saut de paragraphe, jamais un titre de section.
 - Les cartes se lisent dans l'ordre : une carte peut s'appuyer sur ce qu'une carte **précédente**
   a déjà établi et prouvé (qui est « il », qui est « son époux », de quel lieu parle « y »).
+  Si l'extrait désigne le sujet par un pronom et qu'aucune carte précédente ne l'a nommé,
+  étends l'extrait à la phrase qui le nomme : n'ajoute pas le nom dans le texte seul.
   Deux cartes peuvent citer des extraits qui se chevauchent.
 - Les mots de liaison comptent comme des affirmations : « pourtant » (opposition), « comme »,
   « car », « grâce à » (cause), « ensuite », « aussitôt » (ordre et délai) doivent être

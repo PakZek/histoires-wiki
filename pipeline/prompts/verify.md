@@ -74,9 +74,14 @@ Seuils :
 - **Titre** : promet-il ce que l'histoire tient, sans exagérer ? Ne présente-t-il pas comme
   propre au sujet un trait que la source attribue à tout un groupe ?
 - **Accroche et fin** : la carte 1 et la dernière carte respectent-elles les mêmes règles que
-  les autres (elles sont les plus tentées d'en rajouter) ?
+  les autres (elles sont les plus tentées d'en rajouter) ? Pour corriger l'accroche, change le
+  moins possible : garde son fait le plus frappant en tête et répare seulement le passage
+  fautif (rattachement, ordre trompeur), plutôt que de réordonner la carte comme la source.
+- **Nom hors extrait** : un nom que la carte ajoute alors que l'extrait dit « il » est soutenu
+  s'il est établi par une carte précédente ; sinon `extrait_incomplet`.
 - **Images** : pour chaque carte illustrée, retrouve l'image dans `images[]` de la source
-  (même `id`) et vérifie que son `fichier` correspond au sujet de la carte, et que `auteur`,
+  (même `id`) et vérifie que son `fichier` correspond au sujet de la carte (si le nom ne
+  suffit pas à le dire, regarde l'image : télécharge la vignette de 500 px de son `url`), et que `auteur`,
   `licence` et `page_commons` sont identiques à la source (l'`url` peut différer par
   normalisation). À retirer :
   - une image hors sujet ;

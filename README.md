@@ -32,7 +32,9 @@ Dans Claude Code, à la racine du dépôt :
    `<id1>`, `<id2>`… » → corrections + `pipeline/rapports/<id>.json` (verdict).
 3. **Relire** toi-même au moins une histoire sur cinq.
 4. **Publier** : `python pipeline/build_index.py` puis `python pipeline/export_relecture.py`
-   (fiches lisibles dans `relecture/`), puis commit et push. Seules les histoires
+   (fiches lisibles dans `relecture/`), puis `python pipeline/validate.py`, puis commit
+   **ensemble** de `content/`, `pipeline/rapports/` et `relecture/` (un index commité sans le
+   rapport d'une histoire qu'il contient fait échouer la CI), et push. Seules les histoires
    au verdict `publiable` ou `corrigee` entrent dans `content/index.json`, donc dans l'app.
 
 ## Valider le contenu
