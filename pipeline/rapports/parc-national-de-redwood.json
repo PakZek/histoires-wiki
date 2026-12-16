@@ -1,0 +1,74 @@
+{
+  "id": "parc-national-de-redwood",
+  "revision_wiki": 241998897,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "La carte suit la carte 2 (géographie du parc) et était illustrée par une forêt : le lecteur comprend que « Hyperion », record de hauteur, se trouve dans le parc. La source ne localise pas Hyperion ; elle situe seulement le « Grand Arbre » à Prairie Creek et le « Géant du Nord » dans le Del Norte Redwoods State Park (localisation omise par la carte).",
+      "action": "texte réécrit : Hyperion sans lieu, le « Grand Arbre » à Prairie Creek, le « Géant du Nord » dans le Del Norte Redwoods State Park ; nouvelle carte précédente qui présente l'espèce sur toute la côte jusqu'en Oregon ; image img1 retirée (extrait inchangé)"
+    },
+    {
+      "numero": 4,
+      "verdict": "imprecis",
+      "probleme": "« Ces arbres bénéficient en effet d'une écorce protectrice et d'une forte teneur en tanin » : « en effet » pose un lien de cause entre écorce et tanin et la résistance aux maladies et aux incendies, que l'extrait ne formule pas (il juxtapose les deux phrases).",
+      "action": "« en effet » supprimé (extrait inchangé)"
+    },
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "« l'aire protégée s'agrandit de 40 000 hectares » puis « le parc gagne encore 19 000 hectares » : 59 000 ha d'ajouts, alors que la source (et la carte 1) donne une superficie totale de 534,12 km2 (53 412 ha) pour le parc national et les trois parcs d'État réunis. Chiffre fidèle à l'extrait mais contredit ailleurs.",
+      "action": "chiffre de 40 000 ha retiré (« La politique d'acquisition de la Save-the-Redwoods League agrandit l'aire protégée ») ; 19 000 ha de 1978 conservés (extrait inchangé)"
+    }
+  ],
+  "omissions": [
+    {
+      "sujet": "ce qui reste aujourd'hui de la forêt primaire : 4 %",
+      "passage_source": "On estime que la forêt primaire de séquoias couvrait autrefois le littoral de la Californie du Nord sur une superficie d'environ 810 000 hectares. Actuellement il n'en reste que 34 000 hectares, soit 4 % de la forêt originelle.",
+      "action": "carte 3 ajoutée (après la carte 2) : sous un titre « protéger ce qui reste », la seule donnée de l'histoire (90 % exploités en 1968) laissait croire qu'il reste environ 10 % de la forêt"
+    }
+  ],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "id": "img1",
+      "raison": "« Ancient redwoods in Humboldt State Park » : autre lieu (Humboldt Redwoods, que la carte 13 présente comme un quatrième parc d'État distinct) ; sur la carte des arbres records, la photo passerait pour le parc ou pour Hyperion"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "risque sismique et tsunami",
+      "raison": "hors du fil (protection de la forêt), ne fausse pas le sujet"
+    },
+    {
+      "sujet": "privilège de pêche au filet des Amérindiens contesté par les pêcheurs blancs",
+      "raison": "hors du fil raconté"
+    },
+    {
+      "sujet": "Humboldt Redwoods « ne fasse toujours pas partie du système des parcs nationaux »",
+      "raison": "les cartes 1 et 16 disent bien que la cogestion porte sur trois parcs d'État ; le lecteur n'en retire pas d'idée fausse"
+    },
+    {
+      "sujet": "restauration des terres de 1978 (routes forestières supprimées)",
+      "raison": "coupe qui laisse moins informé ; le reboisement non indigène est rendu"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « L'aire protégée s'agrandit de 40 000 hectares » puis « En 1978, le parc gagne encore 19 000 hectares » (Histoire) contre une superficie totale de « 534,12 km2 » pour le parc national et les trois parcs d'État (introduction)",
+    "contradiction : plan de gestion des incendies « d'application depuis cette époque » (années 1970, Incendies) contre « suppression des incendies jusque dans les années 1980. Un plan de gestion des incendies a depuis été mis en place » (Gestion) ; les cartes 9 et 19 ne datent pas le plan",
+    "nom : « Del Norte Redwoods State Park » (Flore) contre « Del Norte Coast Redwoods » (introduction, Histoire)",
+    "chiffres proches mais différents : forêt d'origine « environ 800 000 hectares » (Histoire) contre « environ 810 000 hectares » (Flore) et « plus de 8 100 km2 » en 1850 (introduction) ; longévité « plus de 2 000 ans » (introduction) contre « certains atteignent 2 000 ans » (Flore)"
+  ],
+  "remarques": [
+    "Point Hyperion : l'histoire ne dit plus ni n'induit qu'Hyperion est dans le parc ; seuls les deux arbres que la source localise le sont.",
+    "La carte ajoutée cite la section Flore ; elle ne reprend pas les 45 % déjà donnés en carte 1, cohérents avec les 34 000 ha (157,75 km2 ≈ 46 %).",
+    "Distance : « environ 400 km au nord de San Francisco » (Géographie) et « trajet de 500 km » (Tourisme) ne se contredisent pas formellement (distance et trajet) ; la carte 2 suit la Géographie.",
+    "img6 (Fragaria chiloensis, photo prise à San Francisco) et img5 (pélican brun) gardées : gros plans d'espèces nommées dans leur carte. img15 (photo NPS du parc) gardée en couverture et carte 2 (description générale). Auteurs, licences et page_commons identiques à la source.",
+    "Les autres cartes sont conformes ; numéros d'avant correction. L'histoire passe de 18 à 19 cartes (1 208 mots, duree_min 5)."
+  ]
+}

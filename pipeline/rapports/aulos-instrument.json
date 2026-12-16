@@ -1,0 +1,72 @@
+{
+  "id": "aulos-instrument",
+  "revision_wiki": 242273638,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "La carte ouvrait sur la privation de 312 av. J.-C. comme fait établi, puis écrivait « Tite-Live raconte leur exil de protestation » : l'attribution ne couvrait que l'exil. La source présente tout l'épisode comme le récit de Tite-Live (« démontrée par Tite-Live qui raconte leur exil de protestation. En 312 av. J.-C. … »). La fin (« où on leur accorde un autre privilège pour qu'ils restent ») et le rôle des Tiburtins étaient coupés.",
+      "action": "texte réécrit : la carte s'ouvre sur « Tite-Live raconte l'exil de protestation des tibicines de Rome », puis déroule le récit dans l'ordre de la source, avec l'accord passé avec les Tiburtins et le nouveau privilège accordé ; extrait inchangé"
+    },
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "« L'aulète tient un tuyau dans chaque main, et joue les deux simultanément » est présenté comme toujours vrai, alors que l'extrait dit « se jouait rarement seul, presque toujours par paires » (la source décrit aussi le monaule, joué seul) : la nuance « presque toujours » avait disparu",
+      "action": "texte réécrit : « L'aulos se joue presque toujours par paires : l'aulète tient un tuyau dans chaque main et joue les deux simultanément » ; extrait inchangé"
+    },
+    {
+      "numero": 14,
+      "verdict": "extrait_incomplet",
+      "probleme": "Ni la carte ni son extrait (nome pythique) ne nomment l'aulos, alors que l'histoire le présente implicitement comme un morceau d'aulos. Le lien est soutenu, mais hors de l'extrait : la section Jeux panhelléniques dit « Le solo d'aulos fut introduit aux Jeux pythiques en 586 av. J.-C. : Sacadas d'Argos remporta le premier prix […] Cet exercice de musique descriptive devint un indispensable du concours », et le passage sur le nome se trouve dans le répertoire de l'aulos. Aucun passage continu ne couvre les deux",
+      "action": "carte scindée : nouvelle carte 14 sur le solo d'aulos aux Jeux pythiques (586, Sacadas, musique descriptive, estrade, costume), avec l'extrait de la section Jeux panhelléniques ; l'ancienne carte 14 devient la carte 15 et commence par « Le plus célèbre air à programme est le morceau obligatoire de ce concours » ; son extrait est inchangé"
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "Le connecteur « Parmi eux » range Pronomos de Thèbes parmi « les aulètes célèbres qui gagnent bien leur vie » ; la source dit seulement qu'il « a été reconnu comme le meilleur aulète de l'école thébaine », pas qu'il gagnait bien sa vie",
+      "action": "connecteur retiré : « À la fin du Ve siècle av. J.-C., Pronomos de Thèbes est reconnu comme le meilleur aulète de l'école thébaine… » ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "la classe des auloi (au sens large) comprend aussi des flûtes, les syringes",
+      "raison": "la source distingue l'aulos à anche de la classe des auloi au sens large, qui inclut les flûtes. Pour l'aulos lui-même, elle dit « incorrectement traduit par « flûte » », donc le titre reste exact. La précision ne change pas l'idée que le lecteur se fait de l'instrument"
+    },
+    {
+      "sujet": "plusieurs inventeurs mythiques de l'aulos (Hyagnis, Marsyas, Olympos, puis Athéna ou Apollon)",
+      "raison": "la carte 10 écrit « Selon un mythe » : le lecteur sait que le récit d'Athéna n'est qu'une version parmi d'autres"
+    },
+    {
+      "sujet": "aulètes vedettes des Jeux panhelléniques et sous Auguste",
+      "raison": "la carte 18 (ancienne 17) précise que les aulètes célèbres qui gagnent bien leur vie sont « plutôt l'exception », et les cartes 14 et 15 parlent des virtuoses des Jeux pythiques : l'image de la profession n'est pas faussée"
+    },
+    {
+      "sujet": "monaule, plagiaule, aulos phrygien et autres variantes",
+      "raison": "la carte 2 dit que l'aulos est joué « le plus souvent » par paire, et la carte 9 corrigée dit « presque toujours » : rien n'affirme que l'aulos est toujours double"
+    },
+    {
+      "sujet": "le jeu en paire ne sert pas à faire des accords (pas d'harmonie dans la musique antique)",
+      "raison": "aucune carte ne prétend le contraire ; la coupe laisse seulement le lecteur moins informé"
+    }
+  ],
+  "erreurs_source": [
+    "tension non résolue : « entre 450 av. J.-C. et 440 av. J.-C., l'aulos a été banni de l'éducation des citoyens d'Athènes » (Histoire) contre « L'aulos est l'un des deux instruments appris par les jeunes Athéniens, avec la lyre » (Apprentissage, sans date). La carte 17 (ancienne 16) ne reprend que la première phrase, sans contradiction directe",
+    "chronologie floue : Cyclades « entre le IIIe et le IIe millénaire av. J.-C. », puis un instrument similaire « plus d'un millénaire après » avec la XVIIIe dynastie (1550-1292 av. J.-C.), qui appartient encore au IIe millénaire. La carte 3 recopie l'extrait ; ce n'est une contradiction formelle que si l'origine se situe à la fin de la période cycladique, donc carte gardée"
+  ],
+  "remarques": [
+    "Titre « L'aulos, la « flûte double » de l'Antiquité qui n'était pas une flûte » : soutenu à la lettre par « décrit comme « flûte double », ce qui est totalement erroné » et « incorrectement traduit par « flûte » ». La carte 2 (anche battante) et la carte 20 (type clarinette ou hautbois) tiennent la promesse. Le titre n'attribue pas à l'aulos un trait de toute la classe des auloi.",
+    "La source ne met pas en doute l'anecdote des tibicines de la carte 1 : elle la rapporte comme le récit de Tite-Live, au présent de narration. La carte corrigée lui donne le même statut et la place sous l'attribution à Tite-Live.",
+    "Le lien entre la carte 15 (nome pythique) et l'aulos repose sur la carte 14, qui le prouve : solo d'aulos aux Jeux pythiques, Sacadas vainqueur, « exercice de musique descriptive ». Il repose aussi sur la place du passage dans le répertoire de l'aulos. La source n'écrit nulle part en toutes lettres « le nome pythique se joue à l'aulos ».",
+    "Les 15 autres cartes, dont la carte 10 (Athéna, « Selon un mythe ») et la carte 12 (le conditionnel « aurait brisé sa lyre » est gardé), sont conformes à leur extrait.",
+    "Images vérifiées contre images[] de la source : img1 (Banquet Euaion, couverture), img5 (Aulos.jpg, carte 2), img3 (Aulos in osso di cervo, carte 4), img4 (Aulos player Met, carte 9), img2 (Apollon & Marsyas, carte 11). url, auteur, licence et page_commons sont identiques, aucune mention de droits de tiers : rien n'est retiré.",
+    "Avec la carte ajoutée, l'histoire passe à 20 cartes (le plafond). Dans cette liste de remarques et dans omissions_ecartees, les cartes sont numérotées après correction ; dans cartes, elles gardent leur numéro d'avant correction et 1 218 mots. duree_min passe de 5 à 6 (1 218 / 220 ≈ 5,5)."
+  ]
+}

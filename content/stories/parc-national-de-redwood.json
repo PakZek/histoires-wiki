@@ -18,12 +18,15 @@
       "image": "img15"
     },
     {
-      "texte": "Les séquoias à feuilles d'if font partie des plus grands arbres de la planète. Le record de hauteur, 115,5 mètres, est détenu par « Hyperion », du nom d'un titan grec, découvert à l'été 2006 par Chris Atkins et Michael Taylor. À Prairie Creek, le « Grand Arbre » mesure 112,11 mètres. Le plus gros, le « Géant du Nord », atteint un volume de 1 044 m3.",
-      "extrait_source": "Les séquoias à feuilles d'if font partie des plus grands arbres de la planète. Le record de hauteur est détenu par un arbre baptisé « Hyperion », du nom d'un titan de la mythologie grecque, qui mesure 115,5 mètres de hauteur. Il fut découvert pendant l'été 2006 par Chris Atkins et Michael Taylor. D'autres spécimens dépassent les 100 mètres de hauteur, tels le « Grand Arbre » (Tall Tree) qui se situe à Prairie Creek (112,11 mètres). Le plus gros séquoia est le « Géant du Nord » (Del Norte Giant), qui pousse dans le Del Norte Redwoods State Park : son volume atteint 1 044 m3.",
-      "image": "img1"
+      "texte": "La forêt primaire de séquoias couvrait autrefois le littoral de la Californie du Nord sur environ 810 000 hectares, selon les estimations. Il n'en reste aujourd'hui que 34 000 hectares, soit 4 % de la forêt originelle. Ces séquoias à feuilles d'if, présents sur la côte jusqu'en Oregon, sont proches des séquoias géants du centre de la Californie, en particulier de la Sierra Nevada.",
+      "extrait_source": "On estime que la forêt primaire de séquoias couvrait autrefois le littoral de la Californie du Nord sur une superficie d'environ 810 000 hectares. Actuellement il n'en reste que 34 000 hectares, soit 4 % de la forêt originelle. Les parcs naturels en préservent environ 45 %. Les séquoias à feuilles d'if, présents sur la côte jusqu'en Oregon, sont proches des séquoias géants qui poussent dans le centre de la Californie, en particulier dans la chaîne de la Sierra Nevada."
     },
     {
-      "texte": "Les séquoias vivent en moyenne 600 ans, mais certains atteignent 2 000 ans. Cela les range parmi les êtres vivants ayant la plus grande longévité sur la planète. Cette durée de vie exceptionnelle est due à leur résistance aux maladies et aux incendies. Ces arbres bénéficient en effet d'une écorce protectrice et d'une forte teneur en tanin.",
+      "texte": "Les séquoias à feuilles d'if font partie des plus grands arbres de la planète. Le record de hauteur, 115,5 mètres, appartient à « Hyperion », découvert à l'été 2006 par Chris Atkins et Michael Taylor. Le « Grand Arbre », à Prairie Creek, mesure 112,11 mètres. Le plus gros, le « Géant du Nord », pousse dans le Del Norte Redwoods State Park : 1 044 m3.",
+      "extrait_source": "Les séquoias à feuilles d'if font partie des plus grands arbres de la planète. Le record de hauteur est détenu par un arbre baptisé « Hyperion », du nom d'un titan de la mythologie grecque, qui mesure 115,5 mètres de hauteur. Il fut découvert pendant l'été 2006 par Chris Atkins et Michael Taylor. D'autres spécimens dépassent les 100 mètres de hauteur, tels le « Grand Arbre » (Tall Tree) qui se situe à Prairie Creek (112,11 mètres). Le plus gros séquoia est le « Géant du Nord » (Del Norte Giant), qui pousse dans le Del Norte Redwoods State Park : son volume atteint 1 044 m3."
+    },
+    {
+      "texte": "Les séquoias vivent en moyenne 600 ans, mais certains atteignent 2 000 ans. Cela les range parmi les êtres vivants ayant la plus grande longévité sur la planète. Cette durée de vie exceptionnelle est due à leur résistance aux maladies et aux incendies. Ces arbres bénéficient d'une écorce protectrice et d'une forte teneur en tanin.",
       "extrait_source": "Les séquoias vivent en moyenne 600 ans mais certains atteignent 2 000 ans, ce qui range ces arbres dans la catégorie des êtres vivants ayant la plus grande longévité sur la planète. Cette durée de vie exceptionnelle est due à leur résistance aux maladies et aux incendies. Ces arbres bénéficient d'une écorce protectrice et d'une forte teneur en tanin."
     },
     {
@@ -69,7 +72,7 @@
       "extrait_source": "En raison de la forte demande de bois engendrée par la Seconde Guerre mondiale puis par l'urbanisation des années 1950, la création d'un parc national est reportée. Les efforts conjugués de la ligue de protection des séquoias, du Sierra Club et de la National Geographic Society aboutissent finalement dans les années 1960. À cette époque, 90 % de la forêt primaire de séquoias a déjà été exploitée. Sous la pression des lobbies écologistes auprès du Congrès, une loi est adoptée en vue de créer le parc national de Redwood. Le texte est signé par le président Lyndon Johnson le 2 octobre 1968."
     },
     {
-      "texte": "Grâce aux acquisitions de la Save-the-Redwoods League, l'aire protégée s'agrandit de 40 000 hectares. En 1978, le parc gagne encore 19 000 hectares, mais seul un cinquième de ces terres est couvert de forêt primaire : le reste a déjà été reboisé avec des essences non indigènes. En 1994, le parc national et les trois parcs d'État sont fédérés : un dispositif de cogestion unique aux États-Unis.",
+      "texte": "La politique d'acquisition de la Save-the-Redwoods League agrandit l'aire protégée. En 1978, le parc gagne encore 19 000 hectares, mais seul un cinquième de ces terres est couvert de forêt primaire : le reste a déjà été reboisé avec des essences non indigènes. En 1994, le parc national et les trois parcs d'État sont fédérés : un dispositif de cogestion unique aux États-Unis.",
       "extrait_source": "L'aire protégée s'agrandit de 40 000 hectares grâce à la politique d'acquisition de la ligue de protection des séquoias. En 1978, le parc gagne encore 19 000 hectares mais seul un cinquième de ces terres sont couvertes de forêts primaires, le reste ayant déjà été reboisé par des essences d'arbres non indigènes. En 1994, le National Park Service et le California Department of Parks and Recreation décident de fédérer le parc national avec les trois parcs d'État, inaugurant ainsi un dispositif unique aux États-Unis de cogestion."
     },
     {
@@ -92,13 +95,6 @@
       "auteur": "National Park Service Digital Image Archives",
       "licence": "Public domain",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Redwood_National_Park_REDW9373.jpg"
-    },
-    {
-      "id": "img1",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ancient_redwoods_in_Humboldt_State_Park.jpg/1280px-Ancient_redwoods_in_Humboldt_State_Park.jpg",
-      "auteur": "Miguel Vieira from Redwood City, CA, USA",
-      "licence": "CC BY 2.0",
-      "page_commons": "https://commons.wikimedia.org/wiki/File:Ancient_redwoods_in_Humboldt_State_Park.jpg"
     },
     {
       "id": "img6",

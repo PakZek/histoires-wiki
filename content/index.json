@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -8,6 +8,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg"
+    },
+    {
+      "id": "aulos-instrument",
+      "titre": "L'aulos, la « flûte double » de l'Antiquité qui n'était pas une flûte",
+      "theme": "Arts et culture",
+      "duree_min": 6,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Banquet_Euaion_Louvre_G467_n2_cropped.jpg"
     },
     {
       "id": "super-mario-galaxy-2",
@@ -26,12 +34,28 @@
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Princess_Anastasia_of_Greece_and_Denmark.jpg"
     },
     {
+      "id": "accident-aerien-du-16-novembre-1937-a-ostende",
+      "titre": "Une cheminée dans le brouillard : le crash d'Ostende et la famille de Hesse",
+      "theme": "Histoire",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/MatinCatastrophedOstende.jpg/1280px-MatinCatastrophedOstende.jpg"
+    },
+    {
       "id": "sittelle-a-poitrine-blanche",
       "titre": "La Sittelle à poitrine blanche, l'oiseau qui peut descendre les troncs tête la première",
       "theme": "Nature",
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sitta-carolinensis-001.jpg"
+    },
+    {
+      "id": "parc-national-de-redwood",
+      "titre": "Redwood : protéger ce qui reste de la forêt primaire de séquoias",
+      "theme": "Nature",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Redwood_National_Park_REDW9373.jpg/1280px-Redwood_National_Park_REDW9373.jpg"
     }
   ]
 }

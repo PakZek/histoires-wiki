@@ -1,6 +1,6 @@
 {
   "id": "classe-1-500-tonnes",
-  "titre": "Les 1 500 tonnes, sous-marins passés de Vichy aux Alliés",
+  "titre": "Les 1 500 tonnes, sous-marins de Vichy dont les derniers ont rejoint les Alliés",
   "theme": "Histoire",
   "url_source": "https://fr.wikipedia.org/wiki/Classe_1_500_tonnes",
   "revision_wiki": 234654080,
@@ -9,7 +9,7 @@
   "couverture": "img1",
   "cartes": [
     {
-      "texte": "Le 22 juin 1940, quand l'armistice est signé, les vingt-neuf sous-marins français dits « 1 500 tonnes » n'ont coulé aucun navire allemand ou italien. Seul le Poncelet a arraisonné un cargo, le Chemnitz, et l'a conduit à Casablanca. En cause : leur emploi comme escorteurs ou éclaireurs plutôt que comme chasseurs, le respect de la convention de Londres et un matériel défaillant.",
+      "texte": "Le 22 juin 1940, quand l'armistice est signé, les sous-marins français dits « 1 500 tonnes » n'ont coulé aucun navire allemand ou italien. Seul le Poncelet a arraisonné un cargo, le Chemnitz, et l'a conduit à Casablanca. En cause : leur emploi comme escorteurs ou éclaireurs plutôt que comme chasseurs, le respect de la convention de Londres et un matériel défaillant.",
       "extrait_source": "Lorsque l'armistice est signé 22 juin 1940, les vingt-neuf 1 500 tonnes n'ont coulé aucun navire allemand ou italien. Seul le Poncelet est parvenu à arraisonner le cargo Chemnitz et à le conduire à Casablanca. La raison de cet insuccès est l'utilisation des 1 500 tonnes comme escorteurs ou éclaireurs d'escadre, plutôt que comme chasseurs, le respect de la convention de Londres et la défaillance du matériel (avaries de barres de plongée notamment)."
     },
     {
@@ -17,7 +17,7 @@
       "extrait_source": "À l'issue de la Première Guerre mondiale, en partie causée par la course aux armements navals, le traité naval de Washington de 1922 impose aux puissances une limitation du nombre et de la taille de leurs navires de ligne. Dès lors, la France a vu dans les forces sous-marines – exclues de ces limitations – un outil essentiel de la défense de ses côtes et de son empire colonial. Elle développe ainsi la classe Requin de 1 100 tonnes à partir de 1922 mais leur vitesse, notamment, est insuffisante et, d'une manière générale, ils ne valent pas les derniers sous-marins allemands lancés avant 1918."
     },
     {
-      "texte": "Pour succéder aux Requin, la Marine nationale confie à l'ingénieur Léon Roquebert la conception de sous-marins dits de grande croisière. Leur rôle : détruire les communications adverses en attaquant leurs navires, protéger les colonies, surveiller les bases ennemies. Le 1er juillet 1924, le projet M5, celui du Redoutable, est adopté. Il est amélioré un an plus tard avec le projet M6.",
+      "texte": "Pour succéder aux Requin, la Marine nationale confie à l'ingénieur Léon Roquebert la conception de sous-marins dits de grande croisière. Ils doivent détruire les communications adverses en attaquant leurs navires, protéger les colonies et surveiller les bases ennemies, mais aussi éclairer l'escadre de surface dont ils font partie. Le projet M5, celui du Redoutable, est adopté le 1er juillet 1924, puis amélioré un an plus tard avec le projet M6.",
       "extrait_source": "Afin de donner un successeur aux Requin, la Marine nationale commande à l'ingénieur général du génie maritime Léon Roquebert la conception d'un type de sous-marins dits de grande croisière. Leur rôle est de détruire les communications adverses en attaquant leurs navires, protéger les colonies et surveiller les bases adverses. Ils agissent en éclaireurs de l'escadre de surface à laquelle ils appartiennent pleinement. Le Conseil supérieur de la Marine nationale adopte le 1er juillet 1924 le projet M5 (Redoutable et Vengeur), amélioré un an plus tard avec le projet M6 (Pascal et suivants)."
     },
     {
@@ -30,7 +30,7 @@
       "extrait_source": "D'une conception avancée, les 1 500 tonnes possèdent une importante puissance de feu. Ils sont équipés de onze tubes lance-torpilles : quatre fixes d'étrave 550 mm, une plateforme triple orientable de 550 mm sur l'arrière du kiosque et une autre plateforme orientable quadruple sur l'arrière du sous-marin comprenant deux de 550 mm et deux de 400 mm. Les torpilles de 550 mm étaient destinées à être tirées sur des gros navires, celles de 400 mm sur de plus petits bateaux. Les torpilles utilisées sont propulsées par air comprimé jusqu'à 44 nœuds, avec un déclenchement à l'impact. Elles laissent un sillage de gaz à la surface, ce qui permet à la cible de les éviter d'une part et aux escorteurs de localiser le sous-marin d'autre part."
     },
     {
-      "texte": "Les commandes s'étalent en six tranches annuelles. Certains navires sont livrés jusqu'à deux ans en retard. Les disparités et l'absence de standardisation pèseront sur l'entretien, surtout pendant la Seconde Guerre mondiale. Le premier, le Redoutable, est mis en chantier le 1er juillet 1925, lancé le 24 février 1928 et mis en service le 10 juillet 1931.",
+      "texte": "Les commandes s'étalent en six tranches annuelles, chacune légèrement améliorée. Certains navires sont pourtant livrés jusqu'à deux ans en retard. Cet étalement engendre aussi quelques disparités et une absence de standardisation, qui pèseront sur l'entretien, surtout pendant la Seconde Guerre mondiale. Le premier, le Redoutable, est mis en chantier le 1er juillet 1925, lancé le 24 février 1928 et mis en service le 10 juillet 1931.",
       "extrait_source": "Les commandes se sont étalées en six tranches annuelles, chacune bénéficiant de légères améliorations techniques par rapport à la précédente. Cela n'empêche pas un retard dans la livraison allant jusqu'à deux ans pour certains navires et engendre quelques disparités et une absence de standardisation qui auront des conséquences sur l'entretien des sous-marins, particulièrement pendant la Seconde Guerre mondiale. Mis en chantier le 1er juillet 1925, le premier sous-marin, le Redoutable, est lancé le 24 février 1928 et mis en service le 10 juillet 1931.",
       "image": "img4"
     },
@@ -40,8 +40,8 @@
       "image": "img10"
     },
     {
-      "texte": "En septembre, à Dakar, la flotte française affronte les Britanniques et perd deux 1 500 tonnes. Le 23, le Persée lance une torpille sur le HMS Inglefield sans l'atteindre, puis il est coulé par deux destroyers. Le 24, l'Ajax, grenadé, se saborde après l'évacuation de son équipage. Les Britanniques repêchent les marins. Le 25, le Bévéziers endommage le HMS Resolution, qui reste hors de combat près de neuf mois.",
-      "extrait_source": "La flotte française perd deux 1 500 tonnes lors de la bataille de Dakar les 23 et 24 septembre ; le 23, le Persée est coulé par deux destroyers britanniques après avoir lancé une torpille sur le HMS Inglefield sans l'atteindre ; le 24 septembre, l'Ajax est grenadé par plusieurs destroyers qui escortent l'escadre britannique et se saborde après l'évacuation de l'équipage. Dans les deux cas, les équipages sont repêchés par les Britanniques. Le 25, le Bévéziers sous les ordres du capitaine de corvette Lancelot attaque et endommage le HMS Resolution, qui reste hors de combat pendant près de neuf mois.",
+      "texte": "L'armistice prévoit le retour des navires dans leur port pour y être désarmés, mais l'attaque britannique de Mers el-Kébir, le 3 juillet, contraint les Allemands à y renoncer. Les 23 et 24 septembre, à la bataille de Dakar, la flotte française perd deux 1 500 tonnes. Le Persée manque le HMS Inglefield d'une torpille, puis deux destroyers britanniques le coulent. L'Ajax, grenadé, se saborde. Les Britanniques repêchent les deux équipages.",
+      "extrait_source": "Les conditions de l'armistice prévoyaient le retour des bâtiments dans leur port d'origine en vue d'un désarmement mais l'attaque britannique de Mers el-Kébir le 3 juillet a contraint les Allemands à annuler cette disposition. La flotte française perd deux 1 500 tonnes lors de la bataille de Dakar les 23 et 24 septembre ; le 23, le Persée est coulé par deux destroyers britanniques après avoir lancé une torpille sur le HMS Inglefield sans l'atteindre ; le 24 septembre, l'Ajax est grenadé par plusieurs destroyers qui escortent l'escadre britannique et se saborde après l'évacuation de l'équipage. Dans les deux cas, les équipages sont repêchés par les Britanniques.",
       "image": "img2"
     },
     {

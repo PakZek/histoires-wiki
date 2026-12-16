@@ -1,0 +1,90 @@
+{
+  "id": "accident-aerien-du-16-novembre-1937-a-ostende",
+  "revision_wiki": 239637472,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "« le personnel attire l'attention du pilote à l'aide de fusées éclairantes » est donné comme un fait accompli, fidèle à l'extrait, mais contredit dans la section Enquête : selon le pilote Georges Hanet, « une deuxième n'aurait pas pu être allumée et une troisième serait partie trop tard », et « D'autres témoins oculaires rapportent que les fusées éclairantes n'étaient pas visibles en raison de l'épais brouillard » (repris en carte 16)",
+      "action": "texte réécrit : « le personnel tente d'attirer l'attention du pilote à l'aide de fusées éclairantes » (extrait inchangé)"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "le déroulé détaillé du crash (l'aile droite et un moteur traversent le toit, demi-tour, l'appareil s'écrase à 45 m de l'usine) est présenté comme sûr alors que le résumé introductif de la source dit autre chose : « l'appareil s'écrase sur le toit de l'usine, avant de prendre feu et d'être projeté à plusieurs mètres de là »",
+      "action": "texte réduit à ce que disent les deux passages : collision avec la cheminée (vitesse, distance et hauteur selon les témoins, 14 h 47), une aile et un moteur se détachent, l'appareil prend feu et finit sa course à l'écart de l'usine, l'épave sur le dos ; extrait inchangé"
+    },
+    {
+      "numero": 18,
+      "verdict": "imprecis",
+      "probleme": "« Louis et Margaret n'ayant pas d'enfants » recopie une contradiction de la source : la même section dit qu'ils adoptent leur nièce Jeanne (morte en 1939) et que Louis adopte Maurice de Hesse en 1960 ; l'introduction dit qu'il meurt « sans héritier mâle »",
+      "action": "texte réécrit sans « n'ayant pas d'enfants » : adoption de Jeanne et sa mort le 14 juin 1939, extinction de la lignée en 1968 (dit par les deux passages), adoption de Maurice ; extrait étendu au paragraphe sur Jeanne"
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « occupent l'ancien terrain » suit « L'usine de briques n'a pas été conservée » et se lit comme le terrain de l'usine, alors que la source parle de « l'ancien terrain de l'aérodrome »",
+      "action": "texte précisé : « l'ancien terrain de l'aérodrome » (extrait inchangé)"
+    }
+  ],
+  "omissions": [
+    {
+      "sujet": "survie de Jeanne, fille de Georges-Donatus et Cécile, restée à terre, adoptée par Louis et Margaret puis morte en 1939",
+      "passage_source": "Du fait de son très jeune âge, l'enfant ne prend pas part au voyage et est laissée aux soins de sa gouvernante, au château de Wolfsgarten.",
+      "action": "carte 4 complétée (Jeanne reste à Wolfsgarten, extrait étendu) et carte 18 réécrite (adoption, mort le 14 juin 1939) ; sans cela le lecteur ignorait qu'une enfant du couple avait survécu et lisait que Louis et Margaret n'avaient pas d'enfants"
+    }
+  ],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "id": "img1",
+      "raison": "JU-52.jpg est une photo de 2008 (Ju 52 de la Lufthansa, D-CDLH, au salon ILA, selon Commons) : sur la carte 3, qui décrit l'appareil OO-AUB de la Sabena en 1937, et en couverture, elle passerait pour l'avion accidenté ou une image d'époque ; couverture remplacée par img5"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "témoignage du pilote Georges Hanet sur les fusées défaillantes",
+      "raison": "le doute sur les fusées est rendu par la carte 16 et la carte 9 corrigée"
+    },
+    {
+      "sujet": "une vingtaine d'ouvriers indemnes, personne blessé dans l'usine, cheminée restée intacte",
+      "raison": "aucune carte n'évoque de victime au sol ni de destruction de la cheminée ; le bilan reste exact"
+    },
+    {
+      "sujet": "brouillard dissipé sur Bruxelles au moment de l'accident",
+      "raison": "ne fausse pas le récit du déroutement"
+    },
+    {
+      "sujet": "bénévoles soupçonnés de vol des bijoux, indemnité de 250 000 francs, action en justice rejetée en 1958",
+      "raison": "suites secondaires, hors du fil raconté"
+    },
+    {
+      "sujet": "rapatriement des corps, cortège et funérailles du 23 novembre, retrouvailles d'André de Grèce et d'Alice",
+      "raison": "la carte 14 résume les funérailles sans rien affirmer de faux"
+    },
+    {
+      "sujet": "version erronée de The Crown (responsabilité prêtée à Philippe)",
+      "raison": "la carte 19 cite la série seulement comme ayant remis le drame en lumière"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction sur le crash : « l'appareil s'écrase sur le toit de l'usine, avant de prendre feu et d'être projeté à plusieurs mètres de là » (introduction) contre « L'aile droite, ainsi qu'un moteur, se détachent alors du fuselage de l'avion et traversent le toit de l'usine. L'appareil fait un demi-tour, prend feu et s'écrase quelques secondes plus tard à environ 45 mètres de l'usine » (Déroulement)",
+    "contradiction sur la descendance de Louis : « meurt sans héritier mâle en 1968 » (introduction) et « Louis et Margaret n'ayant pas d'enfants » (Postérité) contre « Louis et Margaret adoptent leur nièce » et « En 1960, Louis a toutefois adopté son cousin Maurice de Hesse » (Postérité)",
+    "fusées éclairantes : « le personnel attire l'attention du pilote à l'aide de fusées éclairantes » contre les témoignages de Hanet (deuxième fusée non allumée, troisième trop tard) et d'autres témoins (fusées non visibles)",
+    "Steene situé « à Ostende » (« dans le quartier de Steene, à Ostende ») contre « l'aérodrome de Steene, situé à environ 10 kilomètres d'Ostende »",
+    "tension sur les causes : accident « attribué en premier lieu à une erreur humaine » du pilote (au conditionnel), puis « La conclusion de l'enquête veut que ce soit l'accouchement prématuré de la grande-duchesse Cécile qui ait motivé la décision d'atterrir », alors que la naissance n'est donnée que comme probable (« semble avoir donné naissance durant le vol ») ; la source ne précise pas qui attribue l'accident à l'erreur humaine"
+  ],
+  "remarques": [
+    "Carte 1 : « le pilote ne voit pas la cheminée » est soutenu à la lettre par l'introduction (« un épais brouillard empêche le pilote de voir la cheminée d'une briqueterie ») ; la carte évite la version contredite du crash. Conforme.",
+    "Statut de l'erreur du pilote : la carte 15 garde le passif impersonnel et le conditionnel de la source (« aurait sous-estimé », « aurait oublié ») ; aucune carte n'en fait un aveu ou une conclusion certaine. La carte 17 attribue l'accouchement comme motif à « la conclusion de l'enquête ». Le seul aveu de la source, au conditionnel, est celui du capitaine Daems (carte 16), rendu comme tel.",
+    "Bilan humain : carte 1 « la plupart des membres de la famille », carte 11 « tout l'équipage et tous les passagers sont morts sur le coup » et le nouveau-né avec « semble avoir accouché » : réserves de la source conservées. La source ne donne pas de nombre total de morts ; l'histoire n'en invente pas.",
+    "Carte 4 « leurs fils » : soutenu. L'extrait dit « Georges-Donatus de Hesse-Darmstadt et Cécile de Grèce ont également une fille » juste après la liste, et ailleurs la source parle des « deux neveux » de Louis et des dépouilles de « Georges-Donatus, Cécile et leurs enfants ».",
+    "Carte 7 : « les princes Louis et Alexandre, pages » suit une carte où Louis désigne le marié ; jugé non ambigu (Alexandre et les âges de la carte 4 désignent les enfants, le marié ne peut être page à son propre mariage).",
+    "Images vérifiées : img2 (Ernest-Louis et Éléonore, vers 1905, carte 6) et img5 (une du Matin sur la catastrophe, carte 1, désormais couverture) : auteur, licence et page_commons identiques à la source. Les métadonnées Commons de img5 n'ont pas pu être relues (limite de requêtes), le jugement repose sur le nom du fichier."
+  ]
+}
