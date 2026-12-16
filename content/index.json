@@ -1,6 +1,14 @@
 {
-  "version": 2,
+  "version": 3,
   "histoires": [
+    {
+      "id": "tour-eiffel",
+      "titre": "La tour qu'Eiffel n'a pas conçue",
+      "theme": "Architecture",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg"
+    },
     {
       "id": "nancy-stewart",
       "titre": "Nancy Stewart, l'héritière de l'Ohio devenue princesse de Grèce",

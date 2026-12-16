@@ -27,7 +27,11 @@ Pour chaque carte :
    un qualificatif, une émotion prêtée à quelqu'un…).
 2. Pour chaque affirmation, cherche son appui d'abord dans `extrait_source`, puis dans le reste
    de `texte` de la source.
-3. Donne un verdict à la carte :
+3. Cherche aussi si **un autre passage de la source contredit** l'affirmation (deux dates, deux
+   bilans, deux chiffres). Les articles longs se contredisent souvent. Une carte fidèle à son
+   extrait mais contredite ailleurs est `imprecis` : ne garde que ce que disent les deux
+   passages, ou retire le fait.
+4. Donne un verdict à la carte :
 
 | Verdict | Quand |
 |---|---|
@@ -45,6 +49,9 @@ Seuils :
   référents ambigus apparaissent.
 - **Connecteurs** : « pourtant », « car », « comme », « pour » (finalité), « ensuite »,
   « aussitôt » sont des affirmations. Non soutenus par la source → `imprecis`.
+- **Compression** (« concours pour une tour » au lieu de « concours pour étudier la possibilité
+  d'élever une tour ») : `conforme` si le lecteur n'en retire pas une idée fausse, surtout sur
+  le sujet du titre ou de l'accroche ; sinon `imprecis`.
 - **Qualificatif omis** sans changer le sens (« bois ouverts » → « bois ») : `conforme`.
   Omis en changeant le sens (« extra-conjugale », « parfois », « selon certaines sources ») :
   `imprecis`.
@@ -69,7 +76,9 @@ Seuils :
 - **Accroche et fin** : la carte 1 et la dernière carte respectent-elles les mêmes règles que
   les autres (elles sont les plus tentées d'en rajouter) ?
 - **Images** : pour chaque carte illustrée, retrouve l'image dans `images[]` de la source
-  (même `id`) et vérifie que son `fichier` correspond au sujet de la carte. À retirer :
+  (même `id`) et vérifie que son `fichier` correspond au sujet de la carte, et que `auteur`,
+  `licence` et `page_commons` sont identiques à la source (l'`url` peut différer par
+  normalisation). À retirer :
   - une image hors sujet ;
   - une image trompeuse : autre lieu ; personne absente du récit qui passerait pour un
     personnage de la carte ; photo actuelle sur une carte qui raconte un événement passé
@@ -131,13 +140,21 @@ Une histoire `rejetee` n'est pas corrigée plus avant : elle sera régénérée.
   "images_retirees": [
     { "id": "img4", "raison": "montre une autre princesse, absente du récit" }
   ],
-  "erreurs_source": ["la source donne neuf ans en 1908 à un enfant né en 1902"],
+  "omissions_ecartees": [
+    { "sujet": "scandale de Panama", "raison": "hors du fil raconté, ne fausse pas le sujet" }
+  ],
+  "erreurs_source": [
+    "contradiction : « aucun accident mortel » (Bilan) contre « un seul accident mortel » (Accidents)",
+    "la source donne neuf ans en 1908 à un enfant né en 1902"
+  ],
   "remarques": ["…"]
 }
 ```
 
 `cartes` ne liste que les cartes qui n'étaient pas `conforme` au départ (avec leur numéro
-d'avant correction). `titre.verdict` vaut `conforme` ou `modifie`. Listes vides si rien à
+d'avant correction). `omissions` ne liste que les omissions corrigées ; celles examinées puis
+jugées sans effet vont dans `omissions_ecartees`. `erreurs_source` liste les contradictions et
+erreurs de la source rencontrées. `titre.verdict` vaut `conforme` ou `modifie`. Listes vides si rien à
 signaler. `remarques` est une liste de phrases courtes.
 
 Si tu as besoin de fichiers de travail, mets-les dans un dossier temporaire dédié à cet `<id>`,
