@@ -1,0 +1,82 @@
+{
+  "id": "projet-mapping-en-republique-democratique-du-congo",
+  "revision_wiki": 240626982,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« ne doit pas seulement être grave » perd la sélection des violations « les plus graves » ; « Le rapport en recense 617 » suit « Celles qui ne reposent que sur une seule source restent dehors » : le pronom « en » peut se rattacher aux violations exclues, alors que la source parle de « 617 exactions violentes et graves »",
+      "action": "texte réécrit avec les termes de l'extrait : violations les plus graves et renseignées par au moins deux sources, inventaire de 617 exactions violentes et graves"
+    },
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "« publié le 1er octobre 2010 » recopie un côté d'une contradiction de la source, dont l'introduction dit « publié en août 2010 »",
+      "action": "date de publication retirée du texte et de l'extrait"
+    },
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "« Selon le rapport » affaiblit la source, qui dit que ces attaques « sont largement documentées dans la première partie du rapport »",
+      "action": "« Le rapport documente largement des attaques systématiques et des massacres de grande ampleur »"
+    },
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "la position du rapport sur la qualification de génocide (« Le rapport précise… Il ajoute… ») est présentée sans attribution, comme un constat de l'histoire",
+      "action": "carte ouverte par « Selon le rapport », arguments pour (au conditionnel, sous réserve d'un tribunal) et contre conservés à égalité"
+    },
+    {
+      "numero": 16,
+      "verdict": "imprecis",
+      "probleme": "« Il porte de graves accusations » : « Il » se rattache au rapport, alors que la source a pour sujet Le Monde ; « notamment » omis, la liste des quatre pays devient fermée",
+      "action": "phrase reformulée sur la construction de la source (« publie des extraits du rapport et porte de graves accusations »), « notamment » rétabli"
+    },
+    {
+      "numero": 20,
+      "verdict": "imprecis",
+      "probleme": "« pour payer des indemnités » sans dire lesquelles : après la carte 19 (fonds congolais), le lecteur ne sait pas que ce sont les 325 millions dus par l'Ouganda selon la CIJ pour les crimes de son armée de 1998 à 2003 ; attribution de la création du FRIVAO au gouvernement ougandais douteuse dans la source",
+      "action": "condamnation par la CIJ ajoutée depuis le même paragraphe, créateur du fonds non nommé, extrait étendu en conséquence"
+    }
+  ],
+  "omissions": [],
+  "titre": { "verdict": "conforme", "probleme": "", "action": "" },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "rejet du rapport par le Burundi (20 septembre 2010) et l'Ouganda (24 septembre 2010), accueil favorable du gouvernement congolais, de plus de 200 ONG congolaises, d'Amnesty International et de Human Rights Watch",
+      "raison": "la carte 16 cite les quatre pays mis en cause et les « vives réactions », la carte 17 la réaction rwandaise, que la source dit la plus violente ; le lecteur est moins informé mais n'a pas d'idée fausse"
+    },
+    {
+      "sujet": "mandat limité : ne pas « obtenir des preuves qui seraient admissibles comme telles devant un tribunal » mais formuler des « hypothèses initiales d'enquête »",
+      "raison": "la carte 6 dit que l'enquête n'attribue pas de responsabilités individuelles et la carte 15 renvoie la qualification de génocide à un tribunal compétent"
+    },
+    {
+      "sujet": "section « Crimes de génocide » : éléments jugés « accablants, s'ils venaient à être prouvés », et refus de voir dans le ciblage des seuls hommes ou les départs autorisés une disculpation (« ne saurait disculper »)",
+      "raison": "la carte 15 rend déjà les deux positions, à égalité et sous réserve d'un tribunal ; un extrait ne peut franchir le titre de section qui sépare les deux passages"
+    },
+    {
+      "sujet": "contenu des recommandations (mécanisme judiciaire mixte, commission non judiciaire, réparations, assainissement des services de l'État)",
+      "raison": "hors du fil raconté ; les cartes 18 et 19 parlent de leur non-application sans en fausser la nature"
+    },
+    {
+      "sujet": "condamnation de Constant Mutamba pour détournement",
+      "raison": "détail présenté avec une coquille et une nationalité douteuse (« ministre de la juste ougandais ») ; la carte 20 s'arrête à l'enquête du CREFDL"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « Le rapport du projet, publié en août 2010 » (introduction) contre « La version finale est rédigée en août 2010, et publiée le 1er octobre 2010 » (Déroulement)",
+    "contradiction : « En juin 2001, le président Laurent-Désiré Kabila est assassiné » (Contexte historique) contre « août 1998- janvier 2000 : la deuxième guerre du Congo, de ses débuts à la mort du président Laurent-Désiré Kabila » puis « janvier 2001– juin 2003 » (Période couverte), qui laisse aussi l'année 2000 hors des quatre périodes",
+    "« 617 violences et crimes avérés » (introduction) contre « 617 exactions violentes et graves » (Méthodologie) ; « avérés » cadre mal avec un mandat qui exclut d'obtenir des preuves admissibles devant un tribunal",
+    "« Le gouvernement ougandais créé alors le Fonds… (FRIVAO) » et « L'ancien ministre de la juste ougandais, Constant Mutamba » : coquilles (« créé », « juste ») et rattachement national non vérifiable dans la source ; l'histoire évite ces détails sans les corriger",
+    "« une grand part des fonds » : coquille"
+  ],
+  "remarques": [
+    "Carte 11 (Kisangani) jugée conforme : le paragraphe source donne le bilan sans « selon le rapport », dans la section « Principales violations recensées dans le rapport » ; l'extrait ne peut citer ce titre, aucune attribution n'a été ajoutée.",
+    "Carte 14 jugée conforme : « Le rapport note » rendu par « documente » ; la précision que certaines violations ont eu lieu lors de combats contre des milices banyamulenges soutenues par le Rwanda est coupée sans fausser le fait.",
+    "Le génocide de 1994 est nommé « génocide des Tutsis par les Hutus » dans la source ; la carte 4 garde « génocide des Tutsis » sans généralisation.",
+    "Image img1 (Palais Wilson, Genève) gardée en couverture : présente dans les images de l'article, ni personne ni victime ; le texte source ne nomme pas ce bâtiment. Aucune autre image ajoutée.",
+    "Aucune carte ajoutée ni supprimée : 20 cartes, 1 185 mots après correction (1 187 avant)."
+  ]
+}

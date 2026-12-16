@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -88,6 +88,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Princess_Anastasia_of_Greece_and_Denmark.jpg"
+    },
+    {
+      "id": "projet-mapping-en-republique-democratique-du-congo",
+      "titre": "Rapport Mapping : dix ans de violences au Congo, recensées par l'ONU",
+      "theme": "Histoire",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Geneve_Palais_Wilson_2011-07-29_12_55_33_PICT3624.JPG/1280px-Geneve_Palais_Wilson_2011-07-29_12_55_33_PICT3624.JPG"
     },
     {
       "id": "accident-aerien-du-16-novembre-1937-a-ostende",
