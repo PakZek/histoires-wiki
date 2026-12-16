@@ -1,8 +1,5 @@
 # Dantzig et Prusse-Occidentale, une zone de non-droit nazie
 
-![Albert_Forster_in_white_uniform.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Albert_Forster_in_white_uniform.jpg/1280px-Albert_Forster_in_white_uniform.jpg)
-<sub>Auteur inconnu · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Albert_Forster_in_white_uniform.jpg)</sub>
-
 *Histoire · 5 min · 19 cartes* — [article source](https://fr.wikipedia.org/wiki/Reichsgau_Danzig_Westpreu%C3%9Fen) (révision 241714194)
 
 ## Carte 1

@@ -90,7 +90,7 @@ Chaque carte porte un `extrait_source` : le passage de la source qui prouve ce q
 |---|---|
 | Cartes | **environ 18**, jamais plus de 20 (le validateur accepte 15-20) |
 | Mots par carte | **environ 60** (le validateur accepte 45-75) |
-| Total | ~1 000 à 1 150 mots (18 × 60 ≈ 1 080) |
+| Total | ~1 000 à 1 150 mots (18 × 60 ≈ 1 080). **Maximum 1 200** : le validateur refuse au-delà |
 | `duree_min` | arrondi de (total de mots ÷ 220), en pratique `5` |
 | Temps | présent de narration comme temps de base. Passé composé pour ce qui est antérieur au moment raconté, imparfait pour l'arrière-plan, conditionnel pour une information rapportée (« selon certaines sources, elle aurait… »). Les citations gardent leur temps d'origine. |
 | Voix | troisième personne, ton neutre et vivant. Pas de « vous », pas de « nous » |

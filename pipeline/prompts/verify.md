@@ -99,7 +99,9 @@ Seuils :
 | titre qui exagère | réécris-le, note-le dans `titre` du rapport |
 
 Garde les règles de forme de `generate.md` (50-70 mots par carte, 16-20 cartes, mêmes temps et
-voix). Après les corrections, lance `python3 pipeline/validate.py content/stories/<id>.json`
+voix). **Une correction ne doit pas allonger l'histoire** : 20 cartes et 1 200 mots au maximum
+(le validateur refuse au-delà). Si tu ajoutes une carte pour une omission, retire ou fusionne
+la carte la moins utile au fil, et dis laquelle dans `remarques`. Après les corrections, lance `python3 pipeline/validate.py content/stories/<id>.json`
 (ou `python` selon ta machine) et corrige jusqu'au ✓.
 
 ## 4. Verdict global
