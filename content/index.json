@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -16,6 +16,14 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pile_romaine_Labarthe_2.jpg/1280px-Pile_romaine_Labarthe_2.jpg"
+    },
+    {
+      "id": "arumbayas",
+      "titre": "Arumbayas : la tribu fictive de Tintin et sa langue tirée du dialecte bruxellois",
+      "theme": "Arts et culture",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cultures_pr%C3%A9colombiennes_MRAH_Chimu_Herg%C3%A9_02_10_2011_B.jpg/1280px-Cultures_pr%C3%A9colombiennes_MRAH_Chimu_Herg%C3%A9_02_10_2011_B.jpg"
     },
     {
       "id": "david-golder",

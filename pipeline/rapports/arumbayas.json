@@ -1,0 +1,45 @@
+{
+  "id": "arumbayas",
+  "revision_wiki": 239996659,
+  "verdict": "publiable",
+  "cartes": [],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "lectures favorables d'Apostolidès (suite), Caillois, Skilling et Marguerat (« approche ethnologique respectueuse », continuité entre colonisation espagnole et spoliations du XXe siècle)",
+      "raison": "la carte 15 rend déjà le versant favorable (« bons sauvages », Tintin infirme la réputation de férocité, Apostolidès) face à la critique d'Angenot (carte 14) ; le lecteur n'en retire pas d'idée fausse"
+    },
+    {
+      "sujet": "traductions divergentes de l'arumbaya (au moins quatre auteurs, De Gheyndt, Fontaine, Soumois)",
+      "raison": "l'histoire ne donne aucune traduction, donc aucun fait contesté n'est repris ; coupe sans effet sur le sens"
+    },
+    {
+      "sujet": "fétiche comme MacGuffin, Samuel Goldwood, fétichisme marchand, extinction d'une langue orale et phrase d'Amadou Hampâté Bâ",
+      "raison": "analyses complémentaires, leur absence ne fausse pas le sujet"
+    },
+    {
+      "sujet": "essai secret du médicament de Tournesol pendant le dîner",
+      "raison": "détail de l'intrigue, hors du fil sur la tribu"
+    }
+  ],
+  "erreurs_source": [
+    "coquille : « installée sur la côté nord du Pérou » pour « côte » ; la carte 10 écrit « côte » sans changer le sens",
+    "coquille : « la réputation de barbarie et de férocité que leurs prêtent » pour « leur prêtent » ; la carte 15 écrit « leur »"
+  ],
+  "remarques": [
+    "Carte 1 : « qu'il connaît bien », « l'a durablement marqué » et « s'est ensuite aussi amusé » sont tous les trois dans l'extrait, mot pour mot ; seul « ce dialecte » devient « le marollien », qui désigne la même chose. Pas de remplissage.",
+    "Remplissage (appréciation, commentaire, transition ou adverbe d'insistance absents de la source) : aucun relevé dans les 18 cartes ; les connecteurs « ensuite », « également », « au contraire », « pour autant » et « au premier abord » viennent tous de la source.",
+    "Fiction : la carte 2 dit la tribu et le San Theodoros fictifs, la carte 3 le livre de Walker fictif, et les affirmations de Walker lui sont attribuées (« Son auteur indique ») ; la carte 11 oppose Ridgewell au « véritable » Percy Fawcett. Rien n'est présenté comme réel.",
+    "Carte 4 : la source écrit la phrase sur la chasse au curare juste après la description de Walker, mais hors de « l'auteur indique que » et sans attribution, à l'indicatif ; « réputés » est aussi dans la source. La carte reprend ces phrases telles quelles, dans le cadre fictif posé par les cartes 2 et 3 ; conforme.",
+    "Critiques : « gentillets et un tant soit peu demeurés » est attribué à Marc Angenot (carte 14), l'unité du récit et l'écho à Walter Benjamin à Benoît Peeters (cartes 16 et 17), l'« anthropologie tintinienne » à Apostolidès (carte 15). « Bons sauvages », « paternaliste » et « ne semble guère mieux traiter » ne sont attribués à personne dans la source ; les cartes les gardent dans la voix de la source, sans leur inventer d'auteur.",
+    "Carte 16 : « Dès Les Cigares du pharaon » devient « Dans » et la raison du rôle secondaire est coupée : compression sans idée fausse.",
+    "Carte 17 : la description du fétiche « transformé en marchandise et reproduit à l'infini » vient de la voix de la source ; la carte la place en apposition à « l'image du fétiche » que Peeters commente, ce qui ne change pas ce que Peeters affirme.",
+    "Image img2 (statuette chimú, photo de 2011 au musée) : elle correspond à la carte 10, qui décrit la statuette ; auteur, licence et page_commons sont identiques à la source. Conservée, et aussi comme couverture."
+  ]
+}
