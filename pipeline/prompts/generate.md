@@ -135,7 +135,8 @@ Pour départager, prends le thème de **ce que raconte l'histoire**, pas de la n
   `Sciences`, athlète → `Sport`) ; sinon `Histoire` ;
 - un monument dont l'histoire raconte la construction et la vie : `Architecture` ; un monument
   surtout connu pour un événement : `Histoire` ;
-- une espèce vivante : `Nature`.
+- une espèce vivante : `Nature` ;
+- une œuvre (livre, film, album, jeu vidéo) : `Arts et culture`.
 
 ## Images
 
