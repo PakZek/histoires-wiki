@@ -37,7 +37,7 @@ Pour chaque carte :
 |---|---|
 | `conforme` | toutes les affirmations sont dans l'extrait, avec les mêmes nuances |
 | `extrait_incomplet` | tout est dans la source, mais une partie hors de l'extrait |
-| `imprecis` | appui réel mais déformé : chiffre arrondi, nuance perdue (« probablement » disparu), superlatif ajouté, causalité ou finalité ajoutée, chronologie inversée, **référent ambigu** (un pronom, « le couple », « en » qui se rattache au mauvais nom, y compris en lisant la carte à la suite de la précédente) |
+| `imprecis` | appui réel mais déformé : chiffre arrondi, nuance perdue (« probablement » disparu), superlatif ajouté, causalité ou finalité ajoutée, chronologie inversée, **remplissage** (appréciation, commentaire, transition ou adverbe d'insistance absents de la source : « une page se tourne », « bel et bien »), temps ou mode changé (« aura provoqué » devenu « aurait provoqué »), **référent ambigu** (un pronom, « le couple », « en » qui se rattache au mauvais nom, y compris en lisant la carte à la suite de la précédente) |
 | `non_soutenu` | au moins une affirmation absente de la source : fait extérieur, détail inventé, dialogue, pensée, émotion |
 
 Sois littéral. « Construite en deux ans » n'est pas soutenu par « les travaux débutent en 1887

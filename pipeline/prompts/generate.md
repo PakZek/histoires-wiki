@@ -47,6 +47,15 @@ Ne modifie jamais ce fichier, ni `pipeline/validate.py`, ni `pipeline/schema/`, 
 8. **Un fait contesté reste contesté.** Une anecdote dont la source doute (« l'existence n'est
    pas prouvée », « selon la légende ») n'apparaît qu'avec ce doute, et ne sert jamais
    d'accroche ni de titre.
+9. **Pas de remplissage.** Chaque phrase porte un fait de son extrait. Une phrase qui
+   commente, apprécie, insiste ou fait transition est interdite, même pour atteindre la
+   longueur : une carte courte mais exacte vaut mieux. Exemples refusés en relecture :
+   « Ce lieu est riche d'une histoire ancienne », « Une page se tourne », « Dès cette période,
+   ces forges existent bel et bien », « pas fermé la porte à tout apport ». Mêmes règles pour
+   les adverbes d'insistance (« bel et bien », « véritablement », « déjà ») absents de la source.
+10. **Garde le temps et le mode de la source quand ils portent le sens.** « Aura provoqué »
+   (bilan) n'est pas « aurait provoqué » (rumeur). Le conditionnel est réservé à ce que la
+   source présente elle-même comme incertain ou rapporté.
 
 ## Quand la source se contredit ou se trompe
 
@@ -147,7 +156,13 @@ Pour départager, prends le thème de **ce que raconte l'histoire**, pas de la n
 - Une image illustre une carte seulement si son nom de fichier montre ce dont parle la carte.
   Une photo générale du sujet (l'espèce, le monument, la personne) convient aux cartes qui
   décrivent le sujet lui-même, pas aux cartes sur un événement précis. Dans le doute, pas
-  d'image. 4 à 8 cartes illustrées suffisent.
+  d'image. 4 à 8 cartes illustrées suffisent, mais moins d'images valent mieux qu'une image
+  trompeuse.
+- **Photo actuelle, récit passé** : une photo récente (date de prise de vue dans le nom de
+  fichier ou une année récente) ne va pas sur une carte qui raconte un événement ou une époque
+  passés : le lecteur la prendrait pour un document d'époque. Elle convient à une carte qui
+  décrit l'état actuel ou le sujet en général. Une photo d'un bâtiment qui existe toujours va
+  sur une carte qui décrit ce bâtiment, pas sur celle qui raconte sa construction.
 - Une image n'illustre qu'**une** carte. La couverture peut aussi illustrer une carte.
 - Écarte une image dont le champ `auteur` mentionne des droits de tiers (« permission »,
   « droits réservés », © d'une œuvre ou d'un éclairage) : la licence affichée ne suffit pas.
@@ -191,6 +206,9 @@ dépôt : d'autres générations peuvent tourner en parallèle.
 3. Fais le plan des cartes (pour toi, pas dans un fichier) : pour chacune, le fait et le passage
    source qui le prouve.
 4. Écris `content/stories/<id>.json`.
+   Puis relis chaque carte phrase par phrase : pour chaque phrase, quel passage de son extrait
+   la dit ? Supprime ou réécris toute phrase sans réponse (règle 9), tout mot de liaison sans
+   appui (règle 5) et tout changement de temps ou de mode (règle 10).
 5. Lance `python3 pipeline/validate.py content/stories/<id>.json` (ou `python` selon ta
    machine) et corrige chaque erreur.
    Une erreur « citation non exacte » se corrige en recopiant le passage depuis la source,
