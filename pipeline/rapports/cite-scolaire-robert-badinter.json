@@ -1,0 +1,68 @@
+{
+  "id": "cite-scolaire-robert-badinter",
+  "revision_wiki": 240047729,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "Phrase de remplissage finale « Ce lieu est riche d'une histoire ancienne, bien avant l'arrivée des élèves » : « riche d'une histoire ancienne » est une appréciation de la source, et « bien avant l'arrivée des élèves » est une déduction tirée d'un autre passage (lycée installé à la Libération), absente de l'extrait. « à Blois » est aussi hors de l'extrait. La carte recopie en outre « maladredrie Saint-Lazare », forme isolée de la source (probable coquille), sans la signaler.",
+      "action": "Phrase de remplissage, « à Blois » et le nom « maladredrie » retirés ; carte complétée avec la vente de 1791 et l'achat par Nicolas Chambon de Monteaux (phrase suivante de la source, extrait étendu). Fusion avec l'ancienne carte 2."
+    },
+    {
+      "numero": 4,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu : « Elle abrite aujourd'hui l'administration » suit « la villa Lunier est ajoutée à la villa Saint-Lazare, dont elle double la superficie » ; « Elle » peut désigner la villa Saint-Lazare, alors que la source parle de la villa Lunier.",
+      "action": "Texte réécrit : « Cette villa Lunier, actuel bâtiment Lunier, abrite aujourd'hui l'administration de la cité scolaire. »"
+    },
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "« création d'un collège royal ... en 1581 » : fidèle à l'extrait mais contredit par l'introduction de la source (« collège royal fondé par Henri III en 1587 »). En donnant 1581 pour la création et 1587 pour l'ouverture, la carte tranche la contradiction.",
+      "action": "Date de création retirée ; la carte garde ce que disent les deux passages (collège royal créé par Henri III, par lettres patentes, ouvert le 1er avril 1587)."
+    },
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "« il reçoit son nom actuel, Augustin-Thierry » recopie une formule de la source devenue fausse pour le lycée, renommé Robert-Badinter en janvier 2025 (dernière carte et titre de l'histoire) : l'histoire se contredisait.",
+      "action": "« son nom actuel » remplacé par « le nom d'Augustin-Thierry »."
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu : « la salle capitulaire de l'école » (1810, Bourg-Moyen) se rattache, pour le lecteur, à « la salle capitulaire » du château Saint-Lazare présentée en carte 3, site qui n'était pas encore une école en 1810.",
+      "action": "Texte précisé : « dans la salle capitulaire de l'école du Bourg-Moyen » (l'école est au Bourg-Moyen depuis 1808, carte précédente)."
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "« Une page se tourne » : formule d'appréciation absente de la source. Le rappel « attribué en 1872 en hommage à l'historien blésois, l'un de ses plus célèbres élèves » est hors de l'extrait (il vient de la carte 7) ; l'historien n'est pas nommé, et « ses » rattache Augustin Thierry au collège actuel, que l'histoire n'a jamais présenté.",
+      "action": "Carte réécrite sur un extrait plus large du même paragraphe : création du collège d'enseignement général (1963) et de la section technique (1964), qui font d'Augustin-Thierry une cité scolaire, puis renommage de janvier 2025. Le rappel de 1872 est retiré ; le nom Augustin-Thierry reste un référent établi en carte 7 (désormais 6)."
+    }
+  ],
+  "omissions": [],
+  "titre": { "verdict": "conforme", "probleme": "", "action": "" },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    { "sujet": "résultats aux examens (« lycée moyen », lycée professionnel classé 8e sur 8 en 2017)", "raison": "hors du fil historique et architectural raconté ; l'histoire n'affirme rien sur la qualité de l'établissement" },
+    { "sujet": "rôle de M. Blackmore dans le classement des bâtiments Hugo et Lunier", "raison": "la carte sur l'inscription de 1992 n'attribue cette inscription à personne ; rien de faux n'est affirmé" },
+    { "sujet": "destruction du collège du Bourg-Moyen racontée par Hubert-Fillay, plaques commémoratives", "raison": "l'incendie de juin 1940 est déjà raconté ; détail sans effet sur le sens" },
+    { "sujet": "baisse des effectifs depuis la fin des années 1980", "raison": "déjà présente dans la carte sur les effectifs de la rentrée 2024" }
+  ],
+  "erreurs_source": [
+    "contradiction : « création, par lettres patentes, d'un collège royal à Blois par Henri III en 1581 » (Histoire) contre « collège royal fondé par Henri III en 1587 » (introduction)",
+    "contradiction : partenariat avec le Hochrhein Gymnasium de Waldshut « En 1957 » (Échanges et voyages) contre « Waldshut, en Allemagne (1958) » (Histoire)",
+    "« Son nom actuel lui est attribué le 30 septembre 1872 » : formule dépassée par la même source, qui indique qu'en janvier 2025 le lycée prend le nom de Robert-Badinter",
+    "« la maladredrie Saint-Lazare » : forme isolée, probable coquille ; non reprise dans l'histoire",
+    "inscription des bâtiments : « les éléments historiques sont inscrits à l'Inventaire général en 1992 » après l'opposition de l'association, alors qu'un autre passage dit que M. Blackmore parvient « à faire classer les bâtiments Hugo et Lunier à l'Inventaire général » (verbe et artisan différents)",
+    "« la salle capitulaire de l'école » (1810) est ambiguë dans la source, qui emploie aussi « salle capitulaire » pour la salle voûtée du bâtiment Hugo"
+  ],
+  "remarques": [
+    "Anciennes cartes 2 et 3 conformes mais redondantes (« Cédé à plusieurs reprises » et la vente au banquier répétés) : leur contenu est réparti entre les nouvelles cartes 1 et 2, l'histoire passe de 19 à 18 cartes et de 1 046 à 1 012 mots.",
+    "Aucune carte ne date le partenariat avec Waldshut ni la création du collège royal : les deux contradictions de la source ne sont pas tranchées.",
+    "Anciennes cartes 15 et 18 citent toutes deux le pic de près de 2 500 élèves : répétition conservée, chaque carte est soutenue par son extrait.",
+    "L'extrait de la dernière carte fait 799 caractères, à la limite des 800 : c'est le plus court passage qui couvre à la fois la création de la cité scolaire (1963-1964) et le renommage de 2025 ; il contient la date 1958, que la carte ne reprend pas.",
+    "Images vérifiées contre la source (même id, fichier, auteur, licence, page_commons, url) : img1 Villa Lunier (couverture, carte 3), img4 bâtiment Hugo (carte 2), img3 portrait d'Augustin Thierry (carte 6), img8 bâtiment Lavoisier (carte 9), img11 bâtiments Curie et Descartes (carte 12), img10 façade On-Off du bâtiment Vinci (carte 16). Photos actuelles gardées : chaque carte nomme le bâtiment actuel ou la façade qui existe encore ; aucun auteur ne mentionne de droits de tiers.",
+    "La source ne dit pas qui est Robert Badinter : l'histoire ne le dit pas non plus."
+  ]
+}

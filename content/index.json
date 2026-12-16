@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -56,6 +56,14 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": null
+    },
+    {
+      "id": "cite-scolaire-robert-badinter",
+      "titre": "De la léproserie au lycée Robert-Badinter, l'histoire d'un site de Blois",
+      "theme": "Histoire",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Villa_Lunier.JPG/1280px-Villa_Lunier.JPG"
     },
     {
       "id": "faverges",
