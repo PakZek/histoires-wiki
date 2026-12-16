@@ -46,7 +46,7 @@
       "description": "Identifiant de la révision Wikipédia utilisée, pour figer la source."
     },
     "licence_texte": { "const": "CC BY-SA 4.0" },
-    "duree_min": { "type": "integer", "minimum": 3, "maximum": 7 },
+    "duree_min": { "type": "integer", "minimum": 3, "maximum": 5 },
     "couverture": {
       "type": "string",
       "description": "Identifiant d'une image de la liste images, utilisée sur l'accueil."

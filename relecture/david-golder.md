@@ -3,7 +3,7 @@
 ![Irene_Nemirovsky_25yo.jpg](https://upload.wikimedia.org/wikipedia/commons/b/b2/Irene_Nemirovsky_25yo.jpg)
 <sub>unknown, this is a scan of a family photo · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Irene_Nemirovsky_25yo.jpg)</sub>
 
-*Arts et culture · 6 min · 20 cartes* — [article source](https://fr.wikipedia.org/wiki/David_Golder) (révision 241405105)
+*Arts et culture · 5 min · 18 cartes* — [article source](https://fr.wikipedia.org/wiki/David_Golder) (révision 241405105)
 
 ## Carte 1
 
@@ -102,16 +102,6 @@ Bernard Grasset sait que le roman d'argent, a fortiori si les protagonistes sont
 
 ## Carte 10
 
-Grasset entrevoit le profit à tirer d'une auteure jeune accouchée, une émigrée russe écrivant en français, « une Juive enfin, sans complaisance pour les siens ». En une demi-heure est signé un contrat qui l'engage pour ses trois prochains ouvrages. David Golder sera le quatrième volume de la collection « Pour mon Plaisir », que l'éditeur réserve à ses « coups de cœur ».
-
-<details><summary>Extrait source</summary>
-
-> Grasset entrevoit le profit à tirer du fait que l'auteur de ce sombre roman fort peu sentimental soit une jeune accouchée, une émigrée russe écrivant en français, « une Juive enfin, sans complaisance pour les siens ». En une demi-heure est signé un contrat qui engage Némirovsky pour ses trois prochains ouvrages. En attendant, David Golder sera le quatrième volume de la collection « Pour mon Plaisir », que Grasset réserve à ses « coups de cœur » et qui vient d'accueillir Jacques Chardonne (Les Varais), Jean Cocteau (Les Enfants terribles) et Jean Giono (Un de Baumugnes).
-
-</details>
-
-## Carte 11
-
 En vitrine pour Noël au prix de 15 francs, le livre connaît un succès de librairie. Le contexte de cette fin d'année 1929 l'explique en partie. En octobre, les esprits ont été frappés par le krach boursier, puis en novembre par les révélations du Canard enchaîné sur la faillite frauduleuse d'Albert Oustric. Les aventures de David Golder semblent y faire écho.
 
 ![Economie,_aandelen,_beurzen,_SFA001018144.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Economie%2C_aandelen%2C_beurzen%2C_SFA001018144.jpg/1280px-Economie%2C_aandelen%2C_beurzen%2C_SFA001018144.jpg)
@@ -123,7 +113,7 @@ En vitrine pour Noël au prix de 15 francs, le livre connaît un succès de libr
 
 </details>
 
-## Carte 12
+## Carte 11
 
 Certains critiques cherchent en Golder les ressorts du « Juif d'argent », personnage type à la Balzac, et manquent la réflexion désabusée sur le monde des affaires. André Thérive, premier à parler de « chef-d'œuvre », comprend que le héros ne tient pas à la fortune. Le roman retrace selon lui l'agonie d'un « homme qui n'a pas su vivre et n'ose pas mourir ».
 
@@ -133,7 +123,7 @@ Certains critiques cherchent en Golder les ressorts du « Juif d'argent », pers
 
 </details>
 
-## Carte 13
+## Carte 12
 
 Némirovsky ne craint pas d'attribuer à ses personnages des motivations censées être proprement juives, comme un appétit du gain venu, selon elle, d'une peur d'être chassé de partout. Cela apporte de l'eau au moulin d'une droite nationaliste volontiers antisémite. Brandissant l'identité de l'auteure comme une garantie de véracité, beaucoup voient dans David Golder la confirmation de leurs préjugés sur les Juifs.
 
@@ -145,7 +135,7 @@ Brandissant l'identité de l'auteur comme une garantie de véracité, beaucoup v
 
 </details>
 
-## Carte 14
+## Carte 13
 
 L'Univers israélite fait interviewer l'auteure. Nina Gourfinkel tente de lui démontrer qu'en peignant des juifs dépourvus de sens moral, elle a pris le risque de fournir des armes à leurs ennemis. La romancière répond que, juive et fière de l'être, elle ne saurait être taxée d'antisémitisme. Elle ne prétend pas avoir décrit tous les Juifs, mais ceux qu'elle a connus : « C'est ainsi que je les ai vus ».
 
@@ -156,7 +146,7 @@ Au demeurant charmée par celle-ci, Nina Gourfinkel tente de lui démontrer qu'e
 
 </details>
 
-## Carte 15
+## Carte 14
 
 En 1935, la romancière défend encore David Golder auprès de L'Univers israélite. Au vu de l'actualité, elle tempère aussi ses principes réalistes : « Il est tout à fait certain que s'il y avait eu Hitler, j'eusse grandement adouci David Golder et ne l'aurais pas écrit dans le même sens. Et pourtant j'aurais eu tort, c'eût été une faiblesse indigne d'un véritable écrivain ! »
 
@@ -166,7 +156,7 @@ En 1935, la romancière défend encore David Golder auprès de L'Univers israél
 
 </details>
 
-## Carte 16
+## Carte 15
 
 Après les lois antijuives du régime de Vichy, la romancière ne peut plus publier que quelques nouvelles, dans des revues et sous pseudonyme. Déportée en juillet 1942, elle meurt un mois plus tard du typhus au camp d'extermination d'Auschwitz. Elle est assez vite oubliée en tant qu'écrivaine. David Golder reparaît en 1947, puis il est réimprimé de loin en loin, sans écho.
 
@@ -176,17 +166,7 @@ Après les lois antijuives du régime de Vichy, la romancière ne peut plus publ
 
 </details>
 
-## Carte 17
-
-Ses filles Denise et Élisabeth ont échappé aux rafles. Longtemps, elles ne s'aperçoivent pas que la vieille valise de leur mère contient une suite romanesque inachevée. Au tournant des années 1990, Denise Epstein s'attelle à transcrire le manuscrit. Cela conduit en 2004 à la publication de Suite française, puis à son couronnement par le prix Renaudot.
-
-<details><summary>Extrait source</summary>
-
-> Ayant échappé aux rafles de Juifs durant la guerre, ses filles Denise et Élisabeth sont demeurées longtemps sans s'apercevoir que la vieille valise de leur mère — objet pour elles douloureux et sacré — contenait une suite romanesque inachevée. Un sursaut de Denise Epstein au tournant des années 1990 et sa persévérance à transcrire le manuscrit avant de confier les archives d'Irène à l'Institut mémoires de l'édition contemporaine conduisent en 2004 à la publication de Suite française puis à son couronnement par le Renaudot.
-
-</details>
-
-## Carte 18
+## Carte 16
 
 Lorsque l'œuvre de Némirovsky est redécouverte, ses romans « juifs », à commencer par David Golder, alimentent des accusations d'antisémitisme, spécialement dans la presse américaine. Les universitaires mettent toutefois en garde contre les anachronismes. Ils interrogent aussi les rapports subtils de la romancière, tant avec les stéréotypes qu'avec son identité juive.
 
@@ -196,7 +176,7 @@ Lorsque l'œuvre de Némirovsky est redécouverte, ses romans « juifs », à co
 
 </details>
 
-## Carte 19
+## Carte 17
 
 Les figures secondaires du roman relèvent davantage d'une stéréotypie négative, et Jonathan M. Weiss a pu les juger sévèrement. Il pointe néanmoins les erreurs historiques de ceux qui condamnent la romancière pour son aveuglement sur Hitler, alors qu'il n'était pas encore au pouvoir. Selon lui, en 1929 et même après, Irène Némirovsky ne pouvait prévoir le génocide des Juifs par les nazis, ni la trahison d'une France qu'elle vénérait.
 
@@ -206,7 +186,7 @@ Les figures secondaires du roman relèvent davantage d'une stéréotypie négati
 
 </details>
 
-## Carte 20
+## Carte 18
 
 Pour l'universitaire américaine Susan R. Suleiman, Némirovsky ne serait pas la proie d'une « conscience dédoublée », mais « la chroniqueuse de l'intérieur », fouillant « dans les plaies les plus profondes de la judéité ». En 2016, alors que David Golder et son auteure continuent à faire débat chez les lecteurs juifs et aux États-Unis, Suleiman espère contribuer à éclairer et apaiser « La Question Némirovsky ».
 

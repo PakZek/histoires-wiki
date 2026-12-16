@@ -41,6 +41,7 @@ MAX_CARTES = 20  # plafond validé en relecture humaine : pas plus long
 MIN_MOTS_CARTE = 45
 MAX_MOTS_CARTE = 75
 MIN_CARACTERES_EXTRAIT = 30
+MAX_MOTS_TOTAL = 1200  # plafond validé en relecture humaine : ~5 min, pas plus long
 MOTS_PAR_MINUTE = 220  # vitesse de lecture sur mobile, en français
 TOLERANCE_DUREE_MIN = 1
 
@@ -114,6 +115,9 @@ def valider_histoire(
             erreurs.append(
                 f"carte {i} : extrait_source trop court (< {MIN_CARACTERES_EXTRAIT} caractères)"
             )
+
+    if total_mots > MAX_MOTS_TOTAL:
+        erreurs.append(f"{total_mots} mots au total (maximum {MAX_MOTS_TOTAL})")
 
     duree_estimee = total_mots / MOTS_PAR_MINUTE
     if abs(histoire["duree_min"] - duree_estimee) > TOLERANCE_DUREE_MIN:

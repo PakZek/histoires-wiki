@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -21,16 +21,16 @@
       "id": "david-golder",
       "titre": "David Golder, le roman qui a révélé Irène Némirovsky, entre succès et accusations d'antisémitisme",
       "theme": "Arts et culture",
-      "duree_min": 6,
-      "nb_cartes": 20,
+      "duree_min": 5,
+      "nb_cartes": 18,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Irene_Nemirovsky_25yo.jpg"
     },
     {
       "id": "aulos-instrument",
       "titre": "L'aulos, la « flûte double » de l'Antiquité qui n'était pas une flûte",
       "theme": "Arts et culture",
-      "duree_min": 6,
-      "nb_cartes": 20,
+      "duree_min": 5,
+      "nb_cartes": 19,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Banquet_Euaion_Louvre_G467_n2_cropped.jpg"
     },
     {
@@ -94,7 +94,7 @@
       "titre": "Redwood : protéger ce qui reste de la forêt primaire de séquoias",
       "theme": "Nature",
       "duree_min": 5,
-      "nb_cartes": 19,
+      "nb_cartes": 18,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Redwood_National_Park_REDW9373.jpg/1280px-Redwood_National_Park_REDW9373.jpg"
     },
     {

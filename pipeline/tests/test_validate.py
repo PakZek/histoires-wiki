@@ -236,3 +236,11 @@ def test_cli_fichier_valide_et_invalide(tmp_path, histoire, source, capsys):
     bon.write_text(json.dumps(histoire), encoding="utf-8")
     assert validate.main([str(bon), "--sources", str(sources)]) == 1
     assert "citation non exacte" in capsys.readouterr().out
+
+
+def test_total_mots_plafonne(histoire, source, validateur):
+    # 18 cartes × 70 mots = 1 260 mots > 1 200
+    for c in histoire["cartes"]:
+        c["texte"] = " ".join(["mot"] * 70)
+    erreurs_ = erreurs(histoire, source, validateur)
+    assert any("mots au total" in e for e in erreurs_)

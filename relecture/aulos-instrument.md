@@ -5,7 +5,7 @@
  
 photographer Jastrow (released to Wikimedia Commons under tag PD-self · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Banquet_Euaion_Louvre_G467_n2_cropped.jpg)</sub>
 
-*Arts et culture · 6 min · 20 cartes* — [article source](https://fr.wikipedia.org/wiki/Aulos_%28instrument%29) (révision 242273638)
+*Arts et culture · 5 min · 19 cartes* — [article source](https://fr.wikipedia.org/wiki/Aulos_%28instrument%29) (révision 242273638)
 
 ## Carte 1
 
@@ -67,16 +67,6 @@ Certains auloi atteignaient des prix considérables : Isménias de Thèbes paya 
 
 ## Carte 6
 
-Le roseau vient de Béotie, des marais autour du lac Copaïs, ou de Phrygie. Seule l'espèce Arundo donax, la canne de Provence, est utilisée. Elle doit avoir poussé au moins deux ans dans l'eau, ce qui n'arrive qu'environ une fois tous les neuf ans, après des crues dues à de fortes pluies. Les plantes baignées en permanence servent aux anches, les autres aux tuyaux.
-
-<details><summary>Extrait source</summary>
-
-> Le roseau provenait de Béotie (des zones marécageuses autour du lac Copaïs) ou de Phrygie (vers Célène). L'espèce Arundo donax (canne de Provence) était utilisée exclusivement et devait avoir grandi dans des conditions très particulières. Le roseau à aulos devait pousser au moins deux ans dans l'eau, un phénomène qui se produisait environ une fois tous les neuf ans à la suite des crues créées par de fortes pluies. Les plantes baignées en permanence grossissaient et servaient à la fabrication des anches, les autres pour les tuyaux.
-
-</details>
-
-## Carte 7
-
 Au départ, le tuyau est percé de quatre trous : un pour chaque doigt, le pouce servant au maintien. Un système de viroles permet ensuite d'en obtenir jusqu'à 15. Certains auloi, munis de mécanismes spécifiques, ont même jusqu'à 24 trous par tuyau, comme l'aulos d'Axos, au musée de Candie, à Héraclion. Les trous sont probablement percés au fer rouge.
 
 <details><summary>Extrait source</summary>
@@ -86,7 +76,7 @@ Le diamètre des trous sur les aulos qui nous sont parvenus varie entre 0,80 et 
 
 </details>
 
-## Carte 8
+## Carte 7
 
 La phorbéia est un accessoire en cuir qui ressemble à une muselière. Elle serre les joues en passant devant la bouche, avec un ou deux orifices pour faire passer les embouchures de l'aulos. Elle peut compter trois pièces : une large bande de cuir devant la bouche, une sangle derrière la tête et une lanière au sommet du crâne.
 
@@ -100,7 +90,7 @@ une lanière aussi reliée au phorbéion, qui passe au sommet du crâne.
 
 </details>
 
-## Carte 9
+## Carte 8
 
 L'aulos se joue presque toujours par paires : l'aulète tient un tuyau dans chaque main et joue les deux simultanément. Les auloi sont des instruments instables, très difficiles à maîtriser. L'aulète doit mettre les deux anches dans la bouche et souffler vigoureusement, ce qui fait intervenir tous les muscles du visage. Une longue pratique est nécessaire pour ne pas être défiguré, même avec une phorbéia.
 
@@ -114,7 +104,7 @@ Quel que soit leur mode de fabrication, les auloi sont des instruments instables
 
 </details>
 
-## Carte 10
+## Carte 9
 
 Selon un mythe, Persée vient de trancher la tête de Méduse. La déesse Athéna entend alors le thrène des Gorgones, sœurs de Méduse. Elle invente l'aulos pour reproduire leur plainte mêlée au cri de victoire de Persée. Héra et Aphrodite, la voyant jouer, se moquent de ses joues déformées. Athéna vérifie qu'elles disent vrai en se regardant dans un ruisseau, puis jette l'aulos.
 
@@ -124,7 +114,7 @@ Selon un mythe, Persée vient de trancher la tête de Méduse. La déesse Athén
 
 </details>
 
-## Carte 11
+## Carte 10
 
 Le satyre Marsyas retrouve l'aulos. Devenu un excellent aulète, il défie Apollon, joueur de lyre. Le vainqueur fera subir au vaincu le supplice de son choix. Une première épreuve ne départage pas les rivaux. Apollon retourne ensuite sa lyre et joue tout aussi bien, ou, selon une autre version, se met à chanter. L'aulos ne permet ni l'un ni l'autre : Marsyas est déclaré vaincu.
 
@@ -137,7 +127,7 @@ Le satyre Marsyas retrouve l'aulos. Devenu un excellent aulète, il défie Apoll
 
 </details>
 
-## Carte 12
+## Carte 11
 
 Apollon choisit comme supplice de suspendre Marsyas à un arbre et de l'écorcher. Il jette l'aulos dans le Méandre. Pris de remords, il aurait ensuite brisé sa lyre. Les nymphes et les satyres, amis de Marsyas, forment avec leurs larmes et son sang la rivière Marsyas. Sa peau est suspendue, et elle ne danse que lorsqu'un aulos joue un air phrygien.
 
@@ -147,7 +137,7 @@ Apollon choisit comme supplice de suspendre Marsyas à un arbre et de l'écorche
 
 </details>
 
-## Carte 13
+## Carte 12
 
 Le tibicen a une place privilégiée parmi les assistants du prêtre. Sa musique permet d'isoler la cérémonie des bruits extérieurs. Le sacrifice repose sur quatre éléments : joueur de tibia, trépied, prières et antiques formules. Tout manquement ou interruption, volontaire ou non, est une offense aux dieux : l'acte est annulé et doit être recommencé.
 
@@ -158,7 +148,7 @@ La cérémonie du sacrifice repose sur quatre éléments : tibicen, foculus, pre
 
 </details>
 
-## Carte 14
+## Carte 13
 
 En 586 av. J.-C., le solo d'aulos fait son entrée aux Jeux pythiques. Sacadas d'Argos remporte le premier prix, puis celui des deux pythiades suivantes. Cet exercice de musique descriptive devient un indispensable du concours. L'aulète y joue debout sur une estrade carrée, dans un costume richement orné et brodé, semblable à celui des citharèdes, avec une couronne de lauriers.
 
@@ -168,7 +158,7 @@ En 586 av. J.-C., le solo d'aulos fait son entrée aux Jeux pythiques. Sacadas d
 
 </details>
 
-## Carte 15
+## Carte 14
 
 Le plus célèbre air à programme est le morceau obligatoire de ce concours. Écrit par Sacadas, il peint en cinq sections le combat d'Apollon contre Python. Ce nome pythique est le morceau le plus difficile à jouer, et seuls les plus grands virtuoses participent au concours. Le règlement permet aux juges et au public de chasser les musiciens qui jouent mal.
 
@@ -178,7 +168,7 @@ Le plus célèbre air à programme est le morceau obligatoire de ce concours. É
 
 </details>
 
-## Carte 16
+## Carte 15
 
 Sur les trières, ce sont des aulètes professionnels, les trièraules, qui cadencent les rameurs. Le son puissant et perçant de l'aulos se perçoit facilement à travers tous les bruits du bord. Leur rôle est primordial pour synchroniser un équipage qui peut compter jusqu'à 170 rameurs. Le quartier-maître leur transmet la vitesse, qu'ils retranscrivent dans le rythme de leurs mélodies.
 
@@ -189,7 +179,7 @@ Ce rôle était primordial pour synchroniser un équipage qui pouvait comprendre
 
 </details>
 
-## Carte 17
+## Carte 16
 
 En Grèce, l'aulos est un élément essentiel de l'éducation aristocratique. Ce n'est pas le cas chez les Romains. Cependant, entre 450 et 440 av. J.-C., l'aulos est banni de l'éducation des citoyens d'Athènes, puis un peu plus tard de l'école socratique. Les autres États suivent, sauf la Béotie. Il devient alors un instrument de professionnels, principalement étrangers.
 
@@ -199,7 +189,7 @@ En Grèce, l'aulos est un élément essentiel de l'éducation aristocratique. Ce
 
 </details>
 
-## Carte 18
+## Carte 17
 
 La profession d'aulète, ou de tibicen, est très mal considérée : l'instrument étant difficile, beaucoup ne jouent pas bien. Les aulètes célèbres qui gagnent bien leur vie sont plutôt l'exception. À la fin du Ve siècle av. J.-C., Pronomos de Thèbes est reconnu comme le meilleur aulète de l'école thébaine, par sa virtuosité et son jeu physique.
 
@@ -210,7 +200,7 @@ Pronomos de Thèbes (fin du Ve siècle av. J.-C.) a été reconnu comme le meill
 
 </details>
 
-## Carte 19
+## Carte 18
 
 Chez les Romains, la tibia est l'instrument le plus courant. Des poètes en font les dernières mentions aux IVe et Ve siècles, avant sa disparition. Les causes probables : la difficulté de sa pratique, liée à l'abaissement du niveau des études lors de l'effondrement de l'Empire, et le rejet par l'Église chrétienne des cérémonies païennes, auxquelles la tibia était fortement associée.
 
@@ -223,7 +213,7 @@ Les dernières mentions de cet instrument sont faites par des poètes aux IVe et
 
 </details>
 
-## Carte 20
+## Carte 19
 
 L'anche de l'aulos pouvait être simple, du type de la clarinette, ou double, du type du hautbois. Aujourd'hui, les instruments les plus proches seraient l'arghoul égyptien, à deux tuyaux, et la launeddas sarde, à triples tuyaux, de type clarinette. De type hautbois, mais à tuyau simple, il y aurait le duduk, joué dans le Caucase.
 

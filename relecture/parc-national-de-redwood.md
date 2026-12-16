@@ -3,7 +3,7 @@
 ![Redwood_National_Park_REDW9373.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Redwood_National_Park_REDW9373.jpg/1280px-Redwood_National_Park_REDW9373.jpg)
 <sub>National Park Service Digital Image Archives · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Redwood_National_Park_REDW9373.jpg)</sub>
 
-*Nature · 5 min · 19 cartes* — [article source](https://fr.wikipedia.org/wiki/Parc_national_de_Redwood) (révision 241998897)
+*Nature · 5 min · 18 cartes* — [article source](https://fr.wikipedia.org/wiki/Parc_national_de_Redwood) (révision 241998897)
 
 ## Carte 1
 
@@ -181,16 +181,6 @@ La politique d'acquisition de la Save-the-Redwoods League agrandit l'aire proté
 
 ## Carte 17
 
-Grâce à ses paysages très particuliers, le parc sert de décor à de nombreux films. En 1982, les scènes de la Lune forestière d'Endor, dans Star Wars Le Retour du Jedi, sont tournées dans la forêt de séquoias au nord du comté de Humboldt. Ce comté accueille aussi Le Monde perdu : Jurassic Park en 1996. E.T. l'extra-terrestre profite des forêts proches de Crescent City.
-
-<details><summary>Extrait source</summary>
-
-> Grâce à ses paysages très particuliers, le parc a servi de décor à de nombreux films. Les scènes sur la Lune forestière d'Endor du film Star Wars Le Retour du Jedi (épisode 6) avec Harrison Ford, Mark Hamill et Carrie Fisher ont été tournées en 1982 dans la forêt de séquoias au nord du comté de Humboldt. Ce comté a également accueilli en 1952 le tournage du film la Vallée des géants, de Jennifer 8 en 1992, de Alerte ! en 1994, et de Le Monde perdu: Jurassic Park en 1996. Le film E.T. l'extra-terrestre a quant à lui profité des décors des forêts de séquoias proches de Crescent City.
-
-</details>
-
-## Carte 18
-
 Le personnel du parc surveille la qualité de l'air et de l'eau et contrôle les espèces menacées. L'économie de la région a longtemps été portée par l'exploitation forestière. Actuellement, la zone vit largement des retombées touristiques du parc. Elle fonctionne aussi grâce aux institutions publiques qui gèrent le parc, à la construction, à la pêche, à l'agriculture et à l'élevage.
 
 <details><summary>Extrait source</summary>
@@ -199,7 +189,7 @@ Le personnel du parc surveille la qualité de l'air et de l'eau et contrôle les
 
 </details>
 
-## Carte 19
+## Carte 18
 
 Sur la côte, dunes et prairies ont été envahies par des espèces exotiques, à cause de la suppression des incendies. Des feux contrôlés doivent y permettre le retour de l'état originel. Des morceaux de la forêt primaire restent encore aujourd'hui séparés des zones forestières principales. À cause de la pousse lente des séquoias, il faudra encore de nombreuses années et de nombreux efforts financiers pour les rattacher.
 
