@@ -1,6 +1,7 @@
 package io.github.pakzek.histoireswiki.data
 
 import android.content.SharedPreferences
+import androidx.core.content.edit
 import androidx.room.withTransaction
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -95,7 +96,7 @@ class Depot(
             if (plan.aSupprimer.isNotEmpty()) dao.supprimer(plan.aSupprimer.toList())
         }
         // La version n'est retenue que si tout est arrivé : sinon on réessaiera au prochain lancement.
-        if (echecs == 0) prefs.edit().putInt(CLE_VERSION, index.version).apply()
+        if (echecs == 0) prefs.edit { putInt(CLE_VERSION, index.version) }
         return ResultatSync.MisAJour(textes.size, echecs)
     }
 
