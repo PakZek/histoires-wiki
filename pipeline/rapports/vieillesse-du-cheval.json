@@ -1,0 +1,42 @@
+{
+  "id": "vieillesse-du-cheval",
+  "revision_wiki": 241219397,
+  "verdict": "publiable",
+  "cartes": [],
+  "omissions": [],
+  "titre": { "verdict": "conforme", "probleme": "", "action": "" },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "divergences d'opinion révélées par la fraude à la retraite et défense de la filière viande par la Fédération nationale du cheval",
+      "passage_source": "Elle met en relief d'importantes divergences d'opinion entre les différents acteurs du monde du cheval et les institutions d'élevage qui les représentent. La Fédération nationale du cheval s'est empressée de défendre la filière de la viande de cheval.",
+      "raison": "la carte 18 garde la fraude, sa révélation et le durcissement de la réglementation ; la coupe informe moins sans fausser le sujet"
+    },
+    {
+      "sujet": "centres d'équitation thérapeutique américains qui euthanasient ou revendent à l'abattoir",
+      "passage_source": "Aux États-Unis, certains centres d'équitation thérapeutique peu scrupuleux euthanasient les chevaux trop vieux pour être montés ou les revendent à l'abattoir.",
+      "raison": "la carte 17 rend déjà compte des fraudes d'organismes se disant charitables"
+    },
+    {
+      "sujet": "problème économique et éthique : propriétaires qui n'anticipent pas la longévité ni le coût, chevaux non soignés pour raisons économiques",
+      "passage_source": "La vieillesse du cheval peut poser un problème économique et éthique, les propriétaires de chevaux n'anticipant pas toujours la longévité de leur animal ni le coût de son entretien sur la durée.",
+      "raison": "les cartes 16 à 18 couvrent les enjeux économiques et les fraudes ; le lecteur n'en retire pas d'idée fausse"
+    },
+    {
+      "sujet": "rôle valorisant du vieux cheval dans les contes et au cinéma",
+      "passage_source": "Le vieux cheval peut jouer un rôle plus valorisant dans les contes.",
+      "raison": "les cartes 19-20 présentent des exemples d'œuvres sans prétendre à l'exhaustivité (« bon nombre d'œuvres »)"
+    }
+  ],
+  "erreurs_source": [],
+  "remarques": [
+    "Carte 1 (accroche) : « très rare », « réellement » et « reste » figurent mot pour mot dans l'extrait ; aucun remplissage.",
+    "Aucun remplissage relevé sur les 20 cartes : pas d'appréciation, de transition ni d'adverbe d'insistance absents de la source ; les connecteurs (« Toutefois », « Cependant », « De même », « pour résister ») sont dans les extraits.",
+    "Chiffres contrôlés contre la source : 0,6 % (1997), 25-30 ans, plus de 30 ans pour les poneys, 15-20 ans, Old Billy 62 ans (1760-1822), Bayou 37, Tango Duke 42 ans (1935-1978), Badger et Shayne 51, Sancho 54 (2003), Steady Teddy 53, Mokie 40 (2025), 16/18/20 ans (2000), 70 % des plus de 20 ans, 16-20 ans, 15 ans, juillet 1970, 1990, 2011, 2013.",
+    "Records : la carte 5 garde « régulièrement signalés » de la source ; Old Billy est « le plus vieux cheval connu » et Sancho « le record des poneys » dans la source elle-même, sans réserve à rétablir.",
+    "Carte 4 : la position de Pierre Enoff est attribuée (« affirme ») et la contradiction est attribuée aux « études réalisées sur des ossements d'équidés préhistoriques », comme dans la source, qui tranche elle-même en faveur de ces études ; la carte n'ajoute aucun jugement.",
+    "Carte 1 : la liste des autres causes de mortalité omet les affections du système reproducteur, mais « incluent » la garde ouverte ; conforme.",
+    "Images vérifiées visuellement : img8 (Olderquartermaresideshot) montre une jument âgée de profil au dos creusé et au ventre rond, ce que décrit la carte 9 ; img9 (This is a very old pony) montre un très vieux poney monté par une enfant, cohérent avec la longévité des poneys de la carte 3 ; img1 (Vieux Cheval-Ile de Batz) convient à la définition générale de la carte 2. Auteurs, licences et pages Commons identiques à la source, sans mention de droits de tiers.",
+    "Aucune correction : l'histoire reste à 20 cartes et 1 197 mots."
+  ]
+}

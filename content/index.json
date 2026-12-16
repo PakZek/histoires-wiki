@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -144,6 +144,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Redwood_National_Park_REDW9373.jpg/1280px-Redwood_National_Park_REDW9373.jpg"
+    },
+    {
+      "id": "vieillesse-du-cheval",
+      "titre": "Vieux chevaux : longévité, santé et retraite",
+      "theme": "Nature",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vieux_Cheval-Ile_de_Batz.JPG/1280px-Vieux_Cheval-Ile_de_Batz.JPG"
     },
     {
       "id": "jeux-de-la-micronesie-de-2018",
