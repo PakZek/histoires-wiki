@@ -66,9 +66,12 @@ casserait l'app fait échouer la CI.
 
 ### Installer l'app sur le téléphone
 
-1. GitHub → onglet **Actions** → dernier passage vert de **App Android** → section
-   *Artifacts* → `histoires-wiki-apk` (un zip qui contient `app-debug.apk`).
-2. Sur le téléphone : ouvrir l'APK et autoriser l'installation depuis cette source.
+1. Sur le téléphone, ouvrir
+   <https://github.com/PakZek/histoires-wiki/releases/download/derniere-version/histoires-wiki.apk>
+   (mis à jour par la CI à chaque push sur `main`).
+2. Ouvrir l'APK téléchargé et autoriser l'installation depuis cette source.
+
+Les APK de chaque passage restent aussi dans les *Artifacts* de la CI (onglet **Actions**).
 
 **Clé de signature stable (à faire une fois, avant la première installation).** Sans elle,
 chaque APK de la CI est signé avec une clé différente : Android refuse alors la mise à jour,
