@@ -88,7 +88,7 @@ Chaque carte porte un `extrait_source` : le passage de la source qui prouve ce q
 
 | Élément | Règle |
 |---|---|
-| Cartes | **environ 18** (le validateur accepte 15-22) |
+| Cartes | **environ 18**, jamais plus de 20 (le validateur accepte 15-20) |
 | Mots par carte | **environ 60** (le validateur accepte 45-75) |
 | Total | ~1 000 à 1 150 mots (18 × 60 ≈ 1 080) |
 | `duree_min` | arrondi de (total de mots ÷ 220), en pratique `5` |
@@ -110,6 +110,8 @@ pas avec un fait lointain.
 Structure :
 1. **Carte 1, l'accroche** : le fait le plus surprenant ou le plus concret de la source,
    pas un résumé, et pas un fait contesté. Il doit donner envie de passer à la carte 2.
+   C'est la carte la plus importante (retour de relecture humaine) : soigne-la en premier.
+   Exemples réussis : « Ce n'est pas Gustave Eiffel qui conçoit la tour qui porte son nom. »
 2. **Cartes du milieu** : un fil clair. Chaque carte fait avancer l'histoire. Pas de
    transitions creuses (« Mais ce n'est pas tout… »).
    - **Sujet historique** (événement, personne, monument) : fil chronologique.

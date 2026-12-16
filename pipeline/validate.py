@@ -37,7 +37,7 @@ VERDICTS_PUBLIABLES = {"publiable", "corrigee"}
 
 # Bornes dures. La cible donnée au générateur est plus étroite (50-70 mots, ~18 cartes).
 MIN_CARTES = 15
-MAX_CARTES = 22
+MAX_CARTES = 20  # plafond validé en relecture humaine : pas plus long
 MIN_MOTS_CARTE = 45
 MAX_MOTS_CARTE = 75
 MIN_CARACTERES_EXTRAIT = 30
