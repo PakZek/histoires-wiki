@@ -1,6 +1,9 @@
 # Nancy Stewart, l'héritière de l'Ohio devenue princesse de Grèce
 
-*Histoire · 5 min · 20 cartes* — source : https://fr.wikipedia.org/wiki/Nancy_Stewart (révision 239979743)
+![Princess_Anastasia_of_Greece_and_Denmark.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d5/Princess_Anastasia_of_Greece_and_Denmark.jpg)
+<sub>Philip Alexius de László · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Princess_Anastasia_of_Greece_and_Denmark.jpg)</sub>
+
+*Histoire · 5 min · 20 cartes* — [article source](https://fr.wikipedia.org/wiki/Nancy_Stewart) (révision 239979743)
 
 ## Carte 1
 
@@ -118,7 +121,8 @@ Devenue l'amie de Lady Paget, une autre héritière américaine, Nancy parvient 
 
 À l'été 1914, Nancy et le prince Christophe se fiancent officiellement. Mais la famille royale de Grèce voit ce projet d'un très mauvais œil : l'union est repoussée durant six ans. Nancy se montre pourtant généreuse envers sa future belle-famille. Après la chute du régime tsariste, en 1917, elle soutient la princesse Marie de Grèce et ses filles, sans le sou au Royaume-Uni.
 
-🖼 Prince_Christopher_of_Greece_and_Denmark.jpg
+![Prince_Christopher_of_Greece_and_Denmark.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Prince_Christopher_of_Greece_and_Denmark.jpg/1280px-Prince_Christopher_of_Greece_and_Denmark.jpg)
+<sub>Auteur inconnu · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Prince_Christopher_of_Greece_and_Denmark.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -150,7 +154,8 @@ Exilé en Suisse en 1917, Christophe obtient enfin de son neveu, le roi Alexandr
 
 Malgré son caractère notoirement inégal, le mariage est reconnu par la couronne. Absent aux noces, le roi Constantin Ier accorde pourtant à sa belle-sœur, au lendemain de son retour au pouvoir, le titre de princesse de Grèce et de Danemark et le prédicat d'altesse royale. Nancy devient la première Américaine à entrer, de plein droit, dans une famille royale.
 
-🖼 Princess_Anastasia_of_Greece_and_Denmark.jpg
+![Princess_Anastasia_of_Greece_and_Denmark.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d5/Princess_Anastasia_of_Greece_and_Denmark.jpg)
+<sub>Philip Alexius de László · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Princess_Anastasia_of_Greece_and_Denmark.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -193,7 +198,8 @@ Nancy y accueille sa belle-mère, la reine Olga Constantinovna de Russie, qu'ell
 
 De retour au Royaume-Uni, Nancy meurt à Spencer House le 29 août 1923. Sa fortune est partagée entre son troisième mari, sa sœur Margaret, son fils et l'épouse de celui-ci. Sa dépouille rentre par bateau aux États-Unis. Elle est inhumée aux côtés de ses parents, dans un mausolée familial construit par ses soins au cimetière de Woodlawn.
 
-🖼 Spencer_House.JPG
+![Spencer_House.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Spencer_House.JPG/1280px-Spencer_House.JPG)
+<sub>Bluedog423 · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Spencer_House.JPG)</sub>
 
 <details><summary>Extrait source</summary>
 

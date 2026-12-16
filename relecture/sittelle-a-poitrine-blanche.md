@@ -1,6 +1,9 @@
 # La Sittelle à poitrine blanche, l'oiseau qui peut descendre les troncs tête la première
 
-*Nature · 5 min · 20 cartes* — source : https://fr.wikipedia.org/wiki/Sittelle_%C3%A0_poitrine_blanche (révision 235989006)
+![Sitta-carolinensis-001.jpg](https://upload.wikimedia.org/wikipedia/commons/0/09/Sitta-carolinensis-001.jpg)
+<sub>Mdf · CC BY-SA 3.0 · [Commons](https://commons.wikimedia.org/wiki/File:Sitta-carolinensis-001.jpg)</sub>
+
+*Nature · 5 min · 20 cartes* — [article source](https://fr.wikipedia.org/wiki/Sittelle_%C3%A0_poitrine_blanche) (révision 235989006)
 
 ## Carte 1
 
@@ -26,7 +29,8 @@ Son nom scientifique remonte à 1790. Cette année-là, le naturaliste britanniq
 
 C'est une sittelle de taille moyenne, d'environ 15,5 cm de longueur. Le dessus est bleu-gris clair. Le mâle porte une calotte et une nuque noires, la femelle une calotte gris sombre. Le dessous est blanchâtre, avec le bas-ventre teinté de roux. Cette coloration varie quelque peu le long de la distribution de l'espèce.
 
-🖼 White-Breasted_Nuthatch.jpg
+![White-Breasted_Nuthatch.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a5/White-Breasted_Nuthatch.jpg)
+<sub>http://www.naturespicsonline.com/ · CC BY-SA 2.5 · [Commons](https://commons.wikimedia.org/wiki/File:White-Breasted_Nuthatch.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -68,7 +72,8 @@ L'espèce est monogame. Le couple se forme lors d'une parade nuptiale : le mâle
 
 Le nid occupe généralement une cavité naturelle d'un vieil arbre. La femelle y bâtit une coupe douce de fibres d'écorce, d'herbe, de poils et de plumes. Elle peut ajouter de la boue à l'entrée. Elle y étale aussi des coléoptères, des Meloidae : leur odeur désagréable pourrait dissuader les écureuils, ses principaux concurrents pour les cavités naturelles.
 
-🖼 White-breasted_Nuthatch_(nesting)_-NMP_6-11-12_3.jpg
+![White-breasted_Nuthatch_(nesting)_-NMP_6-11-12_3.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/White-breasted_Nuthatch_%28nesting%29_-NMP_6-11-12_3.jpg/1280px-White-breasted_Nuthatch_%28nesting%29_-NMP_6-11-12_3.jpg)
+<sub>HarmonyonPlanetEarth · CC BY 2.0 · [Commons](https://commons.wikimedia.org/wiki/File:White-breasted_Nuthatch_(nesting)_-NMP_6-11-12_3.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -81,7 +86,8 @@ La Sittelle à poitrine blanche niche dans des trous, utilisant des cavités nat
 
 La femelle pond 5 à 9 œufs blanc terne, tachetés de brun sur leur partie la plus large. Elle les couve environ 12 à 14 jours, nourrie par le mâle. Les deux parents nourrissent ensuite les jeunes. Ils nettoient aussi le nid en emportant les sacs fécaux, généralement à plusieurs dizaines de mètres.
 
-🖼 White-breasted_Nuthatch_(with_fecal_sac_)_-NMP_6-11-12_9.jpg
+![White-breasted_Nuthatch_(with_fecal_sac_)_-NMP_6-11-12_9.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/White-breasted_Nuthatch_%28with_fecal_sac_%29_-NMP_6-11-12_9.jpg/1280px-White-breasted_Nuthatch_%28with_fecal_sac_%29_-NMP_6-11-12_9.jpg)
+<sub>HarmonyonPlanetEarth · CC BY 2.0 · [Commons](https://commons.wikimedia.org/wiki/File:White-breasted_Nuthatch_(with_fecal_sac_)_-NMP_6-11-12_9.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -93,7 +99,8 @@ La femelle pond 5 à 9 œufs blanc terne, tachetés de brun sur leur partie la p
 
 Les jeunes quittent le nid entre le 18e et le 26e jour. Les deux adultes les nourrissent encore pendant les deux semaines qui suivent l'envol. Devenus indépendants, ils quittent le territoire parental pour établir le leur, ou errent en solitaires. Ces errants sont probablement ceux qui contribuent le plus aux dispersions irrégulières de l'espèce.
 
-🖼 Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg
+![Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg/1280px-Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg)
+<sub>Putneypics from Putney, Vermont, U.S. · CC BY 2.0 · [Commons](https://commons.wikimedia.org/wiki/File:Sitta_carolinensis_feeding_fledgeling_nuthatch.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -125,7 +132,8 @@ Pour se nourrir, elle explore les troncs et les branches, comme les pics et les 
 
 Elle mange des insectes et des graines. Les plus gros morceaux, comme les glands ou les fruits de caryers, sont placés dans une crevasse de l'écorce, puis ouverts à coups de son solide bec. En hiver, son régime peut être constitué à 70 % de graines. À la belle saison, elle est exclusivement insectivore.
 
-🖼 White-Breasted_Nuthatch_Lunch.jpg
+![White-Breasted_Nuthatch_Lunch.jpg](https://upload.wikimedia.org/wikipedia/commons/3/33/White-Breasted_Nuthatch_Lunch.jpg)
+<sub>Yurko sur Wikipédia anglais · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:White-Breasted_Nuthatch_Lunch.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -147,7 +155,8 @@ Elle se nourrit occasionnellement au sol et visite volontiers les mangeoires. El
 
 Les adultes sont la proie de rapaces, comme l'Épervier brun et l'Épervier de Cooper. Pics, écureuils et certains serpents peuvent manger œufs et poussins. Face à un prédateur près du nid, la sittelle agite ses ailes et lance des cris en hn-hn. En partant, les parents nettoient les abords du nid avec des poils ou des plantes, pour que les prédateurs ne le repèrent pas à l'odeur.
 
-🖼 NuthatchThreat122713.jpg
+![NuthatchThreat122713.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/NuthatchThreat122713.jpg/1280px-NuthatchThreat122713.jpg)
+<sub>Amos Oliver Doyle · CC BY-SA 3.0 · [Commons](https://commons.wikimedia.org/wiki/File:NuthatchThreat122713.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -169,7 +178,9 @@ Une étude américaine mesure la propension des mâles à nourrir la femelle qui
 
 Son aire s'étend du sud du Canada au Mexique, en évitant les zones les plus sèches. À l'est, elle vit dans les vieilles forêts ouvertes, mais aussi les vergers, les parcs, les jardins de banlieue et les cimetières. À l'ouest et au Mexique, elle occupe les bois de pins et chênes de l'étage montagnard, et niche jusqu'à plus de 3 200 m d'altitude.
 
-🖼 Sitta_carolinensis_map.png
+![Sitta_carolinensis_map.png](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sitta_carolinensis_map.png/1280px-Sitta_carolinensis_map.png)
+<sub>derivative work: Jimfbleak ( talk ) 
+ North_america_blank_range_map.png : 2007-05-02T23:57:30Z Alan Rockefeller · CC BY-SA 3.0 · [Commons](https://commons.wikimedia.org/wiki/File:Sitta_carolinensis_map.png)</sub>
 
 <details><summary>Extrait source</summary>
 

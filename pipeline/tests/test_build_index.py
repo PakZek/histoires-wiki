@@ -77,3 +77,13 @@ def test_index_produit_passe_validate(dossiers, histoire):
     index, _ = construire(dossiers)
     rapports = validate.charger_rapports(dossiers["rapports"])
     assert validate.valider_index(index, {"tour-eiffel": histoire}, rapports) == []
+
+
+def test_export_relecture_affiche_images_et_extraits(histoire):
+    import export_relecture
+
+    md = export_relecture.en_markdown(histoire)
+    url = histoire["images"][0]["url"]
+    assert md.count(f"]({url})") == 2  # couverture + carte 1
+    assert md.count("<details><summary>Extrait source</summary>") == len(histoire["cartes"])
+    assert histoire["cartes"][0]["extrait_source"] in md

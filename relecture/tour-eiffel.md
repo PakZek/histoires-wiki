@@ -1,12 +1,16 @@
 # La tour qu'Eiffel n'a pas conçue
 
-*Architecture · 5 min · 18 cartes* — source : https://fr.wikipedia.org/wiki/Tour_Eiffel (révision 241902171)
+![Tour_Eiffel_Wikimedia_Commons.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg)
+<sub>Benh LIEU SONG · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg)</sub>
+
+*Architecture · 5 min · 18 cartes* — [article source](https://fr.wikipedia.org/wiki/Tour_Eiffel) (révision 241902171)
 
 ## Carte 1
 
 Ce n'est pas Gustave Eiffel qui conçoit la tour qui porte son nom. Il s'applique à faire connaître le projet auprès des gouvernants, des décideurs et du grand public, pour pouvoir la construire. Puis à en faire plus qu'un défi technique ou un objet esthétique, « ou inesthétique selon certains ». Il finance aussi des expériences scientifiques qui permettront de la pérenniser.
 
-🖼 Tour_Eiffel_Wikimedia_Commons.jpg
+![Tour_Eiffel_Wikimedia_Commons.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg)
+<sub>Benh LIEU SONG · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -74,7 +78,8 @@ Deux problèmes se posent alors : le système d'ascenseurs qui ne satisfait pas 
 
 Le 8 janvier 1887, une convention est signée entre l'État, la ville de Paris et Gustave Eiffel. Elle fixe le coût prévisionnel : 6,5 millions de francs, le double du devis initial. Les subventions en couvrent 1,5 million. Le reste est payé par une société anonyme créée par Eiffel pour exploiter la tour, financée par l'ingénieur et un consortium de trois banques.
 
-🖼 Convention_sign%C3%A9e_sur_les_modalit%C3%A9s_de_construction_Et_d%E2%80%99exploitation_de_la_Tour_de_300_m%C3%A8tres._1_sur_8_-_Archives_Nationales_-_F-12-3770.jpg
+![Convention_sign%C3%A9e_sur_les_modalit%C3%A9s_de_construction_Et_d%E2%80%99exploitation_de_la_Tour_de_300_m%C3%A8tres._1_sur_8_-_Archives_Nationales_-_F-12-3770.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Convention_sign%C3%A9e_sur_les_modalit%C3%A9s_de_construction_Et_d%E2%80%99exploitation_de_la_Tour_de_300_m%C3%A8tres._1_sur_8_-_Archives_Nationales_-_F-12-3770.jpg/1280px-Convention_sign%C3%A9e_sur_les_modalit%C3%A9s_de_construction_Et_d%E2%80%99exploitation_de_la_Tour_de_300_m%C3%A8tres._1_sur_8_-_Archives_Nationales_-_F-12-3770.jpg)
+<sub>Auteur inconnu · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Convention_sign%C3%A9e_sur_les_modalit%C3%A9s_de_construction_Et_d%E2%80%99exploitation_de_la_Tour_de_300_m%C3%A8tres._1_sur_8_-_Archives_Nationales_-_F-12-3770.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -98,7 +103,8 @@ Les fondations commencent le 28 janvier 1887. Le 14 février, le journal Le Temp
 
 Eiffel prévoit douze mois de travaux. Il en faut le double : le chantier s'achève en mars 1889, juste avant l'ouverture de l'Exposition. Le nombre d'ouvriers sur place ne dépasse jamais 250, car une grande partie du travail se fait en amont, dans les usines Eiffel de Levallois-Perret. Sur 2 500 000 rivets, seulement 1 050 846 sont posés sur le chantier.
 
-🖼 Construction_tour_eiffel.JPG
+![Construction_tour_eiffel.JPG](https://upload.wikimedia.org/wikipedia/commons/9/97/Construction_tour_eiffel.JPG)
+<sub>Auteur inconnu · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Construction_tour_eiffel.JPG)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -112,7 +118,8 @@ Sur le chantier, le nombre d’ouvriers ne dépassera jamais 250. C’est que, e
 
 Le montage de la partie métallique commence le 1er juillet 1887. Les hommes qui en sont chargés sont nommés les voltigeurs et sont dirigés par Jean Compagnon. Des grues pivotantes montent les pièces jusqu'à 30 mètres, puis des échafaudages prennent le relais. Le 7 décembre 1887, d'énormes poutres sont jointes sans encombre aux quatre arêtes, au niveau du premier étage.
 
-🖼 Construction_tour_eiffel2.JPG
+![Construction_tour_eiffel2.JPG](https://upload.wikimedia.org/wikipedia/commons/a/a0/Construction_tour_eiffel2.JPG)
+<sub>Auteur inconnu · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Construction_tour_eiffel2.JPG)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -157,7 +164,8 @@ Le 6 mai 1889, l'Exposition universelle ouvre ses portes. Le public peut grimper
 
 L'Exposition finie, la curiosité retombe vite. En 1899, seules 149 580 entrées sont comptées. Eiffel baisse le prix des billets, sans effet significatif. Lors de l'Exposition de 1900, plus d'un million de tickets sont vendus, deux fois moins qu'en 1889. Dès 1901, la chute reprend : l'avenir de la tour n'est pas assuré après le 31 décembre 1909, fin de la concession. Certains évoquent même sa destruction.
 
-🖼 Eiffel_Tower_and_the_Trocadero,_Exposition_Universal,_1900,_Paris,_France.jpg
+![Eiffel_Tower_and_the_Trocadero,_Exposition_Universal,_1900,_Paris,_France.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Eiffel_Tower_and_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg/1280px-Eiffel_Tower_and_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg)
+<sub>Auteur inconnu · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_the_Trocadero,_Exposition_Universal,_1900,_Paris,_France.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
@@ -181,7 +189,8 @@ La tour Eiffel a donc un potentiel scientifique qui mérite d’être exploité 
 
 La tour apparaît d'autant plus utile qu'elle est le point le plus élevé de la région parisienne. Pendant la Première Guerre mondiale, son émetteur de TSF est stratégique. Grâce à elle, plusieurs messages décisifs sont captés, dont le « radiogramme de la victoire », qui permet de déjouer l'attaque allemande sur la Marne, et ceux qui mènent à l'arrestation de Mata Hari.
 
-🖼 Antenne_tour_Eiffel_1914.jpg
+![Antenne_tour_Eiffel_1914.jpg](https://upload.wikimedia.org/wikipedia/commons/9/94/Antenne_tour_Eiffel_1914.jpg)
+<sub>dessin d'un inconnu vers 1914, anonyme · Public domain · [Commons](https://commons.wikimedia.org/wiki/File:Antenne_tour_Eiffel_1914.jpg)</sub>
 
 <details><summary>Extrait source</summary>
 
