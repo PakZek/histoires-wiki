@@ -1,0 +1,63 @@
+{
+  "id": "classe-1-500-tonnes",
+  "revision_wiki": 234654080,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« les vingt-neuf sous-marins français dits « 1 500 tonnes » » présente 29 comme l'effectif de la classe, alors que la source parle d'« une série de 31 sous-marins » dont « 29 unités engagées » (deux perdus avant guerre). Les causes de l'insuccès, elles, gardent le statut que leur donne la source (« La raison de cet insuccès est… », affirmé sans réserve) : pas de nuance perdue ni ajoutée",
+      "action": "nombre retiré : « les sous-marins français dits « 1 500 tonnes » n'ont coulé aucun navire » ; l'effectif engagé (vingt-neuf en 1939) reste donné en carte 18 ; extrait inchangé"
+    },
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "la liste « Leur rôle : … » omet la phrase suivante de l'extrait, « Ils agissent en éclaireurs de l'escadre de surface à laquelle ils appartiennent pleinement ». Lue après la carte 1 (insuccès dû à « leur emploi comme escorteurs ou éclaireurs plutôt que comme chasseurs »), la carte laisse croire que ce rôle d'éclaireur détournait les sous-marins de leur conception",
+      "action": "texte réécrit avec le rôle d'éclaireur de l'escadre de surface (extrait inchangé, il couvre déjà la phrase)"
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "« Les disparités et l'absence de standardisation » arrivent sans origine juste après le retard de livraison, qui passe pour leur cause ; la source les fait découler de l'étalement en tranches annuelles, « chacune bénéficiant de légères améliorations techniques » (« Cela … engendre quelques disparités »)",
+      "action": "texte réécrit : tranches « chacune légèrement améliorée », retard introduit par « pourtant » (« Cela n'empêche pas un retard »), « Cet étalement engendre aussi quelques disparités » ; extrait inchangé"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "(1) « En septembre » sans année, lu juste après la carte 7 qui finit le 15 juin 1939 : le lecteur place la bataille de Dakar en septembre 1939, et rien n'explique pourquoi la flotte française combat les Britanniques ; (2) « Les Britanniques repêchent les marins » se rattache au seul Ajax, alors que la source dit « Dans les deux cas, les équipages sont repêchés par les Britanniques »",
+      "action": "texte réécrit : la carte s'ouvre sur l'armistice et l'attaque de Mers el-Kébir du 3 juillet, qui situent Dakar après juin 1940, et dit « Les Britanniques repêchent les deux équipages » ; extrait étendu à la phrase précédente (« Les conditions de l'armistice prévoyaient… ») et arrêté à « …repêchés par les Britanniques. » pour rester sous 800 caractères ; l'attaque du Bévéziers contre le HMS Resolution (le 25) est retirée de la carte faute de place"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "modifie",
+    "probleme": "« Les 1 500 tonnes, sous-marins passés de Vichy aux Alliés » attribue le ralliement à toute la classe. Le résumé de la source l'écrit aussi (« les 1 500 tonnes rejoignent le camp allié »), mais son récit montre que seule une minorité l'a fait : « À la fin de 1942, les six derniers sous-marins de grande patrouille […] sont en Afrique », et « 24 des 29 unités engagées seront perdues ». Quatre se sabordent à Brest dès le 18 juin 1940, avant Vichy ; la plupart des autres sont perdus à Dakar, Libreville, Madagascar, pendant Torch ou à Toulon avant tout ralliement",
+    "action": "titre réécrit : « Les 1 500 tonnes, sous-marins de Vichy dont les derniers ont rejoint les Alliés » (« Les 1 500 tonnes de Vichy » est le titre de section de la source ; le ralliement des derniers est tenu par les cartes 14, 15, 17 et 18)"
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    { "sujet": "sabordage de l'Agosta, de l'Achille, de l'Ouessant et du Pasteur à Brest le 18 juin 1940", "raison": "pertes comptées dans le bilan de 24 sur 29 de la carte 18 ; la carte 1 ne nie aucune perte" },
+    { "sujet": "Le Héros coule le cargo Thode Fagelund en novembre 1941, et le Casabianca un chasseur de sous-marin en décembre 1943", "raison": "la carte 1 se limite à la date de l'armistice ; l'histoire n'affirme nulle part qu'aucun navire n'a été coulé ensuite" },
+    { "sujet": "trois 1 500 tonnes coulés à Madagascar en mai 1942, le Sfax coulé par erreur par l'U-37, le Pégase saisi par les Japonais", "raison": "pertes comprises dans le bilan de la carte 18 ; l'histoire ne prétend pas en donner la liste" },
+    { "sujet": "pendant Torch, Le Tonnant tire sur l'USS Ranger et le Fresnel sur le HMS Jamaica ; Conquérant et Sidi-Ferruch coulés par des avions américains après le cessez-le-feu, Actéon coulé par le HMS Wescott", "raison": "la carte 11 montre déjà le combat contre l'attaque anglo-américaine et les onze pertes de l'automne 1942 ; le titre corrigé ne présente plus la classe comme ralliée en bloc" },
+    { "sujet": "Achéron, Vengeur et L'Espoir noyés en cale sèche à Toulon", "raison": "la carte 13 ne prétend pas que seuls quatre sous-marins ont été perdus à Toulon ; les onze pertes sont données en carte 11" },
+    { "sujet": "faiblesses des sous-marins (moteurs et barres de plongée bruyants, « principale faiblesse », vulnérabilité au grenadage, habitabilité médiocre)", "raison": "la vétusté (carte 15), la défaillance du matériel (carte 1) et le sillage des torpilles (carte 5) sont dits : le lecteur ne croit pas à des sous-marins sans défaut" },
+    { "sujet": "refontes aux États-Unis de février 1943 à mars 1945, raison de la faible participation des 1 500 tonnes à la fin du conflit", "raison": "la carte 17 en raconte la première (Archimède) ; une coupe, pas une idée fausse" }
+  ],
+  "erreurs_source": [
+    "désignation incohérente du même texte : « la conférence de Londres de 1930 » (Premiers combats) contre « la convention de Londres » (bilan à l'armistice)",
+    "« Le 31e et dernier de la série, le Casabianca, entre en service le 1er janvier 1937 » contre « Ouessant et Sidi-Ferruch sont les derniers à entrer en service, le 1er janvier 1939 »",
+    "refontes américaines : Le Glorieux est en chantier « jusqu'en juillet », puis Le Centaure le remplace « du 2 juin au 18 décembre » et le Casabianca « du 2 août 1944 » : les périodes se chevauchent alors que le texte dit qu'ils se remplacent tour à tour",
+    "filmographie : Le Glorieux remplace au tournage de 1949 le Casabianca « déjà désarmé », alors que la section Après-guerre le place en réserve spéciale le 1er décembre 1947 et le dit désarmé le 12 février 1952",
+    "« Tous les autres 1 500 tonnes doivent être placés en gardiennage à Toulon » (28 octobre 1940) cohabite avec le Poncelet en opération à Libreville le 7 novembre et le redéploiement à Dakar, Djibouti, Madagascar et en Indochine ; la carte 9 garde « doivent », ce qui reste fidèle"
+  ],
+  "remarques": [
+    "Les 15 autres cartes sont conformes à leur extrait.",
+    "Carte 1 : les trois causes de l'insuccès sont présentées comme la source les présente, sans « peut-être » ni « selon » (« La raison de cet insuccès est… ») ; le passage de 1944 sur le « maigre bilan » porte sur une autre période et ne les contredit pas.",
+    "Carte 18 : « les cinq 1 500 tonnes restants » est une déduction, mais tenue par l'extrait lui-même (29 engagés, 24 coulés ou sabordés, la source écrit « les cinq 1 500 tonnes ») et cohérente avec le reste de la source : six derniers en Afrique fin 1942 (Archimède, Argo, Casabianca, Le Centaure, Le Glorieux, Protée), moins le Protée ; le décompte des pertes nommées donne bien 24 avec le Pégase, sabordé le 9 mars 1945. Jugée conforme.",
+    "Carte 2 : « La France y voit » renvoie bien aux sous-marins de la phrase précédente ; jugée conforme.",
+    "Carte 11 : « onze navires » correspond aux 1 500 tonnes perdus pendant Torch (4) et à Toulon (7) ; « la flotte » reprend le mot de la source.",
+    "Carte 8 : l'attaque réussie du Bévéziers contre le HMS Resolution est sortie de l'histoire : la garder aurait demandé un extrait de 831 caractères (maximum 800). C'est une coupe ; elle ne fausse pas le récit.",
+    "Images vérifiées contre images[] de la source (même id, auteur, licence, page_commons) : img1 (Sous marin Ajax.jpg, couverture et carte 4 sur les caractéristiques de la classe), img4 (Doumergue Redoutable.jpeg, carte 6 sur le Redoutable), img10 (Promethee 1932.jpg, carte 7), img2 (Ajax French submarine scuttling.jpg, carte 8), img9 (Operation Torch - map.jpg, carte 11), img3 (Bastia-Sous-marin Casabianca.jpg, photo actuelle sur la carte 19 qui décrit le monument d'aujourd'hui) : toutes conservées. Le président Doumergue figure sans doute sur img4 alors qu'il est absent du récit, mais la carte 6 ne met en scène aucune personne avec qui le confondre."
+  ]
+}

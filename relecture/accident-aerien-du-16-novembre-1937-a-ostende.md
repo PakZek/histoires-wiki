@@ -42,7 +42,7 @@ L'équipage est composé de trois personnes : le commandant de bord Antoine Lamb
 
 ## Carte 4
 
-À bord, le grand-duc Georges-Donatus, 31 ans, et la grande-duchesse Cécile de Grèce, 26 ans, enceinte de huit mois. Avec eux, leurs fils Louis, 6 ans, et Alexandre, 4 ans, et la grande-duchesse douairière Éléonore, 66 ans. Puis Joachim Riedesel zu Eisenbach, grand maréchal de la cour, Arthur Martens, ami de la famille, et Lina Hahn, dame de compagnie. Leur fille Jeanne, un an reste au château de Wolfsgarten.
+À bord, le grand-duc Georges-Donatus, 31 ans, et la grande-duchesse Cécile de Grèce, 26 ans, enceinte de huit mois. Avec eux, leurs fils Louis, 6 ans, et Alexandre, 4 ans, et la grande-duchesse douairière Éléonore, 66 ans. Puis Joachim Riedesel zu Eisenbach, grand maréchal de la cour, Arthur Martens, ami de la famille, et Lina Hahn, dame de compagnie. Leur fille Jeanne, un an, reste au château de Wolfsgarten.
 
 <details><summary>Extrait source</summary>
 
@@ -195,7 +195,7 @@ La Sabena dit avoir demandé au pilote de ne pas se poser à Steene et de gagner
 
 ## Carte 18
 
-Louis ne se remet jamais complètement de la mort de sa famille, « coup du sort inconcevable » selon ses mots. Avec Margaret, il adopte sa nièce Jeanne, qui meurt d'une méningite le 14 juin 1939. La lignée des Hesse-Darmstadt s'éteint à la mort de Louis, en 1968. En 1960, il a toutefois adopté son cousin Maurice de Hesse : le titre grand-ducal revient ainsi aux Hesse-Cassel.
+Le prince Louis ne se remet jamais complètement de la mort de sa famille, « coup du sort inconcevable » selon ses mots. Avec Margaret, il adopte sa nièce Jeanne, qui meurt d'une méningite le 14 juin 1939. La lignée des Hesse-Darmstadt s'éteint à la mort de Louis, en 1968. En 1960, il a toutefois adopté son cousin Maurice de Hesse : le titre grand-ducal revient ainsi aux Hesse-Cassel.
 
 <details><summary>Extrait source</summary>
 

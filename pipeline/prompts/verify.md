@@ -114,7 +114,11 @@ Une histoire `rejetee` n'est pas corrigée plus avant : elle sera régénérée.
 
 ## 5. Rapport
 
-Écris `pipeline/rapports/<id>.json` :
+Écris `pipeline/rapports/<id>.json` **en tout dernier**, une fois l'histoire corrigée et
+validée : l'existence du rapport rend l'histoire publiable (`build_index.py`). Pas de rapport
+provisoire.
+
+Format :
 
 ```json
 {
