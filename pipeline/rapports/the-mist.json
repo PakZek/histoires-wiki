@@ -1,0 +1,70 @@
+{
+  "id": "the-mist",
+  "revision_wiki": 241802846,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "extrait_incomplet",
+      "probleme": "Type : autre (pas du remplissage). « qu'il a écrite pour son film The Mist » : l'extrait dit seulement « la fin très sombre écrite par Frank Darabont » sans nommer le film ; le nom vient du sujet de l'article. « fin très sombre » est bien dans l'extrait.",
+      "action": "« pour son film The Mist » retiré ; le titre et la carte 2 nomment le film."
+    },
+    {
+      "numero": 5,
+      "verdict": "extrait_incomplet",
+      "probleme": "Type : autre. « Brent Norton affirme que la brume est naturelle » : l'extrait commence par « Il affirme », le sujet n'est nommé que dans la phrase précédente de la source.",
+      "action": "extrait_source étendu à la phrase précédente (« Croyant à un canular, Brent s'en prend violemment à David… »)."
+    },
+    {
+      "numero": 12,
+      "verdict": "extrait_incomplet",
+      "probleme": "Type : autre. « Dans la nouvelle, David n'a pas pu aller jusqu'à sa maison » : l'extrait commence par « Il n'a pas pu », sans nommer David ni la nouvelle.",
+      "action": "extrait_source étendu depuis « La nouvelle, quant à elle, se termine… »."
+    },
+    {
+      "numero": 14,
+      "verdict": "imprecis",
+      "probleme": "Type : autre (contradiction recopiée). « Le tournage dure 37 jours. » est contredit par l'introduction : « Le tournage se déroule en Louisiane en cinq semaines ».",
+      "action": "phrase retirée ; la brièveté du tournage, commune aux deux passages, reste en carte 1."
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "Type : autre (attribution, pas du remplissage). « Selon lui, dans ce lieu servant de prison, diverses factions se forment » : la source n'attribue pas explicitement cette phrase à Poncet ; elle la place seulement dans son paragraphe, sans « selon lui ».",
+      "action": "« Selon lui, » retiré : la phrase suit celle de Poncet comme dans la source."
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "décision collective d'en finir avant les tirs de David",
+      "raison": "« les quatre individus, désormais résignés, décident d'en finir » : la carte 9 ne contredit pas ce passage, mais le reprendre obligerait à trancher le compte quatre/cinq ; ne fausse pas le sujet"
+    },
+    {
+      "sujet": "critique de la fin par Ty Burr (« la fin inutilement sombre est plus agaçante qu'autre chose ») et par Thomas Baurez",
+      "raison": "l'accueil mitigé est déjà rendu en carte 18 ; ne fausse pas le sujet"
+    },
+    {
+      "sujet": "fin de la nouvelle « très ambiguë » qui pose problème à Darabont ; King trouve la nouvelle fin « réussie et effrayante »",
+      "raison": "coupe qui informe moins sans fausser ; l'avis de King sur la fin est en carte 12"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « Le tournage se déroule en Louisiane en cinq semaines » (introduction) contre « Le tournage dure 37 jours » (Tournage)",
+    "compte des occupants de la voiture : « Seuls David, Billy, Amanda, Irene et Dan », « son propre fils […] et ses trois autres compagnons » et « cinq dans le film » donnent cinq, mais « les quatre individus, désormais résignés, décident d'en finir » donne quatre",
+    "variantes de nom : Amanda Dunfrey / Dunfries / Dumfries ; l'arme est « revolver » puis « pistolet »"
+  ],
+  "remarques": [
+    "Aucun remplissage relevé : « très sombre », « très court », « miraculeusement », « fortement », « incessants », « un certain succès », « plutôt positif » sont tous dans la source.",
+    "Fiction : les cartes 3-10 sont annoncées par « Dans le film » (cartes 3 et 4), les cartes 11-12 distinguent nouvelle et film ; l'intrigue n'est jamais présentée comme réelle.",
+    "Cartes 8, 9 et 11 gardent les cinq occupants du film et les quatre passagers de la nouvelle, tels que la source les donne ; aucune ne reprend « les quatre individus ».",
+    "Pas d'image : « images » vide, sans couverture, accepté.",
+    "1 197 mots avant, 1 185 après ; 20 cartes inchangées."
+  ]
+}

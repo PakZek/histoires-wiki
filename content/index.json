@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -47,6 +47,14 @@
       "theme": "Arts et culture",
       "duree_min": 5,
       "nb_cartes": 18,
+      "couverture_url": null
+    },
+    {
+      "id": "the-mist",
+      "titre": "The Mist : la fin très sombre voulue par Darabont",
+      "theme": "Arts et culture",
+      "duree_min": 5,
+      "nb_cartes": 20,
       "couverture_url": null
     },
     {
