@@ -102,7 +102,7 @@ fun EcranAccueil(vm: AccueilViewModel, ouvrir: (String) -> Unit, ouvrirFavoris: 
 }
 
 @Composable
-private fun ListeAccueil(resumes: List<Resume>, ouvrir: (String) -> Unit) {
+internal fun ListeAccueil(resumes: List<Resume>, ouvrir: (String) -> Unit) {
     val enCours = resumes.filter { it.enCours }.sortedByDescending { it.majLe ?: 0 }
     val parTheme = resumes.groupBy { it.theme }.toList().sortedBy { rangTheme(it.first) }
 

@@ -126,7 +126,7 @@ fun EcranLecteur(vm: LecteurViewModel, retour: () -> Unit) {
 }
 
 @Composable
-private fun Pages(histoire: Histoire, pageInitiale: Int, pageVue: (Int) -> Unit) {
+internal fun Pages(histoire: Histoire, pageInitiale: Int, pageVue: (Int) -> Unit) {
     val nbPages = histoire.cartes.size + 1 // + page des sources et crédits
     val pager = rememberPagerState(initialPage = pageInitiale) { nbPages }
 

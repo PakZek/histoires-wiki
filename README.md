@@ -48,6 +48,44 @@ python pipeline/validate.py
 Une histoire n'est publiable que si `validate.py` sort sans erreur : chaque carte
 doit citer mot pour mot un passage de l'article source figé (`pipeline/sources/<id>.json`).
 
+## L'app Android (`app/`)
+
+Kotlin + Jetpack Compose. Au démarrage, l'app lit `content/index.json` sur
+`raw.githubusercontent.com` et télécharge les histoires nouvelles ou corrigées ; le texte est
+gardé en base (Room), donc lisible hors connexion. Le bouton de téléchargement du lecteur
+met aussi les images en cache pour la lecture en mode avion.
+
+```bash
+cd app
+./gradlew testDebugUnitTest assembleDebug     # tests + APK : app/build/outputs/apk/debug/
+./gradlew testDebugUnitTest -Papercus         # + captures d'écran : app/build/apercus/
+```
+
+Les tests lisent le vrai contenu de `content/` : un changement de format côté pipeline qui
+casserait l'app fait échouer la CI.
+
+### Installer l'app sur le téléphone
+
+1. GitHub → onglet **Actions** → dernier passage vert de **App Android** → section
+   *Artifacts* → `histoires-wiki-apk` (un zip qui contient `app-debug.apk`).
+2. Sur le téléphone : ouvrir l'APK et autoriser l'installation depuis cette source.
+
+**Clé de signature stable (à faire une fois, avant la première installation).** Sans elle,
+chaque APK de la CI est signé avec une clé différente : Android refuse alors la mise à jour,
+il faut désinstaller, et la progression et les favoris sont perdus. Sur ton PC (le `keytool`
+de n'importe quel JDK, y compris celui d'Android Studio) :
+
+```powershell
+keytool -genkeypair -keystore histoires.jks -alias histoires -keyalg RSA -keysize 2048 -validity 10000
+[Convert]::ToBase64String([IO.File]::ReadAllBytes("histoires.jks")) | Set-Clipboard
+```
+
+Puis GitHub → *Settings* → *Secrets and variables* → *Actions* → quatre secrets :
+`HW_KEYSTORE_BASE64` (le presse-papiers), `HW_KEYSTORE_PASSWORD`, `HW_KEY_ALIAS`
+(`histoires`) et `HW_KEY_PASSWORD` (le mot de passe choisi, le même deux fois si `keytool`
+n'en a demandé qu'un). Garde `histoires.jks` hors du dépôt : quiconque l'a peut signer une
+mise à jour de l'app.
+
 ## Licences
 
 Le texte des histoires est dérivé de Wikipédia et publié sous

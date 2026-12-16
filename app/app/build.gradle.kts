@@ -63,7 +63,13 @@ android {
     }
 
     testOptions {
-        unitTests.all { it.systemProperty("content.dir", rootProject.file("../content").absolutePath) }
+        unitTests.isIncludeAndroidResources = true
+        unitTests.all {
+            it.systemProperty("content.dir", rootProject.file("../content").absolutePath)
+            // Captures d'écran des écrans (Roborazzi) : ./gradlew testDebugUnitTest -Papercus
+            it.systemProperty("roborazzi.test.record", project.hasProperty("apercus").toString())
+            it.systemProperty("roborazzi.output.dir", layout.buildDirectory.dir("apercus").get().asFile.absolutePath)
+        }
     }
 }
 
@@ -99,4 +105,11 @@ dependencies {
     implementation(libs.coil.network.okhttp)
 
     testImplementation(libs.junit)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.roborazzi.compose)
+    testImplementation(libs.androidx.test.junit)
+    testImplementation(platform(libs.compose.bom))
+    testImplementation(libs.compose.ui.test.junit4)
+    debugImplementation(libs.compose.ui.test.manifest)
 }

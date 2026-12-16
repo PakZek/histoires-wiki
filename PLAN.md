@@ -140,10 +140,10 @@ lecture OK en mode avion après téléchargement.
 3. ~~Écrire `fetch_articles.py`~~ (fait, testé sur réponses simulées) → le lancer **sur ton PC** pour 25 articles.
 4. ~~Rédiger `generate.md` / `verify.md`~~ (fait, + `build_index.py`) → générer 3 histoires, ajuster, puis les 17 autres.
 5. Valider, relire 4, publier `content/`.
-6. Squelette app : sync + Room + accueil.
-7. Lecteur + progression + lu + favoris.
-8. Hors ligne.
-9. CI + APK + test sur téléphone.
+6. ~~Squelette app : sync + Room + accueil.~~ Fait.
+7. ~~Lecteur + progression + lu + favoris.~~ Fait.
+8. ~~Hors ligne.~~ Fait (non testé sur appareil).
+9. ~~CI + APK~~ fait ; clé de signature stable (secrets GitHub, à créer par toi) + test sur téléphone.
 
 ## 6. Risques ouverts
 
