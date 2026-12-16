@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -58,6 +58,14 @@
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/MatinCatastrophedOstende.jpg/1280px-MatinCatastrophedOstende.jpg"
     },
     {
+      "id": "flore-du-massif-des-vosges",
+      "titre": "Flore des Vosges : des collines calcaires aux hautes chaumes",
+      "theme": "Nature",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Adenostyles_alliariae_Xonrupt.jpg/1280px-Adenostyles_alliariae_Xonrupt.jpg"
+    },
+    {
       "id": "sittelle-a-poitrine-blanche",
       "titre": "La Sittelle à poitrine blanche, l'oiseau qui peut descendre les troncs tête la première",
       "theme": "Nature",
@@ -72,6 +80,14 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Redwood_National_Park_REDW9373.jpg/1280px-Redwood_National_Park_REDW9373.jpg"
+    },
+    {
+      "id": "jeux-de-la-micronesie-de-2018",
+      "titre": "Jeux de la Micronésie 2018 : les îles Yap improvisent après l'affaire du Forever Lucky",
+      "theme": "Sport",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/YapAirport.jpg/1280px-YapAirport.jpg"
     }
   ]
 }

@@ -1,0 +1,107 @@
+{
+  "id": "flore-du-massif-des-vosges",
+  "revision_wiki": 241795686,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« un milieu véritablement alpin apparaît au-dessus de 1 000 mètres » est présenté comme un seuil sûr pour tout le massif, alors que la source se contredit sur les limites : au-delà de 1 000 m pousse encore la « hêtraie d'altitude », remplacée « à partir de 1 200 mètres environ » par les hautes chaumes (introduction), l'étage subalpin commence « à partir d'environ 1 100 mètres » (Climat), et les pelouses des hautes chaumes occupent « la zone entre 900 et 1 250 m ». Par ailleurs « Avec le réchauffement climatique » sans « observé actuellement » : la source ne fait que rapprocher les deux faits par « avec » ; en coupant l'ancrage temporel, la carte se lisait davantage comme une causalité établie",
+      "action": "seuil de 1 000 m retiré (le milieu alpin est rattaché aux cirques glaciaires et aux hautes chaumes, comme dans la source) ; formule de la source rétablie : « Toutefois, avec le réchauffement climatique observé actuellement, elle a généralement fini de fondre courant mai, voire fin avril » ; extrait inchangé"
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "« Seules les hautes chaumes sont naturellement dégagées, et l'homme les a parfois étendues » recopie un passage contredit ailleurs : « la plupart [des 5 000 ha de hautes chaumes] sont issues des défrichements par l'homme à partir du VIIIe siècle » (carte 16), et la source décrit d'autres milieux sans arbres (couloirs d'avalanche où « les arbres ne se développent pas », tourbières, escarpements). Lue avant la carte 16, la carte donnait deux versions incompatibles",
+      "action": "« seules » et « parfois » retirés : « L'homme a aussi étendu les hautes chaumes en défrichant la végétation rabougrie », seul point commun aux deux passages ; « exposés aux intempéries » rétabli ; extrait inchangé"
+    },
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "« À partir de 1 000 mètres environ, le sapin régresse » présente comme sûre une version contredite par l'introduction : « Au-delà de 1 000 mètres, le sapin disparaît et laisse la place à la hêtraie d'altitude »",
+      "action": "phrase retirée, remplacée par un fait du même extrait : « On y rencontre également d'autres arbres, surtout des épicéas » (source : « essentiellement des épicéas »)"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "« L'épicéa ne s'impose naturellement que sur quelques parois rocheuses. Ailleurs, il a été planté » est contredit par d'autres passages : « pessière des cirques glaciaires et des zones tourbeuses », épicéas qui colonisent les tourbières, « épicéas de type vosgien » dans l'éboulis du Kertoff, « pessières et sapinières sur éboulis » (UICN). « ne … que » et « ailleurs, il a été planté » excluaient ces peuplements naturels",
+      "action": "texte réécrit : l'épicéa « forme quelques pessières naturelles sur les parois rocheuses des versants froids, mais son abondance s'explique par des plantations » ; guillemets de « vraie » forêt rétablis ; phrase sur le sous-bois retirée pour la longueur ; extrait raccourci en conséquence"
+    },
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "« les rochers y empêchent la concurrence des hêtres et des sapins » recopie une phrase contredite par la section Évaluation : « pessières et sapinières sur éboulis, un écosystème fragmenté présent dans les Hautes-Vosges », et par les épicéas de l'éboulis du Kertoff. Image img5 (Acer pseudoplatanus 005.jpg) : un érable isolé sur une pelouse de parc, pas un éboulis vosgien",
+      "action": "affirmation retirée, remplacée par le fait consécutif de la source (épicéas de type vosgien dans certains éboulis, comme au défilé du Kertoff) ; extrait étendu jusqu'à cette phrase ; image img5 retirée"
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "« Elle existe dans d'autres montagnes françaises » est présenté comme sûr, alors que la section Plantes rares range « une sous-espèce de la pensée des Vosges (Viola lutea subsp. elegans) » parmi les deux seules plantes endémiques des Vosges, soit le même taxon que celui dit présent ailleurs (Viola lutea ssp. elegans)",
+      "action": "affirmation retirée (ni présence ailleurs, ni endémisme) : la pensée « se distingue par l'étonnante variété de ses couleurs » ; ajout de la phrase précédente de la source (œillet superbe en été) pour la longueur ; extrait étendu"
+    },
+    {
+      "numero": 18,
+      "verdict": "imprecis",
+      "probleme": "« Dans les tourbières sont ainsi présentes » : « localement » omis, ce qui change le sens (présence ponctuelle d'espèces rares devenue générale)",
+      "action": "« localement présentes » rétabli ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "modifie",
+    "probleme": "« Flore des Vosges : des conditions alpines au-dessus de 1 000 mètres » fait d'un seuil contredit dans la source (1 000, 1 100, 1 200 m, pelouses des chaumes dès 900 m) la promesse du titre, et le généralise à tout ce qui dépasse 1 000 m alors que la hêtraie d'altitude y pousse encore ; il annonce aussi un sujet (les conditions alpines) que l'histoire ne tient que dans une carte sur dix-neuf",
+    "action": "titre réécrit : « Flore des Vosges : des collines calcaires aux hautes chaumes » (cartes 4-5 et 16-17)"
+  },
+  "images_retirees": [
+    {
+      "id": "img1",
+      "raison": "« Parc naturel des Vosges du Nord avec Château de Lœwenstein » : un château dans les Vosges du Nord (collines basses), hors sujet pour la carte 2 (étages de végétation, Grand Ballon) et trompeur comme couverture d'une histoire sur la flore ; couverture remplacée par img8 (Adenostyles alliariae Xonrupt, plante des mégaphorbiaies photographiée dans les Vosges, déjà utilisée par la carte 10)"
+    },
+    {
+      "id": "img5",
+      "raison": "« Acer pseudoplatanus 005 » : érable sycomore isolé sur une pelouse de parc, lieu non vosgien ; sur la carte 9 il passerait pour un arbre d'éboulis du massif"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "espèces invasives le long des rivières (renouée du Japon, balsamine de l'Himalaya)",
+      "raison": "menace réelle mais hors du fil ; les menaces humaines restent présentes (plantations d'épicéas, cueillette et urbanisation des prairies à jonquilles, liste rouge UICN)"
+    },
+    {
+      "sujet": "endémisme très faible (« On peut seulement en citer deux »)",
+      "raison": "l'histoire n'affirme aucun endémisme ; passage d'ailleurs contradictoire sur la pensée des Vosges"
+    },
+    {
+      "sujet": "catégories « vulnérable » et « données insuffisantes » de la liste rouge UICN 2025",
+      "raison": "la carte 19 mentionne « en danger ou vulnérables » ; le détail des types ne change pas l'idée du lecteur"
+    },
+    {
+      "sujet": "régression du nénuphar nain dans les tourbières",
+      "raison": "détail d'espèce, ne fausse pas le sujet"
+    },
+    {
+      "sujet": "limites altitudinales des étages",
+      "raison": "contradictoires dans la source ; la carte 2 cite les trois étages sans limites, ce qui suffit"
+    }
+  ],
+  "erreurs_source": [
+    "limites d'étages contradictoires : collinéen « jusqu'à 500 mètres d'altitude environ » (introduction) contre « jusqu'à 400 mètres sur le versant occidental […] et 600 mètres sur le versant oriental » (Climat) ; subalpin « au-delà » de 1 000 m (introduction) contre « à partir d'environ 1 100 mètres » (Climat)",
+    "hautes chaumes : « à partir de 1 200 mètres environ » (introduction) contre milieu alpin « à des altitudes supérieures à 1 000 mètres » (Cirques glaciaires) contre pelouses « dans la zone entre 900 et 1 250 m » (Hautes chaumes)",
+    "sapin au-dessus de 1 000 m : « le sapin disparaît » (introduction) contre « le sapin régresse en faveur des hêtres et des érables sycomores » (Hêtraie-sapinière)",
+    "pensée des Vosges : Viola lutea ssp. elegans « existe dans d'autres montagnes françaises » (Hautes chaumes) contre « une sous-espèce de la pensée des Vosges (Viola lutea subsp. elegans) » citée parmi les deux plantes endémiques (Plantes rares)",
+    "hautes chaumes « parfois étendues par l'homme » (Étage montagnard) contre « la plupart sont issues des défrichements par l'homme » (Hautes chaumes) ; « Les seuls espaces naturellement dégagés sont les hautes chaumes » alors que la source décrit couloirs d'avalanche sans arbres, tourbières et escarpements",
+    "épicéa naturel « que dans quelques pessières naturelles sur les parois rocheuses » contre « pessière des cirques glaciaires et des zones tourbeuses », épicéas du Kertoff et « pessières et sapinières sur éboulis »",
+    "éboulis : « La présence des rochers empêche la concurrence des hêtres et des sapins » contre « pessières et sapinières sur éboulis » (Évaluation des écosystèmes)",
+    "jours de gel : « Il gèle plus de 160 jours par an » (Cirques glaciaires) contre « 159 jours sur les crêtes » (Climat)",
+    "liste rouge UICN : « cinq types de forêts sont présentes dans le massif vosgien », puis sept types énumérés (3 EN, 3 VU, 1 DD)"
+  ],
+  "remarques": [
+    "Cartes 2 à 5, 10 à 16 et 19 conformes à leur extrait.",
+    "Carte 1 : la source rapproche neige et réchauffement par « avec […] observé actuellement », sans mécanisme ; la carte reprend désormais cette formule sans la renforcer.",
+    "Carte 10 : « période végétative d'un peu plus de deux mois » dans les mégaphorbiaies, contre « trois mois » au Hohneck (crêtes) ; lieux différents, pas de contradiction formelle, carte gardée.",
+    "Carte 2 : « la pluie » pour « les précipitations » jugé conforme (compression sans idée fausse).",
+    "Carte 19 évite le « cinq types » erroné de la source.",
+    "Images restantes vérifiées contre images[] de la source (id, auteur, licence, page_commons identiques) : img8 (couverture et carte 10), img13 (carte 11), img15 (carte 18). Trois cartes illustrées seulement après retraits ; aucune image ajoutée.",
+    "img1 n'a pas pu être affichée (limitation de débit de Wikimedia) ; jugement fondé sur le nom de fichier ; img5 et img8 ont été vues."
+  ]
+}

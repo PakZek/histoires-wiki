@@ -1,0 +1,74 @@
+{
+  "id": "jeux-de-la-micronesie-de-2018",
+  "revision_wiki": 240253279,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "Deux défauts. (1) Référent ambigu : « ces pièces symbolisent » vient juste après « Chacune de ces monnaies » et se rattache pour le lecteur aux monnaies Yær, et non aux médailles, alors que le paragraphe source parle des médailles (la source écrit « elles », ambigu lui aussi). (2) La citation tronquée « qu'ils sont uniques, dignes, précieux », fermée par des guillemets, se donne pour complète. Elle coupe « et s'inscrivent dans une histoire plus vaste et partagée », la moitié collective du message, celle qui relie la médaille à la monnaie dotée d'« un nom et une histoire propre ». Le sens se réduit à une valorisation individuelle.",
+      "action": "texte réécrit : « les médailles symbolisent ce que les champions récolteront : « qu'ils sont uniques, dignes, précieux et s'inscrivent dans une histoire plus vaste et partagée » ». Début resserré pour rester à 70 mots (« traditionnelle » retiré, sans changer le sens). Extrait inchangé : il couvre déjà toute la carte."
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "« Début juillet » sans année, juste après la carte 4 (8 septembre 2016) et la carte 5 (non datée) : le lecteur ne peut pas situer l'annonce des vols (2016, 2017 ou 2018). Dans l'extrait, la date suit « Début janvier 2018 » et les vols tombent « entre le 8 et 31 juillet », pendant les Jeux.",
+      "action": "« Début juillet 2018 » (extrait inchangé)"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": "Examiné : la source met elle-même l'affaire en avant dans son résumé introductif (« Les autorités de l'État de Yap sont forcées d'improviser dans l'urgence ») et lui consacre une sous-section. L'histoire tient la promesse : cartes 1, 7, 8, 9, 12 et 14. Le titre ne prétend pas que l'affaire a compromis les Jeux, et la carte 14 rapporte qu'ils « se déroulent bien ». « Les îles Yap » plutôt que « les autorités » reste couvert par la carte 14 (les Yapais hébergent ceux qui n'ont plus de logement). Pas d'exagération."
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "suites de l'affaire entre le 4 et le 11 juillet : session d'urgence, projet de Fahrenheit Company de faire venir les employés par avion, lettre au gouvernement philippin, cargos gouvernementaux Caroline Voyager et Micronesian Navigators et avion Harbin Y-12 mobilisés le 11 juillet",
+      "raison": "détail des solutions de rechange. Les cartes 9, 12 et 14 rendent compte de l'improvisation sans rien affirmer de faux."
+    },
+    {
+      "sujet": "témoignage d'un employé (passeport remis à l'embarquement), « Il y aurait à bord un manque de nourriture et de couchage », « L'identité réelle du bateau a également pu poser question »",
+      "raison": "éléments au conditionnel ou au doute dans la source. Leur absence ne renforce pas le soupçon de traite, et l'histoire le laisse au stade du soupçon (carte 1, « soupçonnent »)."
+    },
+    {
+      "sujet": "plan initial des trois écoles transformées en « villages des athlètes » et logements chez les particuliers, que le navire devait compléter (« parce que cela ne peut suffire »)",
+      "raison": "la carte 7 garde la cause de la source (manque d'hôtels et de restaurants). Les cartes 9 et 12 montrent que le village des athlètes était prévu à part et que seuls ceux « qui devaient loger sur le navire » ont été relogés. Pas d'idée fausse."
+    },
+    {
+      "sujet": "financement : « Le budget de ces rénovations ainsi que du comité d'organisation est constitué en grande partie de dons » (sponsors, CIO, ville de Zhongshan…)",
+      "raison": "la carte 4 rapporte seulement l'investissement signé par le gouverneur et son affectation prévue (« doit servir »), sans dire qu'il finance seul les travaux. Hors du fil raconté."
+    },
+    {
+      "sujet": "disciplines annulées (natation en piscine, tennis, softball, voile traditionnelle, basket 3×3), forfaits des Mariannes du Nord (tennis de table, coût des visas) et de Nauru (volley-ball)",
+      "raison": "hors du fil. Le renoncement de Nauru pour raisons financières est déjà raconté (cartes 10-11)."
+    },
+    {
+      "sujet": "égalité Palaos-Pohnpei au total des médailles (70 chacun)",
+      "raison": "la carte 16 dit seulement que les Palaos finissent en tête du classement, ce qui est vrai au nombre de titres (32). Elle ne revendique pas le meilleur total. Rien de faux."
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : les Palaos en tête « tant en médailles d'or qu'au nombre total de médailles » (Tableau des médailles), alors que « les Palaos et l'État de Pohnpei sont ceux qui s'adjugent le plus de médailles au total (70) » (introduction) et que Pohnpei a « le premier total à égalité avec les Palaos »",
+    "contradiction : lutte des Palaos « douze dont une en or » (Tableau des médailles) contre « onze médailles d'or et deux en bronze » (Lutte). Trois Paluans remportent chacun trois titres, ce qui contredit « une en or ».",
+    "contradiction : tennis de table des Palaos « dix-huit dont sept en or » (Tableau des médailles) contre « seize des vingt-cinq médailles distribuées » (Tennis de table)",
+    "incohérence : « 66 % de celles en or (20) » pour les Palaos, alors que 20 titres sur 32 font 62,5 %",
+    "contradiction : Regine Kate Tugade « athlète féminine des Jeux » « avec six médailles d'or » (introduction) contre « avec trois médailles en or » (Athlétisme)",
+    "contradiction : haltérophilie des Mariannes du Nord « quinze médailles dont six en or » (Tableau des médailles) contre « trois médailles d'or, sept d'argent et deux de bronze » (Haltérophilie)",
+    "contradiction : arrivée du Forever Lucky « prévue le 1er juillet » à Colonia contre « originellement prévu une semaine avant l'ouverture du village des athlètes, le 13 juillet ». La carte 9 évite le conflit en écrivant seulement « avant l'ouverture du village ».",
+    "tension : 606 250 $ pour la piste d'athlétisme dans l'investissement de 2016 (Budget) contre « une nouvelle surface pour la piste d'athlétisme, évaluée à 1,8 million de dollars » (Sites). La carte 4 présente la somme comme une affectation prévue (« doit servir »), pas comme le coût de la piste : conservée.",
+    "chiffres de participation successifs : 1636 athlètes, entraîneurs et officiels possibles (janvier 2018), 1376 prévus (début avril), environ 1500 athlètes et entraîneurs attendus (début juillet), plus de 1 000 à l'ouverture. Ce sont des prévisions datées. La carte 12 date les siennes : conforme.",
+    "volley-ball féminin : les Mariannes du Nord se retirent puis battent Guam, et Sidra Triplett, marshallaise en athlétisme, marque « pour les Îles Mariannes du Nord » ; le tableau d'engagement ne leur donne qu'une équipe masculine",
+    "orthographes variables : Jonah / Johna Harris, Marcus Stephen / Stephens, Tony Ganngiyan / Ganngyian, « Îles Marshalls »"
+  ],
+  "remarques": [
+    "Les 16 autres cartes sont conformes à leur extrait.",
+    "Soupçon de traite (point d'attention) : la carte 1 écrit « soupçonnent », fidèle à la source (« soupçonnent », « pourrait être impliqué »). La carte 8 n'affirme pas la traite : elle s'en tient aux faits établis par la source (arrestations, 139 personnes hors manifeste et sans documents). Les cartes 14 et le titre disent seulement « l'affaire du Forever Lucky ». Le soupçon ne glisse nulle part en fait établi.",
+    "Dates sans année : « Le 3 juillet » (carte 1) se situe grâce au titre (« 2018 ») et à la carte 2 qui suit (Jeux « du 15 au 28 juillet 2018 ») ; l'extrait de la carte 1 ne contient pas l'année, donc pas ajoutée. Seule la carte 6 restait insituable (corrigée). Les dates de juillet des cartes 7, 9, 12 et 13, et le « 20 août » de la carte 18, suivent une date de 2018 : situables.",
+    "Chiffres contredits (point d'attention) : la carte 16 (346 médailles, 124 dont 28 en or pour les États fédérés, Palaos en tête, cinq sports principaux sans décompte) et la carte 17 (îles Marshall deuxièmes devant Guam aux médailles d'argent, 30 médailles et 26 titres en haltérophilie, 7 en lutte dont 2 en or, 1 titre en athlétisme) ne reprennent aucun chiffre contredit. Les totaux par délégation de la source donnent bien 346 (70+70+53+52+36+31+9+6+5+14), 124 et 28. Marshall et Guam ont 29 titres chacun, ce qui confirme le départage à l'argent.",
+    "Carte 5 : la source dit « elles symbolisent » juste après « Chacune de ces monnaies ». « Les médailles » suit le sujet du paragraphe (Identité des Jeux : les médailles) et ce que « les champions récolteront ». C'est la lecture retenue, sans apport extérieur.",
+    "Image img1 (YapAirport.jpg, carte 6 et couverture) : même auteur, licence et page_commons que la source. Elle montre l'aéroport de Yap pour une carte sur la desserte aérienne habituelle des îles : pertinente.",
+    "La carte 10 compte 72 mots (cible 50-70, validateur 45-75) : laissée telle quelle, elle est conforme sur le fond."
+  ]
+}

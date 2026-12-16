@@ -1,21 +1,20 @@
 {
   "id": "flore-du-massif-des-vosges",
-  "titre": "Flore des Vosges : des conditions alpines au-dessus de 1 000 mètres",
+  "titre": "Flore des Vosges : des collines calcaires aux hautes chaumes",
   "theme": "Nature",
   "url_source": "https://fr.wikipedia.org/wiki/Flore_du_massif_des_Vosges",
   "revision_wiki": 241795686,
   "licence_texte": "CC BY-SA 4.0",
   "duree_min": 5,
-  "couverture": "img1",
+  "couverture": "img8",
   "cartes": [
     {
-      "texte": "Dans les Vosges, un milieu véritablement alpin apparaît au-dessus de 1 000 mètres. Les cirques glaciaires, formés par d'immenses glaciers, et les hautes chaumes y connaissent des conditions très difficiles, qu'on ne retrouve dans les Alpes qu'au-dessus de 2 000 mètres. La neige peut y tenir jusqu'au début de l'été. Avec le réchauffement climatique, elle a toutefois généralement fondu courant mai, voire fin avril.",
+      "texte": "Dans les Vosges, les cirques glaciaires, formés par d'immenses glaciers, et les hautes chaumes constituent un milieu véritablement alpin. Les conditions y sont très difficiles : on ne les retrouve dans les Alpes qu'au-dessus de 2 000 mètres. La neige peut y tenir jusqu'au début de l'été. Toutefois, avec le réchauffement climatique observé actuellement, elle a généralement fini de fondre courant mai, voire fin avril.",
       "extrait_source": "Durant la dernière période glaciaire appelée Würm, de -70 000 à -11 000 ans avant notre ère, les Vosges étaient couvertes d'immenses glaciers qui ont érodé le relief et formé des cirques glaciaires. Les cirques glaciaires vosgiens et les hautes chaumes constituent un milieu véritablement alpin, qui apparaît à des altitudes supérieures à 1 000 mètres avec des conditions très difficiles qu'on ne retrouve dans les Alpes qu'au-dessus de 2 000 mètres. Il gèle plus de 160 jours par an et la couverture neigeuse peut tenir jusqu'au début de l'été. Toutefois, avec le réchauffement climatique observé actuellement, la neige a généralement fini de fondre courant mai voire fin avril."
     },
     {
       "texte": "La flore du massif se répartit entre trois étages : collinéen, montagnard et subalpin. Le point culminant est le Grand Ballon, à 1 424 mètres. Le contraste est marqué entre l'est et l'ouest : les vents d'ouest apportent la pluie sur le versant lorrain et les sommets, alors que le versant alsacien est plus sec.",
-      "extrait_source": "La flore du massif des Vosges se répartit entre un étage collinéen, un étage montagnard et un étage subalpin. L'étage collinéen s'étend jusqu'à 500 mètres d'altitude environ. Entre 500 et 1 000 mètres se situe l'étage montagnard, puis au-delà, l'étage subalpin dont le point culminant est le Grand Ballon, à 1 424 mètres. Les différentes conditions environnementales (altitude, climat, topographie, types de sol, etc.) sont à l'origine d'une végétation variée. Du fait de l'orientation nord-sud de la zone montagneuse, il existe un contraste marqué entre l'est et l'ouest, les vents d'ouest apportant les précipitations qui tombent en abondance sur le versant lorrain et les sommets, alors que le versant alsacien est plus sec.",
-      "image": "img1"
+      "extrait_source": "La flore du massif des Vosges se répartit entre un étage collinéen, un étage montagnard et un étage subalpin. L'étage collinéen s'étend jusqu'à 500 mètres d'altitude environ. Entre 500 et 1 000 mètres se situe l'étage montagnard, puis au-delà, l'étage subalpin dont le point culminant est le Grand Ballon, à 1 424 mètres. Les différentes conditions environnementales (altitude, climat, topographie, types de sol, etc.) sont à l'origine d'une végétation variée. Du fait de l'orientation nord-sud de la zone montagneuse, il existe un contraste marqué entre l'est et l'ouest, les vents d'ouest apportant les précipitations qui tombent en abondance sur le versant lorrain et les sommets, alors que le versant alsacien est plus sec."
     },
     {
       "texte": "Le massif vosgien est principalement couvert de forêts. Elles s'étendent sur 548 530 hectares, soit 60 % de sa superficie. Le sapin pectiné et le hêtre y occupent chacun 24 % de la surface, suivis de l'épicéa commun avec 20 %. Viennent ensuite, parmi les plus fréquents, le chêne rouvre, le pin sylvestre, l'érable des montagnes et le sorbier des oiseleurs.",
@@ -30,21 +29,20 @@
       "extrait_source": "On trouve également des orchidées du genre Ophrys dont les fleurs ont la particularité d'imiter la forme et l'odeur d'insectes femelles par des phéromones sexuelles ce qui attire les mâles de l'espèce d'insecte correspondante qui vont ainsi polliniser les fleurs : l'ophrys abeille (Ophrys apifera), l'ophrys mouche (Ophrys insectifera), l'ophrys litigieux ou ophrys petite araignée (Ophrys araneola), l'ophrys araignée (Ophrys sphegodes) et l'ophrys bourdon (Ophrys fuciflora) le plus répandu."
     },
     {
-      "texte": "À l'étage montagnard, la végétation naturelle est la hêtraie-sapinière. Sans intervention humaine, la forêt recouvrirait l'ensemble des montagnes, sauf les sommets les plus hauts et les plus exposés. Les prairies ont été créées par l'homme pour l'agriculture et l'élevage. Seules les hautes chaumes sont naturellement dégagées, et l'homme les a parfois étendues en défrichant.",
+      "texte": "À l'étage montagnard, la végétation naturelle est la hêtraie-sapinière. Sans intervention humaine, la forêt recouvrirait l'ensemble des montagnes, sauf les sommets les plus hauts et les plus exposés aux intempéries. Les prairies ont été créées par l'homme pour l'agriculture et l'élevage. L'homme a aussi étendu les hautes chaumes en défrichant la végétation rabougrie.",
       "extrait_source": "La végétation naturelle de l'étage montagnard est la forêt de type hêtraie-sapinière. Sans intervention humaine, la forêt recouvrirait l'ensemble des montagnes à l'exception des sommets les plus hauts et les plus exposés aux intempéries (étage subalpin). Les espaces ouverts comme les prairies ont été créés par l'homme pour l'agriculture et l'élevage. Les seuls espaces naturellement dégagés sont les hautes chaumes qui ont cependant été parfois étendues par l'homme en défrichant la végétation rabougrie."
     },
     {
-      "texte": "Le sapin pectiné, ou sapin blanc, est l'arbre emblématique des Hautes-Vosges, où on l'appelle parfois sapin des Vosges. Dans la hêtraie-sapinière, il partage la place avec le hêtre. Lequel des deux domine dépend de l'altitude, du sol et de l'humidité, mais aussi souvent de la gestion de la forêt par l'homme. À partir de 1 000 mètres environ, le sapin régresse.",
+      "texte": "Le sapin pectiné, ou sapin blanc, est l'arbre emblématique des Hautes-Vosges, où on l'appelle parfois sapin des Vosges. Dans la hêtraie-sapinière, il partage la place avec le hêtre. Lequel des deux domine dépend de l'altitude, du sol et de l'humidité, mais aussi souvent de la gestion de la forêt par l'homme. On y rencontre également d'autres arbres, surtout des épicéas.",
       "extrait_source": "Comme son nom l'indique, la hêtraie-sapinière est principalement constituée de hêtres (Fagus sylvatica) et de sapins (Abies alba). Le sapin pectiné ou sapin blanc (Abies alba) est l'arbre emblématique des Hautes-Vosges ; il est d'ailleurs parfois appelé sapin des Vosges. La prédominance du sapin ou du hêtre dépend de l'altitude, de la composition du sol et de l'humidité mais aussi souvent de la gestion de la forêt par l'homme. On rencontre également d'autres arbres, essentiellement des épicéas (Picea abies) mais aussi des pins sylvestres (Pinus sylvestris). À partir de 1 000 mètres environ, le sapin régresse en faveur des hêtres et des érables sycomores."
     },
     {
-      "texte": "L'épicéa, lui, ne s'impose naturellement que sur quelques parois rocheuses. Ailleurs, il a été planté. Après l'exode rural des années 1960, de nombreuses prairies en ont été plantées, au point de fermer presque entièrement certaines vallées. Ces rangs serrés ne forment pas une vraie forêt capable de se régénérer et épuisent les sols. Le manque de lumière et les aiguilles acides empêchent d'autres plantes de s'y développer.",
-      "extrait_source": "L'épicéa est concurrencé par les sapins et les hêtres ; il ne prend leur place que dans quelques pessières naturelles sur les parois rocheuses des versants froids. Son abondance ailleurs s'explique par des plantations par l'homme. À la suite de l'exode rural des années 1960, de nombreuses parcelles de prairies ont été plantées avec des épicéas ce qui a conduit à fermer presque entièrement certaines vallées. Mais ces plantations ne correspondent pas à une « vraie » forêt capable de se régénérer ; elles sont constituées d'épicéas en rangs serrés qui épuisent les sols. De plus, le manque de lumière de ces pessières artificielles et le tapis acide d'aiguilles tombées des branches empêchent le développement d'autres espèces végétales dans le sous-bois."
+      "texte": "L'épicéa est concurrencé par les sapins et les hêtres. Il forme quelques pessières naturelles sur les parois rocheuses des versants froids, mais son abondance s'explique par des plantations. Après l'exode rural des années 1960, de nombreuses prairies en ont été plantées, au point de fermer presque entièrement certaines vallées. Ces rangs serrés ne forment pas une « vraie » forêt capable de se régénérer, et ils épuisent les sols.",
+      "extrait_source": "L'épicéa est concurrencé par les sapins et les hêtres ; il ne prend leur place que dans quelques pessières naturelles sur les parois rocheuses des versants froids. Son abondance ailleurs s'explique par des plantations par l'homme. À la suite de l'exode rural des années 1960, de nombreuses parcelles de prairies ont été plantées avec des épicéas ce qui a conduit à fermer presque entièrement certaines vallées. Mais ces plantations ne correspondent pas à une « vraie » forêt capable de se régénérer ; elles sont constituées d'épicéas en rangs serrés qui épuisent les sols."
     },
     {
-      "texte": "Sur les pentes raides, la succession des gels et des dégels fait éclater les roches en éboulis. Dans ces ravins poussent surtout des érables sycomores, mais aussi des ormes de montagne, des frênes et des tilleuls à grandes feuilles. Ces arbres y trouvent la lumière et les minéraux nécessaires à leur survie, et les rochers y empêchent la concurrence des hêtres et des sapins.",
-      "extrait_source": "Les éboulis dans les pentes raides sont issus de l'éclatement des roches dû à la succession de gels et dégels. Dans ces ravins, on trouve essentiellement des érables sycomores (Acer pseudoplatanus) mais également des ormes de montagne (Ulmus glabra), des frênes communs ou frênes élevés (Fraxinus excelsior) et des tilleuls à grandes feuilles (Tilia platyphyllos). Ces espèces d'arbres trouvent ici la lumière et les minéraux nécessaires à leur survie. La présence des rochers empêche la concurrence des hêtres et des sapins.",
-      "image": "img5"
+      "texte": "Sur les pentes raides, la succession des gels et des dégels fait éclater les roches en éboulis. Dans ces ravins poussent surtout des érables sycomores, mais aussi des ormes de montagne, des frênes et des tilleuls à grandes feuilles, qui y trouvent la lumière et les minéraux nécessaires à leur survie. Dans certains éboulis, comme celui du défilé du Kertoff, on observe aussi des épicéas de type vosgien.",
+      "extrait_source": "Les éboulis dans les pentes raides sont issus de l'éclatement des roches dû à la succession de gels et dégels. Dans ces ravins, on trouve essentiellement des érables sycomores (Acer pseudoplatanus) mais également des ormes de montagne (Ulmus glabra), des frênes communs ou frênes élevés (Fraxinus excelsior) et des tilleuls à grandes feuilles (Tilia platyphyllos). Ces espèces d'arbres trouvent ici la lumière et les minéraux nécessaires à leur survie. La présence des rochers empêche la concurrence des hêtres et des sapins. Dans les sous-bois, on peut trouver la rare campanule à larges feuilles (Campanula latifolia).\nDans certains éboulis, comme celui du défilé du Kertoff dans la vallée de la Vologne, on peut observer des épicéas de type vosgien (Picea abies)."
     },
     {
       "texte": "En été, dans les couloirs d'avalanche notamment, on trouve des mégaphorbiaies, des formations de hautes plantes herbacées. Les arbres ne s'y développent pas, à cause des avalanches et d'une période végétative d'un peu plus de deux mois. On y trouve l'épilobe des Alpes, l'adénostyle à feuilles d'alliaire et deux laitues pouvant atteindre 1,50 mètre, aux fleurs mauves ou bleues.",
@@ -77,11 +75,11 @@
       "extrait_source": "Les chaumes naturelles dites primaires (300 hectares environ) sont situées sur les sommets les plus exposés aux vents et à la pluie. Il existe 5 000 hectares de hautes chaumes sur les sommets des ballons, la plupart sont issues des défrichements par l'homme à partir du VIIIe siècle et forment des chaumes dites secondaires. Les premières anthropisations des chaumes sont cependant antérieures au VIIIe siècle ; par exemple, il a été montré que les chaumes du massif du Rossberg ont subi, à au moins trois reprises entre le IVe siècle av. J.-C. et le Ier siècle ap. J.-C., des mises à feu délibérées succédant à un abandon ou à une sous-exploitation des chaumes."
     },
     {
-      "texte": "La fleur la plus emblématique des hautes chaumes est probablement la pensée des Vosges. Elle existe dans d'autres montagnes françaises, mais se distingue ici par l'étonnante variété de ses couleurs : jaune, violette, blanche, bicolore, parfois tricolore. On la trouve un peu partout de mai à août, dans les pelouses primaires et surtout dans les pelouses secondaires.",
-      "extrait_source": "Mais la fleur la plus emblématique des hautes chaumes est probablement la Pensée des Vosges (Viola lutea ssp. elegans) qui existe dans d'autres montagnes françaises mais diffère ici par l'étonnante variété de ses couleurs : jaune, violette, blanche, bicolore parfois tricolore. On la trouve un peu partout de mai à août dans les pelouses primaires et surtout secondaires."
+      "texte": "Durant l'été, sur les hautes chaumes, on trouve l'œillet superbe aux fleurs finement découpées. Mais la fleur la plus emblématique des hautes chaumes est probablement la pensée des Vosges, qui se distingue par l'étonnante variété de ses couleurs : jaune, violette, blanche, bicolore, parfois tricolore. On la trouve un peu partout de mai à août, dans les pelouses primaires et surtout dans les pelouses secondaires.",
+      "extrait_source": "Durant l'été, on trouve l'Œillet superbe (Dianthus superbus) aux fleurs finement découpées. Mais la fleur la plus emblématique des hautes chaumes est probablement la Pensée des Vosges (Viola lutea ssp. elegans) qui existe dans d'autres montagnes françaises mais diffère ici par l'étonnante variété de ses couleurs : jaune, violette, blanche, bicolore parfois tricolore. On la trouve un peu partout de mai à août dans les pelouses primaires et surtout secondaires."
     },
     {
-      "texte": "Par sa position géographique, le massif est un îlot froid. À la fin des grandes glaciations, il a servi de refuge à de nombreuses espèces arctico-alpines ou circumboréales. Dans les tourbières sont ainsi présentes l'andromède, la camarine noire, quelques rares orchidées et la calla des marais, qui atteint dans les Vosges la limite sud-ouest de son aire de répartition.",
+      "texte": "Par sa position géographique, le massif est un îlot froid. À la fin des grandes glaciations, il a servi de refuge à de nombreuses espèces arctico-alpines ou circumboréales. Dans les tourbières sont ainsi localement présentes l'andromède, la camarine noire, quelques rares orchidées et la calla des marais, qui atteint dans les Vosges la limite sud-ouest de son aire de répartition.",
       "extrait_source": "Le massif des Vosges constitue, du fait de sa position géographique, un îlot froid qui a servi de refuge à de nombreuses espèces arctico-alpines ou circumboréales à la fin des grandes glaciations. Ces plantes se retrouvent aujourd'hui dans différents milieux allant du plus humide au plus sec mais toujours caractérisés par des températures froides.\nAinsi, dans les tourbières, l'andromède (Andromeda polifolia), la calla des marais (Calla palustris) qui atteint dans les Vosges la limite sud-ouest de son aire de répartition, la laîche des tourbières (Carex limosa), la camarine noire (Empetrum nigrum) ainsi que quelques rares orchidées comme la listère cordée (Listera cordata) ou l'orchis de Traunsteiner (Dactylorhiza traunsteineri) sont localement présentes.",
       "image": "img15"
     },
@@ -91,20 +89,6 @@
     }
   ],
   "images": [
-    {
-      "id": "img1",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Parc_naturel_des_Vosges_du_Nord_avec_Ch%C3%A2teau_de_L%C5%93wenstein.jpg/1280px-Parc_naturel_des_Vosges_du_Nord_avec_Ch%C3%A2teau_de_L%C5%93wenstein.jpg",
-      "auteur": "Jessie Emslie from Kaiserslautern, Germany",
-      "licence": "CC BY-SA 2.0",
-      "page_commons": "https://commons.wikimedia.org/wiki/File:Parc_naturel_des_Vosges_du_Nord_avec_Ch%C3%A2teau_de_L%C5%93wenstein.jpg"
-    },
-    {
-      "id": "img5",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Acer_pseudoplatanus_005.jpg/1280px-Acer_pseudoplatanus_005.jpg",
-      "auteur": "Willow",
-      "licence": "CC BY 2.5",
-      "page_commons": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_005.jpg"
-    },
     {
       "id": "img8",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Adenostyles_alliariae_Xonrupt.jpg/1280px-Adenostyles_alliariae_Xonrupt.jpg",
