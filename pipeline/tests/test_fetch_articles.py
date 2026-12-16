@@ -90,7 +90,15 @@ class FausseAPI:
                 reponse["continue"] = {"cmcontinue": str(debut + 2), "continue": "-||"}
             return reponse
         if p.get("generator") == "images":
-            return {"query": {"pages": self.images.get(p["titles"], [])}}
+            lots = self.images.get(p["titles"], [])
+            if lots and isinstance(lots[0], list):
+                # Réponse paginée : comme l'API réelle, les métadonnées arrivent par lots.
+                i = int(p.get("iicontinue", 0))
+                reponse = {"query": {"pages": lots[i]}}
+                if i + 1 < len(lots):
+                    reponse["continue"] = {"iicontinue": str(i + 1), "continue": "gimcontinue||"}
+                return reponse
+            return {"query": {"pages": lots}}
         titre = p.get("titles")
         if titre is None:
             return {"batchcomplete": True}
@@ -273,3 +281,65 @@ def test_collecte_objectif_non_atteint(tmp_path):
 def test_label_inconnu_refuse(tmp_path):
     with pytest.raises(SystemExit):
         fa.main(["--labels", "xyz", "--sortie", str(tmp_path)], client=client(FausseAPI()))
+
+
+# --- régressions constatées sur la vraie API (Tour Eiffel, 16/12/2026) -------
+
+
+def sans_infos(page):
+    """Page telle que renvoyée hors du lot courant : ni dépôt ni métadonnées."""
+    return {"title": page["title"]}
+
+
+def test_images_paginees_fusionnees():
+    a, b = image("Fichier:A.jpg"), image("Fichier:B.jpg")
+    api = FausseAPI(images={"Tour Eiffel": [[a, sans_infos(b)], [sans_infos(a), b]]})
+    pages = fa.recuperer_images(client(api), "Tour Eiffel")
+    assert len(api.appels) == 2
+    assert [p["imagerepository"] for p in sorted(pages, key=lambda p: p["title"])] == ["shared", "shared"]
+    assert len(fa.filtrer_images(pages, None)) == 2
+
+
+def test_vignette_thumb_wikimedia_acceptee():
+    img = image("Fichier:Arche.jpg")
+    img["imageinfo"][0]["thumburl"] = "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Arche.jpg/1080px-Arche.jpg"
+    assert fa.filtrer_images([img], None)[0]["url"].startswith("https://thumb.wikimedia.org/")
+
+
+def test_vignette_hors_wikimedia_refusee():
+    img = image("Fichier:X.jpg")
+    img["imageinfo"][0]["thumburl"] = "https://exemple.com/x.jpg"
+    assert fa.filtrer_images([img], None) == []
+
+
+@pytest.mark.parametrize("licence", ["Public domain", "CC0"])
+def test_domaine_public_sans_auteur_accepte(licence):
+    retenues = fa.filtrer_images([image("Fichier:Chantier.jpg", licence=licence, auteur="")], None)
+    assert retenues[0]["auteur"] == "Auteur inconnu"
+
+
+def test_cc_sans_auteur_refusee():
+    assert fa.filtrer_images([image("Fichier:Photo.jpg", licence="CC BY-SA 4.0", auteur="")], None) == []
+
+
+@pytest.mark.parametrize("licence,ok", [("CC BY-SA 2.5", True), ("CC BY-SA 2.0 fr", True), ("CC BY 3.0 de", True), ("Copyrighted free use", False), ("CC BY-NC-SA 2.0 fr", False)])
+def test_licences_versions_et_portages(licence, ok):
+    assert bool(fa.filtrer_images([image("Fichier:L.jpg", licence=licence)], None)) is ok
+
+
+def test_auteur_inconnu_multilingue_normalise():
+    html_commons = '<span lang="fr">Auteur inconnu</span><span lang="en">Unknown author</span>'
+    assert fa.texte_sans_html(html_commons) == "Auteur inconnu"
+
+
+def test_balises_separees_par_espace():
+    assert fa.texte_sans_html("<b>Jean</b><i>Dupont</i>") == "Jean Dupont"
+
+
+def test_section_galerie_coupee():
+    assert "Galerie" not in fa.nettoyer_texte("Texte.\n\n== Galerie ==\n")
+
+
+def test_titres_vides_en_fin_retires():
+    texte = fa.nettoyer_texte("Intro.\n\n== Émetteurs ==\nTNT.\n\n===== Répartition =====\n\n")
+    assert texte.endswith("TNT.")

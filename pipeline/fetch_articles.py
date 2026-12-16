@@ -32,7 +32,13 @@ from pathlib import Path
 from typing import Callable
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import DOSSIER_SOURCES, LICENCES_AUTORISEES, compter_mots  # noqa: E402
+from validate import (  # noqa: E402
+    DOSSIER_SOURCES,
+    HOTES_IMAGES,
+    LICENCES_AUTORISEES,
+    LICENCES_DOMAINE_PUBLIC,
+    compter_mots,
+)
 
 API = "https://fr.wikipedia.org/w/api.php"
 # Politique Wikimedia : User-Agent descriptif avec un moyen de contact.
@@ -55,6 +61,7 @@ SECTIONS_EXCLUES = {
     "liens externes",
     "annexes",
     "lien externe",
+    "galerie",
 }
 
 MIN_MOTS_DEFAUT = 1500  # assez de matière pour 5 min de lecture
@@ -202,29 +209,51 @@ def nettoyer_texte(extrait: str) -> str:
         if m and len(m.group(1)) == 2 and m.group(2).strip().lower() in SECTIONS_EXCLUES:
             break
         lignes_gardees.append(_ESPACES.sub(" ", ligne).strip())
+    # Titres de section restés sans contenu en fin de texte (tableaux retirés par l'API).
+    while lignes_gardees and (not lignes_gardees[-1] or _TITRE_SECTION.match(lignes_gardees[-1])):
+        lignes_gardees.pop()
     texte = "\n".join(lignes_gardees)
     return _LIGNES_VIDES.sub("\n\n", texte).strip()
 
 
 def recuperer_images(client: ClientWiki, titre: str) -> list[dict]:
-    donnees = client.appeler(
-        {
-            "action": "query",
-            "titles": titre,
-            "redirects": "1",
-            "generator": "images",
-            "gimlimit": "max",
-            "prop": "imageinfo",
-            "iiprop": "url|extmetadata|mime|size",
-            "iiurlwidth": str(LARGEUR_VIGNETTE),
-            "iiextmetadatafilter": "LicenseShortName|Artist",
-        }
-    )
-    return donnees.get("query", {}).get("pages", [])
+    """Toutes les images de l'article avec leurs métadonnées.
+
+    L'API ne renvoie les métadonnées (imageinfo) que par paquets : il faut suivre
+    `continue` et fusionner les pages par titre, sinon la majorité des images arrive
+    sans `imagerepository` ni `imageinfo`.
+    """
+    params = {
+        "action": "query",
+        "titles": titre,
+        "redirects": "1",
+        "generator": "images",
+        "gimlimit": "max",
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata|mime|size",
+        "iiurlwidth": str(LARGEUR_VIGNETTE),
+        "iiextmetadatafilter": "LicenseShortName|Artist",
+    }
+    pages: dict[str, dict] = {}
+    while True:
+        donnees = client.appeler(params)
+        for page in donnees.get("query", {}).get("pages", []):
+            fusion = pages.setdefault(page["title"], {})
+            for cle, valeur in page.items():
+                if valeur not in (None, [], {}) or cle not in fusion:
+                    fusion[cle] = valeur
+        suite = donnees.get("continue")
+        if not suite:
+            return list(pages.values())
+        params = {**params, **suite}
+
+
+_AUTEUR_INCONNU = re.compile(r"^auteur inconnu\s*unknown author$", re.IGNORECASE)
 
 
 def texte_sans_html(valeur: str) -> str:
-    return _ESPACES.sub(" ", html.unescape(_BALISES.sub("", valeur))).strip()
+    texte = _ESPACES.sub(" ", html.unescape(_BALISES.sub(" ", valeur))).strip()
+    return "Auteur inconnu" if _AUTEUR_INCONNU.match(texte) else texte
 
 
 def filtrer_images(pages: list[dict], image_principale: str | None) -> list[dict]:
@@ -241,11 +270,16 @@ def filtrer_images(pages: list[dict], image_principale: str | None) -> list[dict
         meta = infos.get("extmetadata") or {}
         licence = texte_sans_html((meta.get("LicenseShortName") or {}).get("value", ""))
         auteur = texte_sans_html((meta.get("Artist") or {}).get("value", ""))
-        if not LICENCES_AUTORISEES.match(licence) or not auteur:
+        if not LICENCES_AUTORISEES.match(licence):
             continue
+        if not auteur:
+            # Domaine public : l'attribution n'est pas exigée, on l'indique honnêtement.
+            if not LICENCES_DOMAINE_PUBLIC.match(licence):
+                continue
+            auteur = "Auteur inconnu"
         url = infos.get("thumburl") or infos.get("url") or ""
         page_commons = infos.get("descriptionurl") or ""
-        if not url.startswith("https://upload.wikimedia.org/"):
+        if not url.startswith(HOTES_IMAGES):
             continue
         if not page_commons.startswith("https://commons.wikimedia.org/wiki/File:"):
             continue

@@ -44,11 +44,15 @@ MIN_CARACTERES_EXTRAIT = 30
 MOTS_PAR_MINUTE = 220  # vitesse de lecture sur mobile, en français
 TOLERANCE_DUREE_MIN = 1
 
-# Licences Commons acceptées (valeur LicenseShortName).
+# Licences Commons acceptées (valeur LicenseShortName), y compris les versions
+# adaptées à un pays (« CC BY-SA 2.0 fr »). NC, ND, GFDL seule, fair use : refusées.
 LICENCES_AUTORISEES = re.compile(
-    r"^(Public domain|Domaine public|CC0( 1\.0)?|CC BY(-SA)? [1-4]\.0)$",
+    r"^(Public domain|Domaine public|CC0( 1\.0)?|CC BY(-SA)? [1-4]\.[05]( [a-z]{2,3})?)$",
     re.IGNORECASE,
 )
+LICENCES_DOMAINE_PUBLIC = re.compile(r"^(Public domain|Domaine public|CC0( 1\.0)?)$", re.IGNORECASE)
+# Hôtes de fichiers Wikimedia (thumb.wikimedia.org sert désormais les vignettes).
+HOTES_IMAGES = ("https://upload.wikimedia.org/", "https://thumb.wikimedia.org/")
 
 _ESPACES = re.compile(r"\s+")
 _TRADUCTIONS_TYPO = str.maketrans(
