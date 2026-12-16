@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -56,6 +56,14 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": null
+    },
+    {
+      "id": "faverges",
+      "titre": "Faverges, le bourg dont le nom veut dire « forges »",
+      "theme": "Histoire",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Faverges_%40_Roc_de_Viuz.jpg/1280px-Faverges_%40_Roc_de_Viuz.jpg"
     },
     {
       "id": "classe-1-500-tonnes",

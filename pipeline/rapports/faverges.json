@@ -1,0 +1,138 @@
+{
+  "id": "faverges",
+  "revision_wiki": 240961283,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« Dès cette période, ces forges existent bel et bien » : « ces forges » renvoie à un référent absent (aucune forge n'a été introduite, seulement le mot « forge » dans une définition) et « bel et bien » ajoute une insistance de remplissage ; la source dit seulement « la présence de forges étant effective dès cette période ». « Cite le seigneur Berlion de Faverges sous la forme latinisée Fabricas » rattachait aussi la forme latine au seigneur plutôt qu'au lieu.",
+      "action": "texte réécrit : le lieu apparaît sous la forme « Fabricas » ; « La présence de forges est effective dès cette période » ; extrait inchangé ; image img8 retirée"
+    },
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "« Au Ier siècle, une bourgade se développe » : la source date aussi l'agglomération de Casuaria du « Ier siècle av. J.-C. » (Toponymie) ; la carte tranchait. « puis, en 2012 » ajoutait un ordre de découverte que la source ne donne pas (« ou encore, dans une campagne réalisée en 2012 »).",
+      "action": "siècle retiré ; « puis » remplacé par « et, lors d'une campagne en 2012 » ; « une fois le territoire pacifié » rétabli ; extrait inchangé"
+    },
+    {
+      "numero": 4,
+      "verdict": "imprecis",
+      "probleme": "« Le bourg se regroupe » perdait le « semble » qui porte sur tout le mouvement (« semble abandonné pour se regrouper ») ; « La première construction du château date du XIe siècle » est contredit par l'introduction (« s'est installé le château (XIIIe siècle) ») et par la charte de 1112 qui atteste un premier château « sans pouvoir le situer ».",
+      "action": "doute conservé (« semble abandonnée », « se regrouperait ») ; datation du château retirée ; vicus explicité ; extrait inchangé ; image img5 retirée"
+    },
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "« Vers la fin du Moyen Âge » pour 1316 interprète « Vers la fin de cette période » ; l'inféodation au comté de Genève était omise, si bien que la vente des droits par le comte de Genève restait inexpliquée ; « notamment » omis et le blason présenté comme un article de la charte (la source dit qu'il est reçu « à cette occasion »).",
+      "action": "texte réécrit : « Plus tard », inféodation au comté de Genève, « notamment » rétabli, blason retiré ; extrait inchangé"
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "« grâce à l'exploitation » : connecteur de cause là où la source écrit « avec l'exploitation ».",
+      "action": "« grâce à » remplacé par « avec » ; extrait inchangé"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "« Tout commence en 1569 » : la source date aussi l'achat par Louis Milliet de « la fin du XVIe siècle » (Moyen Âge) ; la carte tranchait.",
+      "action": "date remplacée par « au XVIe siècle », commun aux deux passages ; extrait inchangé"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "« Le titre de comte est accordé aux Milliet en 1609, puis celui de marquis en 1644 » retient une version d'une source incohérente sur les titres (achat de 1569 permettant d'obtenir le titre de « Marquis », titre qui « appartenait à Louise de Savoie », puis comte en 1609 et « enfin » marquis en 1644) ; « qui installe une usine de mousselines de soie » est contredit par la section Patrimoine (la famille Duport transforme le château « en manufacture de coton puis » en soieries).",
+      "action": "titres et usine de mousselines retirés ; remplacés par le rôle du comte Leproti de Fontanetto et « propriétaire d'une usine de coton dans la ville », même extrait ; aucune date de vente (1810 ou 1812) ; extrait inchangé"
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "« le canal du Biel, qui naît d'une résurgence récupérant les eaux de ruissellement du massif de la Sambuy » est contredit par l'Hydrographie, où le Biel est un canal qui « se détache du cours d'eau principal » (la Chaise).",
+      "action": "origine du canal retirée ; extrait inchangé"
+    },
+    {
+      "numero": 14,
+      "verdict": "imprecis",
+      "probleme": "« Sa renommée et sa richesse » : « sa » se rattache à l'entreprise, alors que la source parle de « cette famille d'industriels » ; « surtout » (la richesse plus que la renommée) perdu.",
+      "action": "« La renommée, mais surtout la richesse de cette famille d'industriels » ; « elle » remplacé par « la manufacture » ; extrait inchangé"
+    },
+    {
+      "numero": 16,
+      "verdict": "imprecis",
+      "probleme": "« elle compte environ 350 employés » : juste après « l'usine de son entreprise », « elle » peut désigner l'usine ; la source parle de l'entreprise.",
+      "action": "« elle » remplacé par « l'entreprise » ; extrait inchangé"
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "« La plupart seront exfiltrés » : référent ambigu entre les dizaines d'enfants du centre et la quinzaine d'enfants juifs ; la source dit « la plupart d'entre eux », c'est-à-dire des enfants juifs.",
+      "action": "« La plupart de ces enfants juifs » ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "id": "img8",
+      "raison": "photo de rues actuelles (2013) sur la carte 1 (mention de 1112 et étymologie) : hors sujet, et passerait pour une vue du bourg des forges médiéval"
+    },
+    {
+      "id": "img5",
+      "raison": "photo actuelle (2013) du logis du château sur la carte 4, qui raconte l'abandon du vicus et l'installation de l'habitat sous le château vers le XIe siècle : passerait pour une image d'époque"
+    },
+    {
+      "id": "img6",
+      "raison": "photo actuelle de l'entrée du château sur la carte 13, qui raconte son achat par Duport et l'entreprise au début du XIXe siècle : passerait pour une image d'époque"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "Première Guerre mondiale : 69 morts originaires de la commune, château aménagé en hôpital militaire dès 1914",
+      "raison": "hors du fil industriel raconté ; le lecteur est moins informé, pas trompé"
+    },
+    {
+      "sujet": "fermeture d'usines à la fin du XXe siècle (« Malgré la fermeture de certaines d'entre elles vers la fin du XXe siècle »), liquidation de Bourgeois en 2018",
+      "raison": "la carte 18 rend compte du déclin et de la fermeture de Stunzï en 1980 ; l'histoire ne présente pas une industrie sans échec"
+    },
+    {
+      "sujet": "frontière discutée et déplacée en 1329 (hommage d'Amédée III de Genève, seigneur de Faverges, à Aymon de Savoie)",
+      "raison": "détail de l'histoire seigneuriale qui ne change pas le fil ; voir erreurs_source"
+    },
+    {
+      "sujet": "crues, avalanches (deux morts à Noël 1975) et risques naturels",
+      "raison": "hors du fil historique et industriel"
+    },
+    {
+      "sujet": "confusion fréquente entre les deux Jean-Pierre Duport (« ils sont souvent confondus »)",
+      "raison": "la carte 12 identifie bien Duport « le jeune », industriel lyonnais ; l'histoire ne mélange pas les deux"
+    },
+    {
+      "sujet": "main-d'œuvre étrangère après 1945 (460 étrangers, dont des Suisses et des Italiens logés dans l'ancien château)",
+      "raison": "complément utile mais ne fausse pas le sujet"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : vente du château à Duport « en 1810 » (Famille Milliet) contre « Le 24 février 1812, il achète le château de Faverges » (Développement industriel) ; vendeur « la famille, par l'intermédiaire du comte Leproti de Fontanetto » contre « la Comtesse Leproti de Fontanetto »",
+    "contradiction : Duport « installe une usine de mousselines de soie » (Famille Milliet) contre la famille Duport qui transforme le château « en manufacture de coton puis évolue par la suite en usine de soieries » (Patrimoine)",
+    "incohérence des titres Milliet : l'achat de 1569 permet « d'obtenir par la suite le titre honorifique de « Marquis » », titre qui « appartenait à Louise de Savoie », puis « comte » en 1609 et « enfin » « marquis » en 1644",
+    "contradiction : achat par Louis Milliet en 1569 (Famille Milliet) contre « À la fin du XVIe siècle, la seigneurie et les droits sont achetés par Louis Milliet » (Moyen Âge)",
+    "contradiction : Casuaria identifiée « Au cours du Ier siècle av. J.-C. » (Toponymie) contre bourgade développée « au Ier siècle » et « vicus de Casuaria, apparu au Ier siècle » (Antiquité, Monuments) ; l'Itinéraire d'Antonin est en outre daté du Ier siècle av. J.-C.",
+    "contradiction : « le château (XIIIe siècle) » (introduction) contre « La première construction du château date du XIe siècle » (Histoire, Monuments) ; la charte de 1112 atteste un premier château « sans pouvoir le situer »",
+    "contradiction : le canal du Biel « naît d'une résurgence récupérant les eaux de ruissellement du massif de la Sambuy » (Développement industriel) contre « Seul un canal, appelé le Biel de Faverges, d'une longueur de 2,2 km se détache du cours d'eau principal » (Hydrographie, la Chaise)",
+    "tension : vente des droits de Genève à Savoie en 1316, puis « Le bourg est l'une des châtellenies du comté de Genève » et, en 1329, « le comte Amédée III de Genève, seigneur de Faverges »",
+    "incohérence : 6 968 habitants en 2013 alors que « Le maximum de la population a été atteint en 2011 avec 6 964 habitants »",
+    "erreur de rédaction : Duport « acquiert le propriétaire du château de Faverges » (Personnalités) ; graphies variables Stunzï/Stünzi et Stäubli/Staübli"
+  ],
+  "remarques": [
+    "Aucune carte ajoutée ni supprimée : 19 cartes, 1 117 mots, extraits inchangés.",
+    "Les cartes 10 et 13 ne datent pas la vente du château, ce qui évite de trancher entre 1810 et 1812.",
+    "La carte 2 évite le maximum de population de 2011, incohérent avec le chiffre de 2013.",
+    "Après retrait de trois images, seule img1 (vue générale, couverture et carte 2) reste ; img5 ou img6 pourraient illustrer la dernière carte (traces du passé, monuments) lors d'une régénération.",
+    "Cartes 13 et 18 sous la cible de 50 mots (48 et 47), dans les bornes du validateur ; non modifiées car conformes."
+  ]
+}

@@ -9,25 +9,21 @@
   "couverture": "img1",
   "cartes": [
     {
-      "texte": "Au début du XIIe siècle, le site actuel de la cité scolaire Robert-Badinter, à Blois, accueille une léproserie : la maladredrie Saint-Lazare. Elle est suivie d'un prieuré de génovéfains, qui reste en place jusqu'à la Révolution. Ce lieu est riche d'une histoire ancienne, bien avant l'arrivée des élèves.",
-      "extrait_source": "Riche d’une histoire ancienne, le site de la cité scolaire Robert-Badinter accueille, au début du XIIe siècle, une léproserie (la maladredrie Saint-Lazare), avant d'abriter un prieuré de génovéfains jusqu'à la Révolution."
+      "texte": "Au début du XIIe siècle, le site de l'actuelle cité scolaire Robert-Badinter accueille une léproserie. Un prieuré de génovéfains s'y installe ensuite et y reste jusqu'à la Révolution. Vendus comme biens nationaux en 1791, le domaine et les bâtiments de l'institution religieuse sont alors acquis par le maire de Paris, Nicolas Chambon de Monteaux.",
+      "extrait_source": "Riche d’une histoire ancienne, le site de la cité scolaire Robert-Badinter accueille, au début du XIIe siècle, une léproserie (la maladredrie Saint-Lazare), avant d'abriter un prieuré de génovéfains jusqu'à la Révolution. Vendus comme biens nationaux en 1791, le domaine et les bâtiments de l'institution religieuse sont alors acquis par le maire de Paris Nicolas Chambon de Monteaux."
     },
     {
-      "texte": "À la Révolution, les biens du prieuré sont vendus comme biens nationaux, en 1791. Le maire de Paris, Nicolas Chambon de Monteaux, acquiert le domaine et ses bâtiments. Ils sont ensuite cédés à plusieurs reprises, notamment au général Hugo. Le domaine est finalement vendu à un banquier, Jean-Simon Chambert-Péan.",
-      "extrait_source": "Vendus comme biens nationaux en 1791, le domaine et les bâtiments de l'institution religieuse sont alors acquis par le maire de Paris Nicolas Chambon de Monteaux. Cédés à plusieurs reprises (notamment au général Hugo), ils sont finalement vendus, en 1834, à un banquier du nom de Jean-Simon Chambert-Péan."
-    },
-    {
-      "texte": "Cédé à plusieurs reprises, le domaine est vendu en 1834 au banquier Chambert-Péan. Celui-ci y fait construire une imposante villa, le « château Saint-Lazare », qui est l'actuel bâtiment Hugo. Il y intègre des vestiges de l'ancien prieuré, comme une salle voûtée d'ogives, qui constitue aujourd'hui la salle capitulaire.",
+      "texte": "Cédés à plusieurs reprises, notamment au général Hugo, le domaine et ses bâtiments sont finalement vendus en 1834 à un banquier, Jean-Simon Chambert-Péan. Celui-ci y fait construire une imposante villa, le « château Saint-Lazare », actuel bâtiment Hugo. Il y intègre des vestiges de l'ancien prieuré, comme la salle voûtée d'ogives qui constitue aujourd'hui la salle capitulaire.",
       "extrait_source": "Cédés à plusieurs reprises (notamment au général Hugo), ils sont finalement vendus, en 1834, à un banquier du nom de Jean-Simon Chambert-Péan. Ce dernier y fait construire une imposante villa, le « château Saint-Lazare » (actuel bâtiment Hugo), en y intégrant des vestiges de l’ancien prieuré, comme la salle voûtée d'ogives qui constitue l’actuelle salle capitulaire.",
       "image": "img4"
     },
     {
-      "texte": "En 1861, le département de Loir-et-Cher acquiert la résidence de Chambert-Péan, qui est intégrée à l'asile départemental, alors placé sous la direction du docteur Jules Lunier (1822-1884). Peu de temps après, la villa Lunier est ajoutée à la villa Saint-Lazare, dont elle double la superficie. Elle abrite aujourd'hui l'administration de la cité scolaire.",
+      "texte": "En 1861, le département de Loir-et-Cher acquiert la résidence de Chambert-Péan, qui est intégrée à l'asile départemental, alors placé sous la direction du docteur Jules Lunier (1822-1884). Peu de temps après, la superficie de la villa Saint-Lazare est doublée par l'adjonction de la villa Lunier. Cette villa Lunier, actuel bâtiment Lunier, abrite aujourd'hui l'administration de la cité scolaire.",
       "extrait_source": "Acquise en 1861 par le département de Loir-et-Cher, la résidence de Chambert-Péan est intégrée à l'asile départemental de Loir-et-Cher, alors placé sous la direction du docteur Jules Lunier (1822-1884). Peu de temps après, la superficie de la villa Saint-Lazare est doublée grâce à l'adjonction de la villa Lunier (actuel bâtiment Lunier), qui abrite aujourd’hui l’administration de la cité scolaire.",
       "image": "img1"
     },
     {
-      "texte": "L'histoire de l'établissement scolaire commence avec la création d'un collège royal à Blois par Henri III, par lettres patentes, en 1581. Ouvert le 1er avril 1587, il est d'abord installé dans une maison du quartier du Bourg-Neuf, en dehors des murailles de la ville. En 1601, il est déplacé rue Bretonnerie, sur le site de l'actuelle poste centrale.",
+      "texte": "L'histoire de l'établissement scolaire commence avec un collège royal créé à Blois par Henri III, par lettres patentes. Ouvert le 1er avril 1587, il est d'abord installé dans une maison du quartier du Bourg-Neuf, en dehors des murailles de la ville. En 1601, il est déplacé rue Bretonnerie, sur le site de l'actuelle poste centrale.",
       "extrait_source": "commence avec la création, par lettres patentes, d'un collège royal à Blois par Henri III en 1581. Ouvert le 1er avril 1587, ce premier établissement est d'abord implanté dans une maison du quartier du Bourg-Neuf, situé en dehors des murailles de la ville. Le collège est ensuite déplacé, en 1601, dans la rue Bretonnerie, sur le site de la poste centrale actuelle."
     },
     {
@@ -35,12 +31,12 @@
       "extrait_source": "Tenu par des séculiers jusqu'en 1622, le collège royal est alors confié à la Compagnie de Jésus, qui en perd la direction lorsqu'elle est expulsée de France en 1764.\nFermé en 1793 par les révolutionnaires, le collège n'est recréé qu'en 1804, sous la forme d'une école communale secondaire, promue au rang de collège communal en 1808."
     },
     {
-      "texte": "Promu au rang de collège communal en 1808, il est désormais implanté dans l'ancien couvent du Bourg-Moyen. Il accueille une bonne partie de la bourgeoisie blésoise. Le 30 septembre 1872, il reçoit son nom actuel, Augustin-Thierry, en hommage à l'un de ses plus célèbres élèves : l'historien blésois Augustin Thierry (1795-1856).",
+      "texte": "Promu au rang de collège communal en 1808, il est désormais implanté dans l'ancien couvent du Bourg-Moyen. Il accueille une bonne partie de la bourgeoisie blésoise. Le 30 septembre 1872, il reçoit le nom d'Augustin-Thierry, en hommage à l'un de ses plus célèbres élèves : l'historien blésois Augustin Thierry (1795-1856).",
       "extrait_source": "promue au rang de collège communal en 1808. Désormais implanté dans l'ancien couvent du Bourg-Moyen, l'établissement accueille une bonne partie de la bourgeoisie blésoise. Son nom actuel lui est attribué le 30 septembre 1872 pour rendre hommage à l'un de ses plus célèbres élèves, l'historien blésois Augustin Thierry (1795-1856).",
       "image": "img3"
     },
     {
-      "texte": "Augustin Thierry raconte lui-même, dans la préface de ses Récits des temps mérovingiens (1840), comment il a dévoré en 1810, dans les locaux du Bourg-Moyen, Les Martyrs de Chateaubriand. Cette lecture le marque tellement qu'il ne peut s'empêcher d'en déclamer des lignes dans la salle capitulaire de l'école : « Pharamond ! Pharamond ! Nous avons combattu avec l'épée ! »",
+      "texte": "Augustin Thierry raconte lui-même, dans la préface de ses Récits des temps mérovingiens (1840), comment il a dévoré en 1810, dans les locaux du Bourg-Moyen, Les Martyrs de Chateaubriand. Cette lecture le marque tellement qu'il ne peut s'empêcher d'en déclamer des lignes dans la salle capitulaire de l'école du Bourg-Moyen : « Pharamond ! Pharamond ! Nous avons combattu avec l'épée ! »",
       "extrait_source": "C'est le cas de l'historien Augustin Thierry lui-même qui raconte, dans sa « Préface » des Récits des temps mérovingiens (1840), comment il dévora, dans les locaux du Bourg-Moyen, Les Martyrs de Chateaubriand en 1810. La lecture de cette œuvre le marqua tellement qu'il ne put s'empêcher d'en déclamer les lignes (« Pharamond ! Pharamond ! Nous avons combattu avec l'épée ! ») dans la salle capitulaire de l'école."
     },
     {
@@ -87,8 +83,8 @@
       "extrait_source": "Après avoir atteint un pic de près de 2 500 élèves et étudiants à la fin des années 1980, les effectifs de la cité scolaire ne cessent de décroître par la suite, comme le montre le tableau qui suit :\n\nÀ la rentrée 2024, il y a 720 élèves au collège et 996 au lycée (739 au LGT et 257 à la section professionnelle), ce qui fait un total de 1 716 adolescents. À ceux-ci s'ajoutent 147 étudiants de BTS."
     },
     {
-      "texte": "Une page se tourne en janvier 2025 : le lycée change de nom. Il est promu au rang de lycée international et prend le nom de Robert-Badinter. Le collège, en revanche, conserve le nom d'Augustin-Thierry, attribué en 1872 en hommage à l'historien blésois, l'un de ses plus célèbres élèves.",
-      "extrait_source": "En janvier 2025, le lycée est promu au rang de lycée international et prend le nom de Robert-Badinter ; le collège, en revanche, conserve le nom d'Augustin-Thierry."
+      "texte": "Augustin-Thierry est devenu une cité scolaire avec la création d'un collège d'enseignement général, en 1963, et d'une section technique, en 1964. En janvier 2025, le lycée est promu au rang de lycée international et prend le nom de Robert-Badinter. Le collège, en revanche, conserve le nom d'Augustin-Thierry.",
+      "extrait_source": "Devenu cité scolaire avec la création d'un collège d'enseignement général (1963) et d'une section technique (1964), Augustin-Thierry joue un rôle primordial dans l'ouverture internationale de Blois, grâce à la mise en place d'appariements avec la Grammar school de Lewes, au Royaume-Uni (1946), et le Hochrhein Gymnasium de Waldshut, en Allemagne (1958).\nOuvert aux filles depuis 1963, l'établissement subit d'importantes transformations avec la démocratisation de l'enseignement que connaît la France dans les années 1960-1970. Il atteint son apogée à la fin des années 1980, moment où il accueille presque 2 500 élèves et étudiants. En janvier 2025, le lycée est promu au rang de lycée international et prend le nom de Robert-Badinter ; le collège, en revanche, conserve le nom d'Augustin-Thierry."
     }
   ],
   "images": [
