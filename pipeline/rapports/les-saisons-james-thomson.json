@@ -1,0 +1,69 @@
+{
+  "id": "les-saisons-james-thomson",
+  "revision_wiki": 242333398,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "Pas de remplissage, mais un rattachement déformé et un ordre trompeur. (1) « En France, Voltaire rencontre le poète à Eastbury » : dans la source, « En France » porte sur la réception (« En France, le succès n'est pas moindre : Voltaire, qui rencontre le poète à Eastbury, en mentionne… »), pas sur la rencontre ; la carte situe Eastbury en France, ce que la source ne dit nulle part. (2) La carte ouvre sur Mme Roland (« En prison, Mme Roland attend la guillotine ») puis enchaîne au présent narratif « En France, Voltaire rencontre le poète » : l'ordre de la source (Voltaire, Rousseau, puis Mme Roland) est inversé et la suite de phrases au présent suggère une succession, alors que la rencontre a lieu du vivant du poète (1700-1748 selon la source). (3) « sa simplicité et son amour de l'humanité » fixe sur le poète le « en » de la source, qui peut renvoyer au poème. Chaque élément sur Mme Roland (en prison, en attente de la guillotine, récite ses vers) est bien dans l'extrait. L'extrait commençait aussi par la citation de Lamb et la phrase sur Haydn, sans rapport avec la carte.",
+      "action": "texte réécrit dans l'ordre de la source : « En France, Les Saisons de James Thomson ont du succès. Voltaire, qui rencontre le poète, en mentionne la simplicité et l'amour de l'humanité. La lecture de Thomson plonge Rousseau dans un « délire rural ». En prison, Mme Roland récite des vers de Thomson en attente de la guillotine. » Lieu de la rencontre (Eastbury) retiré, la source ne le situant pas ; extrait réduit au passage « En France, le succès n'est pas moindre… en attente de la guillotine »."
+    },
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu, pas de remplissage : « L'Été est dédié à George Dodington, 1er baron de Melcombe. Il se préoccupe de gravitation ou de réfraction optique » ; le nom masculin le plus proche de « Il » est Dodington, et le lecteur peut prêter au dédicataire l'intérêt pour la gravitation, que la source attribue au poème.",
+      "action": "« Il se préoccupe » remplacé par « Le poème se préoccupe »."
+    },
+    {
+      "numero": 19,
+      "verdict": "extrait_incomplet",
+      "probleme": "Pas de remplissage. « la baignade de Musidora, la jeune fille du récit de Damon » : le lien Musidora-Damon est dans la source (section Luxuriance, carte 9), mais pas dans l'extrait de la carte. Le reste est conforme : Gainsborough et Etty sont dans l'extrait, et « Johann Sebastian Bach » n'est pas recopié.",
+      "action": "apposition « la jeune fille du récit de Damon » retirée. Pour rester au-dessus de 45 mots, la phrase sur la Poets Gallery (contiguë dans la source) passe de la carte 18 à la carte 19 : « D'autres estampes illustrant le poème se retrouvent dans la Poets Gallery, initiée par l'éditeur Thomas Macklin. » Extraits des cartes 18 et 19 ajustés."
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "critique de Byron sur l'absence de rimes",
+      "raison": "les critiques du poème restent présentes (Johnson carte 16, luxuriance déplorée par Johnson, Hazlitt et Wordsworth carte 17, Hymne retiré pour déisme carte 13) ; le lecteur ne croit pas à un succès sans réserve. Passage : « Lord Byron écrit avec perfidie qu'il eût été meilleur avec des rimes. »"
+    },
+    {
+      "sujet": "facilités de versification (« mirliton », « ritournelles »)",
+      "raison": "jugement stylistique de l'article, hors du fil (publication, contenu, réception) ; ne fausse pas le sujet. Passage : « Thomson cède parfois à la facilité du mirliton »"
+    },
+    {
+      "sujet": "critiques de Grimm, Diderot et Mme du Deffand",
+      "raison": "elles visent Saint-Lambert, imitateur français, et non Thomson ; l'école française n'est pas racontée."
+    },
+    {
+      "sujet": "Hymne jugé « très froid » par Michèle Plaisant",
+      "raison": "appréciation isolée qui ne change pas ce que les cartes 12-13 disent de l'Hymne."
+    }
+  ],
+  "erreurs_source": [
+    "dates de Spenser données comme « (1552-1659) » : 107 ans, incohérent ; aucune carte ne les reprend",
+    "Keats, Ode à l'automne « publiée en 1819, soit plus de trois décennies après les vers de Thomson » : avec des vers de 1730-1746 (source), l'écart est de 70 à 90 ans ; non repris",
+    "arc-en-ciel décrit selon « les lois de la diffraction théorisées par Newton » alors que la source parle ailleurs de « réfraction optique » ; non repris (la carte 7 garde « réfraction optique », celle de son extrait)",
+    "contradiction : L'Hiver « écrit en avril 1726 » et L'Été écrit « en février 1727 » (introduction) contre L'Hiver qui « parut en avril 1726 » et L'Été « publié en février 1727 » (Publication) ; la carte 2 donne les dates sans verbe",
+    "contradiction : « les trois premiers poèmes ont été composés alors que Thomson était encore en Écosse » (Sources) contre un départ d'Écosse en 1725, l'installation près d'East Barnet et L'Hiver paru en avril 1726 ; aucune carte ne situe la composition",
+    "contradiction : l'Hymne « comprenait d'abord 121 vers, réduits ensuite à 118 » ; il paraît « en 1730 en même temps que la première édition complète » mais aurait été « publié après-coup » ; la carte 12 garde 118 vers, chiffre commun aux deux passages",
+    "contradiction : « John Moore en 1777 et Robert Bell dès 1850 » contre « John More (1777) et aussi à Robert Bell (1860) » ; non repris",
+    "citation incohérente : Saint-Lambert « reconnaît sa dette envers Thomson : « Ce poème a été imité chez nous par Saint-Lambert… » » ; non repris",
+    "« Johann Sebastian Bach » cité parmi les peintres de Musidora, sans précision (l'image img14 porte « D'après Johann Sebastian Bach ») ; un lecteur penserait au compositeur ; non repris",
+    "graphie double « Lyttleton » / « Lord Lyttelton » ; la carte 13 suit son extrait"
+  ],
+  "remarques": [
+    "Aucune carte ne contient de remplissage (appréciation, commentaire, transition ou adverbe d'insistance absents de la source) ; la carte 9 omet même l'appréciation de la source « l'un des plus heureux changements ».",
+    "Carte 3 : le remplacement de « Le jeune homme s'installa… » par « Thomson s'installe… » est jugé soutenu. Dans le même paragraphe, ce jeune homme « s'essaya » au vers blanc et L'Hiver « était prêt » ; puis Compton donne 20 guinées « au jeune poète ». L'élève de Thomson n'est jamais présenté comme poète.",
+    "Critiques bien attribuées : Johnson (carte 16), luxuriance déplorée par Johnson, Hazlitt ou Wordsworth et admirée par Burns (carte 17), lecture d'Adam et Ève attribuée à James Sambrook (carte 8).",
+    "Images vérifiées : img1 (frontispice, carte 2 et couverture), img4 (« Alexander Runciman - Celadon and Amelia from Thomson's 'The Seasons' », carte 8 sur Céladon et Amélia) et img15 (« Etty – Musidora- The Bather 'At the Doubtful Breeze Alarmed' », carte 19 sur la baignade de Musidora et Etty) montrent ce que dit leur carte ; auteur, licence et page_commons sont identiques à la source.",
+    "Carte 18 raccourcie (phrase Poets Gallery déplacée vers la carte 19) sans changement de sens ; aucune carte ajoutée ni supprimée : 19 cartes, 1 107 mots."
+  ]
+}
