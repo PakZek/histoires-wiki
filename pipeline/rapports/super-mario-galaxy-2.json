@@ -1,0 +1,52 @@
+{
+  "id": "super-mario-galaxy-2",
+  "revision_wiki": 240456054,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 4,
+      "verdict": "imprecis",
+      "probleme": "« Elle est donc appliquée [...] : leur vitesse ou leurs couleurs changent » : la source dit que les niveaux ne changent « que sur certains points, comme leur vitesse ou leurs couleurs » (exemples, pas une liste fermée) ; et le « donc » ne retenait qu'une des deux raisons de la source, qui ajoute que le concept « aurait forcé les développeurs à renoncer à d'autres idées »",
+      "action": "texte réécrit avec les deux raisons et « seuls certains points changent, comme leur vitesse ou leurs couleurs » (extrait inchangé, il couvre déjà tout)"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "critique nuancée de Worthplaying sur la frustration",
+      "raison": "« Chris DeAngelus de Worthplaying a cependant noté qu'« il y a très peu de moments où votre mort semble être une conséquence d'une mauvaise conception des niveaux »... » : la carte 15 rapporte des critiques réelles sans les généraliser (« certaines critiques »), l'absence de ce contrepoint ne fausse pas le sujet"
+    },
+    {
+      "sujet": "dénouement de l'intrigue (Bowser vaincu, retour au Royaume Champignon)",
+      "raison": "l'histoire raconte le développement et l'accueil du jeu, pas sa trame ; les cartes 6-7 ne posent qu'une mise en place que la source confirme"
+    },
+    {
+      "sujet": "annonce par Reggie Fils-Aime d'une suite plus difficile, jeu moins axé sur le scénario",
+      "raison": "la difficulté accrue est déjà dite en carte 11 ; coupe qui informe moins sans fausser"
+    },
+    {
+      "sujet": "mode multijoueur, Luigi jouable, comètes farceuses, éditeur de niveaux de Takeshi Hayakawa, Ryo Nagamatsu et arrangements musicaux",
+      "raison": "détails de jeu et d'équipe hors du fil, sans effet sur l'idée qu'on se fait du sujet"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : le guide cosmique est « similaire à celui de New Super Mario Bros. Wii » (Aides et mode multijoueur) contre « cette fonctionnalité [...] allait être différente de ce que New Super Mario Bros. Wii proposait » (Développement) ; la carte 11 n'évoque pas New Super Mario Bros. Wii",
+    "contradiction interne : Luigi « jouable dès le début du jeu (après avoir achevé quelques galaxies) » (Personnages) contre « Le joueur contrôle Mario, puis plus tard dans le jeu, Luigi » (Généralités) ; aucune carte ne reprend ce point",
+    "les comètes farceuses « apparaissent dorénavant de manière aléatoire » tout en « exigeant alors l'obtention d'une Médaille comète » : formulation incohérente, non reprise",
+    "« Celui-ci était nommé « More Super Mario Galaxy » » : « celui-ci » renvoie grammaticalement au « premier » jeu ; la carte 1 l'attribue au nouveau jeu, seule lecture cohérente avec le contexte (« Super Mario Galaxy 1.5 »)",
+    "coquilles : « l'un des meilleures ventes », « 7.67 million d exemplaires »"
+  ],
+  "remarques": [
+    "17 cartes sur 18 conformes au départ ; une seule carte corrigée, sans changement d'extrait.",
+    "Le titre annonce l'évolution du projet (version améliorée puis suite à part entière), tenue par les cartes 1, 3 et 4, sans exagération.",
+    "Carte 12 : « Selon Yokota, il pensait » est jugé non ambigu (il = Miyamoto, qui vient de donner son accord).",
+    "« soit 90 000 de plus que Super Mario Galaxy » (carte 16) reprend la source mot pour mot, sans préciser la période de comparaison.",
+    "Aucune image dans la source ni dans l'histoire."
+  ]
+}

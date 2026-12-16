@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -8,6 +8,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg"
+    },
+    {
+      "id": "super-mario-galaxy-2",
+      "titre": "Super Mario Galaxy 2, de la version améliorée à la suite à part entière",
+      "theme": "Arts et culture",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": null
     },
     {
       "id": "nancy-stewart",
