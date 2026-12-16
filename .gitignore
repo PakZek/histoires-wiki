@@ -4,7 +4,8 @@ __pycache__/
 .venv/
 # Android
 app/.gradle/
-app/build/
+app/.kotlin/
+app/**/build/
 app/local.properties
 *.apk
 *.keystore
