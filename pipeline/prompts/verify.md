@@ -98,7 +98,7 @@ Seuils :
 | image hors sujet ou trompeuse | retire `image` de la carte ; retire l'image de `images` si plus personne ne l'utilise ; note-la dans `images_retirees` |
 | titre qui exagère | réécris-le, note-le dans `titre` du rapport |
 
-Garde les règles de forme de `generate.md` (50-70 mots par carte, 16-20 cartes, mêmes temps et
+Garde les règles de forme de `generate.md` (environ 60 mots par carte, le validateur accepte 45-75 ; 15-20 cartes ; une carte conforme n'est pas à rallonger, mêmes temps et
 voix). **Une correction ne doit pas allonger l'histoire** : 20 cartes et 1 200 mots au maximum
 (le validateur refuse au-delà). Si tu ajoutes une carte pour une omission, retire ou fusionne
 la carte la moins utile au fil, et dis laquelle dans `remarques`. Après les corrections, lance `python3 pipeline/validate.py content/stories/<id>.json`
