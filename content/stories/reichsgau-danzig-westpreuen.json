@@ -1,6 +1,6 @@
 {
   "id": "reichsgau-danzig-westpreuen",
-  "titre": "Dantzig et Prusse-Occidentale, la « zone de non droit » nazie",
+  "titre": "Dantzig et Prusse-Occidentale, une zone de non-droit nazie",
   "theme": "Histoire",
   "url_source": "https://fr.wikipedia.org/wiki/Reichsgau_Danzig_Westpreu%C3%9Fen",
   "revision_wiki": 241714194,
@@ -9,7 +9,7 @@
   "couverture": "img2",
   "cartes": [
     {
-      "texte": "Un décret du 8 octobre 1939 fixe le statut de territoires annexés et la condition juridique de leurs habitants. C'est une « zone de non droit » : même les habitants allemands n'y ont pas les droits des citoyens de l'Altreich. C'est aussi une zone expérimentale de la société nationale-socialiste.",
+      "texte": "Un décret du 8 octobre 1939 définit le statut de territoires annexés et la condition juridique de leurs habitants. C'est une zone de non-droit, rechtsfreier Raum, et aussi une zone expérimentale de la société nationale-socialiste. Les habitants allemands n'y bénéficient pas des droits des citoyens de l'Altreich.",
       "extrait_source": "Le décret du 8 octobre 1939 définit notamment le statut des territoires annexés et la condition juridique de leurs habitants ; dans cette zone de non droit, rechtsfreier Raum, également zone expérimentale de la société nationale-socialiste, les habitants allemands ne bénéficient pas des droits des citoyens de l'Altreich."
     },
     {
@@ -31,7 +31,7 @@
       "extrait_source": "Composée de 37 % d'Allemands, de 7 % de cachoubes, la population est soumise à une germanisation renforcée, régie par les décrets du 12 septembre 1940, du 4 mars 1941 et du 9 mars 1942, précisés ou amendés par des circulaires de Himmler ou des propos de Hitler. En effet, ayant reçu pour consigne de germaniser son Gau en dix années, Forster, comme Greiser à Posen, n'est entravé dans cette politique radicale par aucune règle juridique, légale ou administrative, donnant aux Reichsgaue un caractère expérimental pour l'ordre nouveau national-socialiste."
     },
     {
-      "texte": "Forster veut faire de son Gau une « province florissante, purement allemande ». Dès les premiers jours de l'occupation, une première campagne de terreur systématique, mais « chaotique », s'abat sur les Polonais. Le SD l'orchestre, les Einsatzgruppen et la Selbstschutz l'exécutent. À Gotenhafen, 5 000 fonctionnaires polonais sont arrêtés, puis 80 personnes sont fusillées. Au total, 20 000 personnes sont assassinées et 87 000 expulsées.",
+      "texte": "Forster veut faire de son Gau une « province florissante, purement allemande ». Dès les premiers jours de l'occupation, une première campagne de terreur systématique, mais « chaotique », s'abat sur les Polonais. Le SD l'orchestre, les Einsatzgruppen et la Selbstschutz l'exécutent. À Gotenhafen, 5 000 fonctionnaires polonais sont arrêtés, puis 80 personnes sont fusillées. Au terme de cette première campagne, 20 000 personnes sont assassinées et 87 000 expulsées.",
       "extrait_source": "Albert Forster souhaite transformer son Gau en une « province florissante, purement allemande ».\nAinsi, dès les premiers jours de l'occupation, dans un contexte exacerbé par les massacres de Bromberg du début du mois de septembre 1939, une première campagne de terreur systématique, mais « chaotique » s'abat sur les Polonais, orchestrée par le SD, et mise en œuvre par les Einsatzgruppen et la Selbstschutz. À Gotenhafen, par exemple, 5 000 fonctionnaires polonais sont arrêtés et internés dès les premiers jours du conflit, puis, au terme de sélections plus ou moins arbitraires, 80 personnes sont fusillées. Au terme de cette première campagne de terreur, menée concurremment à l'établissement du Gau, 20 000 personnes sont assassinées et 87 000 expulsées."
     },
     {
@@ -51,12 +51,11 @@
       "extrait_source": "Contre l'avis de Himmler, mais avec l'appui de Hitler, plus pragmatique, de la Wehrmacht, qui se trouve ainsi en mesure d'incorporer ainsi davantage d'hommes dans ses effectifs, de l'anthropologue Hans Günther et de Richard Darré, ministre de l'agriculture jusqu'en 1942, Forster parvient à inscrire sur la Volksliste 938 000 personnes jusqu'au 1er janvier 1943, dont près de 77 % sont issus des catégories III et IV. Pour Forster, ses soutiens au sein du parti et au sein des milieux de la recherche nazie, cette politique d'inscription sur la Volksliste se veut la matérialisation d'un encouragement au métissage racial d'un peuple en manque d'hommes, à l'opposé de ce que souhaitent les intellectuels SS."
     },
     {
-      "texte": "Les Volksdeutsche rapatriés des pays baltes sont dirigés vers Gotenhafen, transformée en colonie de peuplement. Le port est vidé de la moitié de sa population. Un bureau confié à la SS y expulse les Polonais et installe les Allemands de la Baltique. Rapidement, les projets de Himmler tournent au fiasco, au grand amusement du Gauleiter, comme le reconnaît Richard Hildebrandt.",
-      "extrait_source": "Ainsi, les Volksdeutsche des pays baltes rapatriés en vertu des accords germano-soviétiques sont dirigés vers Gotenhafen, transformée en colonie de peuplement. Destiné à accueillir les Allemands rapatriés des Pays baltes, le port est ainsi vidé en septembre 1940 de la moitié de sa population et doté d'un bureau central de l'immigration, confié à la SS et compétent pour mener les expulsions des Polonais et l'installation des Allemands de la Baltique dans le district de Gotenhafen (ces derniers sont annoncés à partir du 15 octobre suivant). Rapidement, les projets de Himmler pour le district tournent au fiasco, au grand amusement du Gauleiter, comme le reconnaît le HSSPF en poste, Richard Hildebrandt.",
-      "image": "img3"
+      "texte": "Les Volksdeutsche rapatriés des pays baltes sont dirigés vers Gotenhafen, transformée en colonie de peuplement. Le port est vidé de la moitié de sa population. Un bureau central de l'immigration, confié à la SS, y est chargé d'expulser les Polonais et d'installer les Allemands de la Baltique. Rapidement, les projets de Himmler pour le district tournent au fiasco, au grand amusement du Gauleiter, comme le reconnaît Richard Hildebrandt.",
+      "extrait_source": "Ainsi, les Volksdeutsche des pays baltes rapatriés en vertu des accords germano-soviétiques sont dirigés vers Gotenhafen, transformée en colonie de peuplement. Destiné à accueillir les Allemands rapatriés des Pays baltes, le port est ainsi vidé en septembre 1940 de la moitié de sa population et doté d'un bureau central de l'immigration, confié à la SS et compétent pour mener les expulsions des Polonais et l'installation des Allemands de la Baltique dans le district de Gotenhafen (ces derniers sont annoncés à partir du 15 octobre suivant). Rapidement, les projets de Himmler pour le district tournent au fiasco, au grand amusement du Gauleiter, comme le reconnaît le HSSPF en poste, Richard Hildebrandt."
     },
     {
-      "texte": "Dans le cadre de l'action T4, de nombreux malades mentaux sont assassinés dans le Reichsgau. Les hommes de Kurt Eimann exécutent les patients des hôpitaux psychiatriques de la région, et 1 200 patients de Poméranie. Près de Neustadt, ils sont tués dans des fosses communes creusées par des détenus du Stutthof, eux-mêmes assassinés en fin de journée. Selon le rapport d'Eimann, près de 3 000 personnes sont exécutées.",
+      "texte": "Dans le cadre de l'action T4, de nombreux malades mentaux sont assassinés dans le Reichsgau. Les hommes de Kurt Eimann exécutent les patients des hôpitaux psychiatriques de la région, et 1 200 patients de Poméranie. Près de Neustadt, les patients sont exécutés dans des fosses communes creusées par des détenus du camp du Stutthof, assassinés en fin de journée. Selon le rapport d'Eimann, près de 3 000 personnes sont exécutées.",
       "extrait_source": "Dans le cadre de l'action T4, visant une pureté raciale au sein même de la Volksgemeinschaft, de nombreux malades mentaux, originaires ou non des territoires du Gau, sont assassinés dans le Reichsgau. Les hommes de Kurt Eimann exécutent non seulement les patients des hôpitaux psychiatriques de la région, mais également, à la demande de Franz Schwede, Gauleiter de Poméranie, 1 200 patients internés dans les hôpitaux de Poméranie.\nAcheminés dans la banlieue de Neustadt, au Nord de Dantzig, les patients sont exécutés dans des fosses communes creusées par des détenus du camp du Stutthof, assassinés en fin de journée. Selon le rapport même de Kurt Eimann, près de 3 000 personnes sont exécutées dans le cadre de cette opération."
     },
     {
@@ -68,7 +67,7 @@
       "extrait_source": "Dans les mois qui suivent, un camp de concentration est créé à proximité de Dantzig, au Stutthof. Rapidement, les détenus sont employés pour les besoins de l'économie allemande, dans les industries contrôlées par la SS, dans des fermes situées à proximité, voire dans une usine d'aviation de la firme Focke-Wulf. À partir de l'été 1944, y sont notamment déportés les Juifs internés dans les camps de concentration de l'Ostland, Kaiserwald, Kaunas et Vaivara et du Gouvernement général de Pologne, menacés par les succès soviétiques de l'été 1944, comme les Juives du ghetto de Kovno et les habitants du ghetto de Shavli en juillet 1944."
     },
     {
-      "texte": "Le premier gazage au Zyklon B y a lieu le 22 juin 1944. Il tue une centaine de victimes polonaises et biélorusses, condamnées à mort par le RSHA. D'août à novembre 1944, des Juifs et des Juives âgés, malades ou jugés inaptes au travail sont gazés. On compte 300 victimes en août, des Juives hongroises, 300 en septembre, 600 en octobre et environ 250 en novembre.",
+      "texte": "Au Stutthof, le premier gazage au Zyklon B a lieu le 22 juin 1944. Il tue une centaine de victimes polonaises et biélorusses, condamnées à mort par le RSHA. D'août à novembre 1944, des Juifs et des Juives âgés, malades ou jugés inaptes au travail sont gazés. On compte 300 victimes en août, des Juives hongroises, 300 en septembre, 600 en octobre et environ 250 en novembre.",
       "extrait_source": "Le premier gazage au Zyklon B se déroule le 22 juin 1944, assassinant une centaine de victimes polonaises et biélorusses condamnées à mort par le RSHA. Les gazages de Juifs et de Juives âgés, malades ou jugés inaptes au travail s'effectuent entre août et novembre 1944. On compte 300 victimes, des Juives hongroises en août, 300 en septembre, 600 en octobre et environ 250 en novembre."
     },
     {
@@ -95,13 +94,6 @@
       "auteur": "Auteur inconnu",
       "licence": "Public domain",
       "page_commons": "https://commons.wikimedia.org/wiki/File:Albert_Forster_in_white_uniform.jpg"
-    },
-    {
-      "id": "img3",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Deportatation_aus_Gdynia.jpg",
-      "auteur": "Taigatrommel",
-      "licence": "CC BY-SA 4.0",
-      "page_commons": "https://commons.wikimedia.org/wiki/File:Deportatation_aus_Gdynia.jpg"
     },
     {
       "id": "img5",
