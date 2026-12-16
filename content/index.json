@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -32,6 +32,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": null
+    },
+    {
+      "id": "reichsgau-danzig-westpreuen",
+      "titre": "Dantzig et Prusse-Occidentale, une zone de non-droit nazie",
+      "theme": "Histoire",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Albert_Forster_in_white_uniform.jpg/1280px-Albert_Forster_in_white_uniform.jpg"
     },
     {
       "id": "classe-1-500-tonnes",

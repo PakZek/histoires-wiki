@@ -1,0 +1,91 @@
+{
+  "id": "reichsgau-danzig-westpreuen",
+  "revision_wiki": 241714194,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« zone de non droit » entre guillemets donne l'apparence d'une citation alors que la source emploie l'expression dans sa propre voix (traduction de « rechtsfreier Raum »), sans l'attribuer à personne ; « même les habitants allemands » ajoute une gradation absente de l'extrait (« les habitants allemands ne bénéficient pas des droits des citoyens de l'Altreich »)",
+      "action": "texte réécrit : guillemets retirés, terme allemand de la source repris, « même » supprimé (extrait inchangé)"
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "« Au total, 20 000 personnes sont assassinées et 87 000 expulsées » se lit comme un bilan global de l'occupation, alors que la source limite ce bilan à la première campagne de terreur (« Au terme de cette première campagne de terreur […] ») et donne aussitôt 20 000 autres victimes pour la deuxième vague (carte 7)",
+      "action": "« Au total » remplacé par « Au terme de cette première campagne » (extrait inchangé)"
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "« les projets de Himmler tournent au fiasco » élargit la portée : la source écrit « les projets de Himmler pour le district » ; « Un bureau confié à la SS y expulse » transforme « compétent pour mener les expulsions » en action accomplie par ce bureau",
+      "action": "texte réécrit : « pour le district » rétabli, bureau central de l'immigration « chargé d'expulser… et d'installer… » ; image img3 retirée (voir images_retirees)"
+    },
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "« des détenus du Stutthof, eux-mêmes assassinés en fin de journée » tranche une ambiguïté de la source : « des fosses communes creusées par des détenus du camp du Stutthof, assassinés en fin de journée » peut grammaticalement se rapporter aux détenus ou aux patients",
+      "action": "texte réécrit sur la construction exacte de la source, sans « eux-mêmes », pour garder l'ambiguïté (extrait inchangé)"
+    },
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « Le premier gazage au Zyklon B y a lieu », lu après la carte 14 qui se termine sur « les Juives du ghetto de Kovno », rattache « y » au ghetto de Kovno. La source place ces gazages au Stutthof par le contexte : le paragraphe est encadré par celui qui crée le camp du Stutthof (« y sont notamment déportés… ») et par celui qui commence « les responsables du camp commencent à l'évacuer », dans la section sur la Shoah dans le Reichsgau, sans autre lieu de mise à mort nommé ; la phrase elle-même ne nomme pas le camp",
+      "action": "« y » remplacé par « Au Stutthof, » ; le lieu repose sur la carte 14 (règle des cartes précédentes de generate.md), l'extrait ne peut pas inclure le paragraphe de création du camp sans dépasser 800 caractères"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "modifie",
+    "probleme": "« la « zone de non droit » nazie » : les guillemets suggèrent une citation non attribuée, et l'article défini présente comme propre au Gau un statut que la source donne aux territoires annexés en général (« Le décret du 8 octobre 1939 définit notamment le statut des territoires annexés […] ; dans cette zone de non droit » ; « Comme dans le Wartheland » ; « donnant aux Reichsgaue un caractère expérimental »)",
+    "action": "titre réécrit : « Dantzig et Prusse-Occidentale, une zone de non-droit nazie »"
+  },
+  "images_retirees": [
+    {
+      "id": "img3",
+      "raison": "« Deportatation aus Gdynia » sur la carte 11 consacrée à Gotenhafen : la source ne nomme jamais Gdynia et n'établit pas que Gotenhafen et Gdynia désignent la même ville ; l'association repose sur une connaissance extérieure"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "massacres de Bromberg comme contexte de la première campagne de terreur",
+      "raison": "contexte (« dans un contexte exacerbé par les massacres de Bromberg du début du mois de septembre 1939 ») dont l'absence ne donne pas d'idée fausse de la terreur décrite en carte 6"
+    },
+    {
+      "sujet": "expulsion forcée de 40 000 Polonais de Gotenhafen en janvier 1940, « avec la complicité de la Wehrmacht »",
+      "raison": "la carte 11 dit que le port est vidé de la moitié de sa population et que le bureau SS est chargé d'expulser les Polonais ; le chiffre et la date sont en contradiction avec « vidé en septembre 1940 » (voir erreurs_source), l'omettre évite de trancher"
+    },
+    {
+      "sujet": "déchristianisation (konkordatsfreie Zone, 17 prêtres restant à Bromberg)",
+      "raison": "la persécution du clergé est rendue en carte 8"
+    },
+    {
+      "sujet": "exploitation économique (conversion des złotys, taxe spéciale et impôt défavorable pour les Polonais)",
+      "raison": "hors du fil raconté, son absence ne fausse pas le sujet"
+    },
+    {
+      "sujet": "rivalité Forster-Hildebrandt, rôle de Himmler et de la SS dans la politique raciale",
+      "raison": "l'opposition de Himmler est rendue en carte 10, le fiasco des projets SS en carte 11"
+    },
+    {
+      "sujet": "démoralisation de Forster et passage du pouvoir aux militaires en mars 1945 ; Hitler qui « lui remonte le moral, selon Christa Schroeder »",
+      "raison": "détails de la fin du Gau qui ne modifient pas le fil ; non repris, donc pas de problème d'attribution"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : le Stutthof est « créé dès septembre 1939 » (section Les Polonais) mais « Dans les mois qui suivent » novembre 1939 (section La Shoah) ; les cartes 8 et 14 ne donnent pas de date de création",
+    "contradiction : Gotenhafen « vidé en septembre 1940 de la moitié de sa population » contre « 40 000 Polonais de Gotenhafen, représentant alors la moitié de la population de la ville, sont évacués de force en janvier 1940 » ; la carte 11 ne garde que le fait commun (la moitié de la population), sans date",
+    "chronologie floue des deux vagues de terreur : la première est « menée concurremment à l'établissement du Gau », la deuxième commence « dès les premiers mois d'existence du Gau » mais inclut des exécutions d'élites « de façon désordonnée jusqu'à la fin du mois d'octobre », avant l'entrée en vigueur du Gau au 1er novembre ; on ne peut pas savoir si les deux bilans de 20 000 morts se recouvrent. Les cartes 6 et 7 donnent chaque bilan pour sa vague, sans les additionner",
+    "ambiguïté : « creusées par des détenus du camp du Stutthof, assassinés en fin de journée » peut se rapporter aux détenus ou aux patients ; la carte 12 garde la construction de la source"
+  ],
+  "remarques": [
+    "Chiffres de victimes vérifiés contre la source : 5 000 arrêtés et 80 fusillés à Gotenhafen, 20 000 assassinés et 87 000 expulsés (première campagne), 20 000 exterminés (deuxième vague), 100 000 internés et 60 000 morts au Stutthof, 1 200 patients de Poméranie et près de 3 000 exécutés selon le rapport d'Eimann (attribution conservée), une centaine de gazés le 22 juin 1944 puis 300, 300, 600 et environ 250 (« environ » conservé), 3 000 détenus massacrés en avril 1945, une centaine de détenus le 9 mai 1945 : tous exacts.",
+    "« Hitler au petit pied » : la source le place dans la phrase « Pour Ian Kershaw, le droit dans le Reichsgau est l'expression du pouvoir discrétionnaire de Forster, véritable « Hitler au petit pied » » ; la carte 4 reprend la phrase avec « Pour Ian Kershaw », attribution conforme. La source ne dit pas si Kershaw est l'auteur de la formule.",
+    "« province florissante, purement allemande » : présenté par la source comme le souhait de Forster, carte 6 conforme.",
+    "Le rédacteur signalait deux extraits coupés au milieu d'une phrase : dans le fichier relu, les 19 extraits commencent et finissent tous à une frontière de phrase (vérifié par position dans la source) ; aucune coupe à corriger.",
+    "Couverture : le portrait d'Albert Forster en uniforme blanc (img2) est exact mais, pour une histoire consacrée surtout à des crimes de masse, il met en avant le responsable dans une image de prestige. Après le retrait d'img3, les seules images utilisées sont img2 et img5 (Ian Kershaw), qui ne conviennent pas mieux. Une relecture humaine devrait choisir la couverture : aucune autre image de la source n'illustre le sujet de façon établie par le texte (img6, étoile juive 1940-1944, serait trompeuse puisque la source dit les Juifs du Gau expulsés ou tués avant la fin de 1939).",
+    "img5 (photo d'Ian Kershaw en 2012) conservée sur la carte 4 qui le nomme comme historien ; une photo actuelle sur une carte de 1939, à surveiller si l'app n'affiche pas de légende.",
+    "Les cartes 2-5, 7-10, 13-14 et 16-19 sont conformes ; images img2 et img5 identiques à la source (auteur, licence, page_commons).",
+    "La carte 1 compte 47 mots après correction, sous la cible de 60 mais dans la plage du validateur (45-75)."
+  ]
+}
