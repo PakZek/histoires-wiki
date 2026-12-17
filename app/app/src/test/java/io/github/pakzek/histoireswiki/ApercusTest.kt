@@ -11,6 +11,7 @@ import io.github.pakzek.histoireswiki.data.Histoire
 import io.github.pakzek.histoireswiki.data.Index
 import io.github.pakzek.histoireswiki.data.JsonContenu
 import io.github.pakzek.histoireswiki.data.Resume
+import io.github.pakzek.histoireswiki.ui.Flux
 import io.github.pakzek.histoireswiki.ui.ListeAccueil
 import io.github.pakzek.histoireswiki.ui.ListeFavoris
 import io.github.pakzek.histoireswiki.ui.Pages
@@ -58,6 +59,8 @@ class ApercusTest {
         }
         compose.onRoot().captureRoboImage("$sortie/$nom.png")
     }
+
+    @Test fun flux() = capturer("flux") { Flux(resumes.filter { it.couvertureUrl == null } + resumes, {}, {}, {}) }
 
     @Test fun accueil() = capturer("accueil") { ListeAccueil(resumes, ouvrir = {}) }
 

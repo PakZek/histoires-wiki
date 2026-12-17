@@ -24,12 +24,20 @@ class MainActivity : ComponentActivity() {
                 // Un seul ViewModel d'accueil, partagé avec les favoris (lié à l'activité).
                 val accueil: AccueilViewModel = viewModel(factory = viewModelFactory { initializer { AccueilViewModel(depot) } })
 
-                NavHost(nav, startDestination = "accueil") {
-                    composable("accueil") {
-                        EcranAccueil(
+                NavHost(nav, startDestination = "flux") {
+                    composable("flux") {
+                        EcranFlux(
                             vm = accueil,
                             ouvrir = { id -> nav.navigate("lecteur/$id") },
+                            ouvrirCatalogue = { nav.navigate("catalogue") },
                             ouvrirFavoris = { nav.navigate("favoris") },
+                        )
+                    }
+                    composable("catalogue") {
+                        EcranCatalogue(
+                            vm = accueil,
+                            ouvrir = { id -> nav.navigate("lecteur/$id") },
+                            retour = { nav.popBackStack() },
                         )
                     }
                     composable("favoris") {

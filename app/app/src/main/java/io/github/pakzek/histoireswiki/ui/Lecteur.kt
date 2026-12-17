@@ -182,13 +182,20 @@ internal fun Pages(histoire: Histoire, pageInitiale: Int, pageVue: (Int) -> Unit
             drawStopIndicator = {},
             trackColor = MaterialTheme.colorScheme.outlineVariant,
         )
-        VerticalPager(state = pager, modifier = Modifier.fillMaxSize(), key = { it }) { page ->
+        VerticalPager(
+            state = pager,
+            modifier = Modifier.fillMaxSize(),
+            key = { it },
+            flingBehavior = flingSensible(pager),
+        ) { page ->
             if (page < nbCartes) {
                 val carte = histoire.cartes[page]
+                // Sur la 1re carte, la couverture vient d'être vue en plein écran : on ne la répète pas.
+                val image = histoire.image(carte.image).takeUnless { page == 0 && carte.image == histoire.couverture }
                 PageCarte(
                     histoire = histoire,
                     carte = carte,
-                    image = histoire.image(carte.image),
+                    image = image,
                     page = page,
                     voirSource = { extrait = carte.extraitSource },
                 )
@@ -231,21 +238,26 @@ private fun PageCarte(histoire: Histoire, carte: Carte, image: ImageWiki?, page:
                     Spacer(Modifier.height(20.dp))
                 }
                 Text(carte.texte, style = StyleLecture, color = MaterialTheme.colorScheme.onSurface)
-                Spacer(Modifier.height(20.dp))
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        "${page + 1} / $nbCartes",
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.weight(1f),
-                    )
-                    TextButton(onClick = voirSource) {
-                        Icon(Icons.Outlined.Info, contentDescription = null, modifier = Modifier.size(18.dp))
-                        Spacer(Modifier.width(6.dp))
-                        Text("Source")
-                    }
-                }
-                if (page == 0) IndiceGeste()
+            }
+        }
+        // Pied de carte fixé en bas de l'écran, hors de la zone qui défile.
+        if (page == 0) IndiceGeste()
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .padding(start = 24.dp, end = 12.dp, bottom = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(
+                "${page + 1} / $nbCartes",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.weight(1f),
+            )
+            TextButton(onClick = voirSource) {
+                Icon(Icons.Outlined.Info, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(6.dp))
+                Text("Source")
             }
         }
     }
@@ -289,7 +301,7 @@ private fun ImageCarte(image: ImageWiki) {
 @Composable
 private fun IndiceGeste() {
     Column(
-        Modifier.fillMaxWidth().padding(top = 24.dp),
+        Modifier.fillMaxWidth().padding(top = 4.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Icon(Icons.Filled.KeyboardArrowUp, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)

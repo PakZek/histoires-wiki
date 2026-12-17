@@ -22,7 +22,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -34,6 +34,8 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -42,7 +44,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.layout.ContentScale
@@ -61,7 +62,7 @@ private val FORME_COUVERTURE = RoundedCornerShape(10.dp)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun EcranAccueil(vm: AccueilViewModel, ouvrir: (String) -> Unit, ouvrirFavoris: () -> Unit) {
+fun EcranCatalogue(vm: AccueilViewModel, ouvrir: (String) -> Unit, retour: () -> Unit) {
     val resumes by vm.resumes.collectAsStateWithLifecycle()
     val sync by vm.sync.collectAsStateWithLifecycle()
     val snackbar = remember { SnackbarHostState() }
@@ -75,7 +76,18 @@ fun EcranAccueil(vm: AccueilViewModel, ouvrir: (String) -> Unit, ouvrirFavoris: 
         }
     }
 
-    Scaffold(snackbarHost = { SnackbarHost(snackbar) }) { marges ->
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Toutes les histoires", style = MaterialTheme.typography.titleLarge) },
+                navigationIcon = {
+                    IconButton(onClick = retour) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Retour") }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
+            )
+        },
+        snackbarHost = { SnackbarHost(snackbar) },
+    ) { marges ->
         PullToRefreshBox(
             isRefreshing = sync.enCours,
             onRefresh = vm::synchroniser,
@@ -95,89 +107,22 @@ fun EcranAccueil(vm: AccueilViewModel, ouvrir: (String) -> Unit, ouvrirFavoris: 
                     )
                     Button(onClick = vm::synchroniser) { Text("Réessayer") }
                 }
-                else -> ListeAccueil(liste, ouvrir, ouvrirFavoris)
+                else -> ListeAccueil(liste, ouvrir)
             }
         }
     }
 }
 
 @Composable
-internal fun ListeAccueil(resumes: List<Resume>, ouvrir: (String) -> Unit, ouvrirFavoris: () -> Unit = {}) {
+internal fun ListeAccueil(resumes: List<Resume>, ouvrir: (String) -> Unit) {
     val enCours = resumes.filter { it.enCours }.sortedByDescending { it.majLe ?: 0 }
-    val une = resumes.firstOrNull { !it.estLue && !it.enCours }
     val parTheme = resumes.groupBy { it.theme }.toList().sortedBy { rangTheme(it.first) }
 
     LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
-        item(key = "entete") { Entete(resumes.size, ouvrirFavoris) }
-        if (une != null) item(key = "une") { ALaUne(une, onClick = { ouvrir(une.id) }) }
         if (enCours.isNotEmpty()) {
             item(key = "reprendre") { Rangee("Reprendre", null, enCours, ouvrir) }
         }
         items(parTheme, key = { it.first }) { (theme, liste) -> Rangee(theme, liste.size, liste, ouvrir) }
-    }
-}
-
-@Composable
-private fun Entete(total: Int, ouvrirFavoris: () -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().padding(start = MARGE, end = 8.dp, top = 20.dp, bottom = 16.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Column(Modifier.weight(1f)) {
-            Text("Histoires", style = MaterialTheme.typography.displaySmall)
-            Text(
-                "$total récits de Wikipédia · 5 min chacun",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-        IconButton(onClick = ouvrirFavoris, modifier = Modifier.size(48.dp)) {
-            Icon(Icons.Filled.FavoriteBorder, contentDescription = "Favoris")
-        }
-    }
-}
-
-/** Grande carte de l'histoire suggérée : image pleine largeur, titre sur dégradé. */
-@Composable
-private fun ALaUne(resume: Resume, onClick: () -> Unit) {
-    Column(Modifier.padding(horizontal = MARGE).padding(bottom = 12.dp)) {
-        Text("À LA UNE", style = StyleSurtitre, color = MaterialTheme.colorScheme.primary)
-        Spacer(Modifier.height(8.dp))
-        Box(
-            Modifier
-                .fillMaxWidth()
-                .aspectRatio(4f / 3f)
-                .clip(RoundedCornerShape(14.dp))
-                .clickable(onClick = onClick),
-        ) {
-            if (resume.couvertureUrl != null) {
-                Couverture(resume, Modifier.fillMaxSize(), forme = RoundedCornerShape(0.dp))
-            } else {
-                Box(Modifier.fillMaxSize().background(teinteTheme(resume.theme)))
-            }
-            Box(
-                Modifier.fillMaxSize().background(
-                    Brush.verticalGradient(0.35f to Color.Transparent, 1f to Color.Black.copy(alpha = 0.78f)),
-                ),
-            )
-            Column(Modifier.align(Alignment.BottomStart).padding(18.dp)) {
-                Text(resume.theme.uppercase(), style = StyleSurtitre, color = Color.White.copy(alpha = 0.85f))
-                Spacer(Modifier.height(6.dp))
-                Text(
-                    resume.titre,
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = Color.White,
-                    maxLines = 4,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                Spacer(Modifier.height(6.dp))
-                Text(
-                    "${resume.dureeMin} min de lecture · ${resume.nbCartes} cartes",
-                    style = MaterialTheme.typography.labelMedium,
-                    color = Color.White.copy(alpha = 0.85f),
-                )
-            }
-        }
     }
 }
 

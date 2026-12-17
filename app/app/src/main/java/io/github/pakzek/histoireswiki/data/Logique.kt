@@ -40,3 +40,15 @@ fun estDerniereCarte(page: Int, nbCartes: Int): Boolean = nbCartes > 0 && page >
 
 /** URL des images à mettre en cache pour la lecture hors ligne (couverture comprise). */
 fun urlsImages(histoire: Histoire): List<String> = histoire.images.map { it.url }.distinct()
+
+/**
+ * Ordre du fil de découverte : histoires en cours (la plus récente d'abord), puis non lues
+ * mélangées, puis lues mélangées. Le fil boucle : les lues reviennent en dernier.
+ */
+fun ordreFlux(resumes: List<Resume>, graine: Long): List<String> {
+    val hasard = kotlin.random.Random(graine)
+    val enCours = resumes.filter { it.enCours }.sortedByDescending { it.majLe ?: 0 }
+    val nonLues = resumes.filter { !it.estLue && !it.enCours }.shuffled(hasard)
+    val lues = resumes.filter { it.estLue }.shuffled(hasard)
+    return (enCours + nonLues + lues).map { it.id }
+}

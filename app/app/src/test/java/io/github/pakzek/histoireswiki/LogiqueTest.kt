@@ -1,6 +1,8 @@
 package io.github.pakzek.histoireswiki
 
+import io.github.pakzek.histoireswiki.data.Resume
 import io.github.pakzek.histoireswiki.data.estDerniereCarte
+import io.github.pakzek.histoireswiki.data.ordreFlux
 import io.github.pakzek.histoireswiki.data.pageInitiale
 import io.github.pakzek.histoireswiki.data.planifierSync
 import io.github.pakzek.histoireswiki.data.rangTheme
@@ -60,5 +62,26 @@ class LogiqueTest {
     fun `thème inconnu classé en dernier`() {
         assertEquals(0, rangTheme("Histoire"))
         assertEquals(Int.MAX_VALUE, rangTheme("Cuisine"))
+    }
+
+    private fun resume(id: String, carte: Int = 0, lu: Boolean = false, majLe: Long = 0) =
+        Resume(id, id, "Histoire", 5, 18, null, false, carte, lu, false, majLe)
+
+    @Test
+    fun `fil — en cours d'abord, puis non lues, puis lues`() {
+        val liste = listOf(
+            resume("lue", lu = true), resume("neuve1"), resume("encours-ancien", carte = 3, majLe = 1),
+            resume("neuve2"), resume("encours-recent", carte = 5, majLe = 9),
+        )
+        val ordre = ordreFlux(liste, graine = 42)
+        assertEquals(listOf("encours-recent", "encours-ancien"), ordre.take(2))
+        assertEquals(setOf("neuve1", "neuve2"), ordre.subList(2, 4).toSet())
+        assertEquals("lue", ordre.last())
+    }
+
+    @Test
+    fun `fil — même graine, même ordre`() {
+        val liste = (1..10).map { resume("h$it") }
+        assertEquals(ordreFlux(liste, 7), ordreFlux(liste, 7))
     }
 }

@@ -6,12 +6,14 @@ import io.github.pakzek.histoireswiki.data.Depot
 import io.github.pakzek.histoireswiki.data.Histoire
 import io.github.pakzek.histoireswiki.data.Resume
 import io.github.pakzek.histoireswiki.data.ResultatSync
+import io.github.pakzek.histoireswiki.data.ordreFlux
 import io.github.pakzek.histoireswiki.data.pageInitiale
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -23,6 +25,20 @@ class AccueilViewModel(private val depot: Depot) : ViewModel() {
     /** null tant que la base n'a pas répondu (évite d'afficher « vide » au démarrage). */
     val resumes: StateFlow<List<Resume>?> =
         depot.resumes.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    /**
+     * Fil de découverte : l'ordre est tiré une fois, puis gardé tant que la liste des histoires
+     * ne change pas (lire une histoire ne la déplace pas sous les doigts du lecteur).
+     */
+    private var ordre: List<String> = emptyList()
+
+    val flux: StateFlow<List<Resume>?> = depot.resumes
+        .map { liste ->
+            if (ordre.toSet() != liste.map { it.id }.toSet()) ordre = ordreFlux(liste, System.nanoTime())
+            val parId = liste.associateBy { it.id }
+            ordre.mapNotNull { parId[it] }
+        }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 
     private val _sync = MutableStateFlow(EtatSync())
     val sync: StateFlow<EtatSync> = _sync.asStateFlow()
