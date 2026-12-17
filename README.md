@@ -76,12 +76,17 @@ Les APK de chaque passage restent aussi dans les *Artifacts* de la CI (onglet **
 **Clé de signature stable (à faire une fois, avant la première installation).** Sans elle,
 chaque APK de la CI est signé avec une clé différente : Android refuse alors la mise à jour,
 il faut désinstaller, et la progression et les favoris sont perdus. Sur ton PC (le `keytool`
-de n'importe quel JDK, y compris celui d'Android Studio) :
+de n'importe quel JDK, y compris celui d'Android Studio), dans un dossier à toi et pas dans
+`Program Files` :
 
 ```powershell
-keytool -genkeypair -keystore histoires.jks -alias histoires -keyalg RSA -keysize 2048 -validity 10000
-[Convert]::ToBase64String([IO.File]::ReadAllBytes("histoires.jks")) | Set-Clipboard
+mkdir $HOME\cles-histoires -Force; cd $HOME\cles-histoires
+& "C:\Program Files\Android\Android Studio\jbr\bin\keytool.exe" -genkeypair -keystore histoires.jks -alias histoires -keyalg RSA -keysize 2048 -validity 10000
+[Convert]::ToBase64String([IO.File]::ReadAllBytes("$PWD\histoires.jks")) | Set-Clipboard
 ```
+
+(`$PWD\` est nécessaire : .NET ne résout pas un chemin relatif depuis le dossier courant de
+PowerShell.)
 
 Puis GitHub → *Settings* → *Secrets and variables* → *Actions* → quatre secrets :
 `HW_KEYSTORE_BASE64` (le presse-papiers), `HW_KEYSTORE_PASSWORD`, `HW_KEY_ALIAS`
