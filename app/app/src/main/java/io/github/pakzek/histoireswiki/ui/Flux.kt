@@ -47,9 +47,11 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import io.github.pakzek.histoireswiki.data.Resume
 
-/** Glisser un cinquième de l'écran suffit pour changer de page (défaut : la moitié). */
+/** Part de l'écran à glisser pour changer de page, dans le fil comme dans le lecteur (défaut Compose : 0,5). */
+const val SEUIL_GLISSER = 0.15f
+
 @Composable
-fun flingSensible(state: PagerState) = PagerDefaults.flingBehavior(state = state, snapPositionalThreshold = 0.2f)
+fun flingSensible(state: PagerState) = PagerDefaults.flingBehavior(state = state, snapPositionalThreshold = SEUIL_GLISSER)
 
 /** Écran d'accueil : une couverture plein écran par histoire, en boucle. */
 @Composable
