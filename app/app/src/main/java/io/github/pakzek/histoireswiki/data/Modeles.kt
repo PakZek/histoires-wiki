@@ -59,7 +59,7 @@ val JsonContenu = Json { ignoreUnknownKeys = true }
 /** Ordre d'affichage des thèmes (liste fermée du schéma). Un thème inconnu passe à la fin. */
 val ORDRE_THEMES = listOf(
     "Histoire", "Sciences", "Nature", "Arts et culture", "Architecture",
-    "Géographie", "Techniques", "Société", "Sport",
+    "Géographie", "Techniques", "Informatique", "Société", "Sport",
 )
 
 fun rangTheme(theme: String): Int = ORDRE_THEMES.indexOf(theme).let { if (it < 0) Int.MAX_VALUE else it }

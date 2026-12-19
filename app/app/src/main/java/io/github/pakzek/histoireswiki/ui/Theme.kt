@@ -129,6 +129,7 @@ fun teinteTheme(theme: String): Color = when (theme) {
     "Architecture" -> Color(0xFF5E554C)
     "Géographie" -> Color(0xFF30605D)
     "Techniques" -> Color(0xFF4E5266)
+    "Informatique" -> Color(0xFF3C3A73)
     "Société" -> Color(0xFF6B4F30)
     "Sport" -> Color(0xFF335F43)
     else -> Color(0xFF57534E)

@@ -142,7 +142,7 @@ pas de point d'interrogation racoleur. 120 caractères maximum.
 
 Un seul, choisi dans cette liste (le schéma refuse toute autre valeur) :
 `Histoire`, `Sciences`, `Nature`, `Arts et culture`, `Architecture`, `Géographie`,
-`Techniques`, `Société`, `Sport`.
+`Techniques`, `Informatique`, `Société`, `Sport`.
 
 Pour départager, prends le thème de **ce que raconte l'histoire**, pas de la nature du sujet :
 - une personne : le domaine qui l'a rendue notable (artiste → `Arts et culture`, savant →
@@ -150,7 +150,10 @@ Pour départager, prends le thème de **ce que raconte l'histoire**, pas de la n
 - un monument dont l'histoire raconte la construction et la vie : `Architecture` ; un monument
   surtout connu pour un événement : `Histoire` ;
 - une espèce vivante : `Nature` ;
-- une œuvre (livre, film, album, jeu vidéo) : `Arts et culture`.
+- une œuvre (livre, film, album, jeu vidéo) : `Arts et culture` ;
+- ordinateurs, logiciels, réseaux, cybersécurité, cryptologie, intelligence artificielle et
+  robotique, et les personnes connues pour ces domaines : `Informatique` (même un cryptologue
+  de la Seconde Guerre mondiale : c'est son domaine qui l'a rendu notable).
 
 ## Images
 
