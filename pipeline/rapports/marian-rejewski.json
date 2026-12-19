@@ -1,0 +1,87 @@
+{
+  "id": "marian-rejewski",
+  "revision_wiki": 242057456,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« Marian Rejewski, qui s'est associé à lui en septembre 1932 » : fidèle à l'introduction (« auquel il s'associe en septembre 1932 »), mais contredit par la section Famille et études : dès l'été 1930, « Il commence également à travailler à temps partiel pour le Biuro Szyfrów », après en avoir suivi le cours en 1929. Seul point commun : il rejoint le bureau à Varsovie le 1er septembre 1932. Ce n'est pas du remplissage, c'est une contradiction recopiée",
+      "action": "proposition relative retirée ; le fait le plus frappant (« après seulement quelques semaines ») reste en tête, rien d'autre ne change dans l'accroche"
+    },
+    {
+      "numero": 2,
+      "verdict": "imprecis",
+      "probleme": "« parmi les rares à pouvoir le suivre » : la source dit « parmi les rares à pouvoir suivre le cours tout en répondant aux exigences de leurs études normales ». Le qualificatif omis change le sens : la rareté vient de la double charge, pas d'une sélection. Qualificatif omis, pas du remplissage",
+      "action": "« tout en répondant aux exigences de leurs études » ajouté ; « du renseignement militaire polonais » retiré après « bureau du chiffre » (déjà nommé en carte 1) pour compenser"
+    },
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "(a) « Ce réglage est composé de trois lettres » alors que l'extrait dit « Ce message est composé de trois lettres » (erreur de la source). La correction n'est pas une interprétation : la source elle-même montre que ce sont les trois lettres du réglage (« si l'opérateur choisit le paramètre KYG pour un message […] chiffre le réglage du message sur l'Enigma à deux reprises, c'est-à-dire en entrant KYGKYG »), mais cet appui est hors de l'extrait (extrait_incomplet). (b) « Sa construction introduit une faille dans le chiffrement » : référent ambigu. « Sa » peut se rattacher à « l'Enigma », juste avant, et faire croire à un défaut de la machine, alors que la source vise la construction de l'indicateur",
+      "action": "extrait prolongé jusqu'à l'exemple KYG / KYGKYG ; « Sa construction » remplacé par « La construction de l'indicateur »"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "« Selon Harry Hinsley, Ultra a raccourci la guerre […]. Ses données sont dues à l'avancée faite sur Enigma en Pologne » : référent ambigu, « Ses » peut se rattacher à Hinsley (ses chiffres) au lieu d'Ultra. Pour le reste, la carte est conforme : « contestée » est gardé et l'estimation est bien attribuée à Hinsley",
+      "action": "« Ses données » remplacé par « Les données d'Ultra »"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "image": "img6",
+      "raison": "portrait ancien de Gustave Bertrand publié sur Commons comme « travail personnel » daté de 2025 sous CC BY-SA 4.0 : paternité et licence douteuses, retiré par précaution (décision de l'éditeur après relecture)"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "rôle déterminant des documents français dans la reconstitution du câblage",
+      "raison": "la carte 6 dit déjà que les documents « lui permettent de réduire le nombre d'inconnues et de résoudre le câblage des rotors et du réflecteur ». Le lecteur ne croit donc pas que Rejewski a tout fait seul. L'estimation de John Lawrence (« il aurait fallu quatre ans […] le matériel de renseignement fourni était donc déterminant ») n'ajouterait qu'une précision"
+    },
+    {
+      "sujet": "apport de Zygalski (feuilles perforées) et de Różycki (méthode de l'horloge), arrivée des deux collègues début 1933",
+      "raison": "aucune technique des collègues n'est attribuée à Rejewski. Cyclomètre et bomba sont bien « de Rejewski » selon la source. La carte 8 dit « l'une de leurs nouvelles techniques », et les cartes 13, 16, 19 et 20 montrent le travail du trio"
+    },
+    {
+      "sujet": "perte d'efficacité de la bomba (deux rotors supplémentaires le 15 décembre 1938, connexions portées à 10 le 1er janvier 1939)",
+      "raison": "la carte 9 rend la conséquence : les ressources polonaises sont insuffisantes pour suivre l'évolution d'Enigma"
+    },
+    {
+      "sujet": "travail au Royaume-Uni sur des chiffrements SS et SD à Boxmoor (« mettre des chevaux de course pour tirer des chariots »)",
+      "raison": "la carte 16 dit déjà qu'ils sont écartés du décryptage d'Enigma ; la coupe ne fausse pas le sujet"
+    },
+    {
+      "sujet": "Turing, bombe britannique « probablement inspirée » de la bomba, citation de Welchman",
+      "raison": "rien de britannique n'est attribué à Rejewski. La carte 10 garde « Les données recueillies par Ultra sont dues à l'avancée faite sur Enigma en Pologne », qui est le texte de la source"
+    },
+    {
+      "sujet": "implication faible ou nulle de Rejewski dans le déchiffrement d'Enigma au PC Cadix",
+      "raison": "les cartes 11 et 12 ne prêtent à Rejewski aucun travail sur Enigma au PC Cadix"
+    }
+  ],
+  "erreurs_source": [
+    "« Ce message est composé de trois lettres » : selon l'exemple qui suit (paramètre KYG, chiffré KYGKYG), ce sont les trois lettres du réglage du message, pas le message",
+    "contradiction : « auquel il s'associe en septembre 1932 » (introduction) contre « Il commence également à travailler à temps partiel pour le Biuro Szyfrów » dès l'été 1930 (Famille et études)",
+    "contradiction : cours suivi « Peu de temps après avoir obtenu son diplôme universitaire […], en 1929 », cours « ouvert le 15 janvier », contre « Le 1er mars 1929, Rejewski obtient une maîtrise » et « alors que Rejewski étudie les mathématiques » (introduction). La carte 2 évite le diplôme",
+    "date d'affectation : « à la fin de l'année 1932 » (introduction) contre « À la fin du mois d'octobre ou au début du mois de novembre 1932 » (Travail sur la machine Enigma). Les deux sont compatibles au sens large, la carte 1 garde la formule de l'introduction",
+    "contradiction : connexions du tableau « variable, allant de cinq à huit » après le 1er octobre 1936, contre « les Allemands portent le nombre de connexions enfichables de 7 à 10 » au 1er janvier 1939. L'histoire n'en parle pas",
+    "nuance : l'introduction dit que le bureau « ne parvient pas à lire les messages chiffrés par Enigma », alors que la section Travail précise qu'il avait résolu une première version sans tableau de connexion et échouait avec l'Enigma I. La carte 1, en fin 1932, reste compatible avec les deux passages"
+  ],
+  "remarques": [
+    "Aucun remplissage relevé : « seulement », « rapidement », « considérablement », « même » et « constamment » sont dans la source",
+    "Carte 5 : l'hypothèse de la source (« s'il y a quatre messages ») est gardée (« si quatre messages… ») ; mécanisme des paires et du cycle de 4 conforme",
+    "Cartes 4, 6, 7 et 8 (répétition dans l'indicateur, documents français, cyclomètre et catalogue, bomba) : explications techniques conformes à leurs extraits, sans simplification qui les trahit",
+    "Carte 10 : « contestée » conservé et estimation de la durée attribuée nommément à Hinsley",
+    "Images vérifiées sur leurs vignettes de 500 px et sur les métadonnées Commons. img10 : statue de Rejewski assis sur un banc, « Marian Rejewski Monument in Bydgoszcz, Poland, 2005 », photo de 2005, gardée en couverture et sur la carte 20 qui décrit ce mémorial. img6 : portrait de Gustave Bertrand en uniforme de général, photo ancienne et non actuelle, cohérente avec « le futur général » de la carte 6, gardée. img3 : schéma vectoriel (Inkscape, 2005) du cyclomètre, deux jeux de rotors visibles, « Diagramme du cyclomètre de Marian Rejewski, conçu en 1934 ou 1935 ». Ce n'est ni une photo ni une reconstitution, il ne peut pas passer pour une image d'époque, gardé",
+    "img6 : Commons présente ce portrait ancien comme « Travail personnel » de Malta1798 (date de téléversement 2025) sous CC BY-SA 4.0. La paternité est douteuse, mais l'auteur ne mentionne aucun droit de tiers : rien à retirer selon verify.md, à surveiller",
+    "Thème « Informatique » valide pour le schéma",
+    "Longueur : 1 187 mots avant, 1 186 après, 20 cartes, duree_min 5 inchangée"
+  ]
+}

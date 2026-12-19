@@ -1,0 +1,76 @@
+{
+  "id": "piratage-du-playstation-network",
+  "revision_wiki": 240662597,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "Contradiction de la source non reflétée (pas du remplissage) : « Le New York Times […] soutient que 2,2 millions de cartes bancaires étaient mises en vente sur des sites clandestins » est bien attribué, mais la carte omet que Sony le conteste : Patrick Seybold « dément l'existence d'une liste en vente sur les réseaux frauduleux » et juge l'usage frauduleux « pour le moment que spéculation » ; la source ajoute que « le vol des numéros de carte bancaires n'étant pas prouvé le doute subsiste toujours ». Le lecteur garde une revendication contestée sans son démenti",
+      "action": "texte réécrit : démenti de Seybold puis affirmation du New York Times, chacun attribué ; phrase sur les 2 500 participants d'un concours (données de 2001) retirée pour tenir dans 75 mots ; extrait remplacé par le passage contigu « Patrick Seybold explique, auprès des utilisateurs… (pour une somme entre 50 000 et 100 000 dollars). »"
+    }
+  ],
+  "omissions": [
+    {
+      "sujet": "bilan total des pertes (170 millions de dollars), face aux estimations en milliards des analystes",
+      "passage_source": "Le bilan des pertes estime que le chiffre total s'élève à 170 millions de dollars, soit 121 millions d'euros.",
+      "action": "carte 16 complétée par cette phrase et son extrait étendu jusqu'à ce passage (même paragraphe) : la carte ne donnait que les estimations de 1,2 et 2,7 milliards, ce qui laissait croire à un coût de l'ordre du milliard alors que la source donne aussi un bilan dix fois inférieur"
+    }
+  ],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "faille trouvée le 16 février 2011 ; « Sony avait bien mis à jour les serveurs Apache »",
+      "raison": "ne fausse pas le sujet : la carte 13 présente déjà les accusations de Spafford comme contestées (démenti de Sony, propos sortis de leur contexte)"
+    },
+    {
+      "sujet": "attaque qui serait passée par un serveur d'Amazon (rapporté le 14 mai, au conditionnel)",
+      "raison": "détail technique non confirmé par la source, son absence ne crée pas d'idée fausse"
+    },
+    {
+      "sujet": "rumeurs d'employés ou ex-employés (200 licenciements) ; lettre d'Anonymous au Guardian",
+      "raison": "la carte 10 rend déjà le démenti d'Anonymous et l'attribution reste contestée dans l'histoire (cartes 10-11)"
+    },
+    {
+      "sujet": "plaintes de Kristopher Johns et Natasha Maksimovic, enquête canadienne",
+      "raison": "la carte 18 rend une sanction ; la coupe laisse moins informé sans fausser"
+    },
+    {
+      "sujet": "chute de l'action Sony, estimation du Ponemon Institute (1,5 à 24 milliards)",
+      "raison": "estimations parmi d'autres ; la carte 16 donne désormais la fourchette des estimations et le bilan"
+    },
+    {
+      "sujet": "programme AllClear ID, transfert des centres de données, courriels d'hameçonnage du 5 mai",
+      "raison": "hors du fil raconté, ne fausse pas le sujet"
+    },
+    {
+      "sujet": "panne de février 2025",
+      "raison": "autre incident, hors sujet"
+    }
+  ],
+  "erreurs_source": [
+    "dates d'intrusion contradictoires : « entre le 15 et le 17 avril 2011 » (introduction) contre « entre le 17 et le 19 avril 2011 » (Prémices, Réponses de Sony)",
+    "date de l'annonce de restauration : « Le 14 mai 2011, une restauration régionale est annoncée par Kazuo Hirai » (introduction) contre « Le 15 mai 2011, Kazuo Hira annonce officiellement la phase de restauration » ; « Hira » est une coquille pour Hirai",
+    "pertes : « De lourdes pertes financières se comptant en milliards de dollars ont été recensées » (introduction) contre « Le bilan des pertes estime que le chiffre total s'élève à 170 millions de dollars »",
+    "données bancaires : « des millions de données personnelles et bancaires ont été subtilisées » (introduction) contre « Le vol des numéros de carte bancaires n'étant pas prouvé le doute subsiste toujours » et l'absence de « preuve tangible » relevée par l'ICO",
+    "26 avril : Sony « n'exclut pas la possibilité » que des données aient été corrompues (Vols de données) contre « rapporte, le 26 avril 2011, que des données d'utilisateurs ont été piratées » (Réponses de Sony)",
+    "Spafford « révèle » des logiciels obsolètes, alors que la source écrit ailleurs que « contrairement à ce qui a été dit au départ, Sony avait bien mis à jour les serveurs Apache »",
+    "« Le 2 mai 2011, la firme confirme sa certitude concernant l'utilisation frauduleuse des cartes bancaires, les pirates ne possédant pas les trois chiffres du cryptogramme visuel » : phrase incohérente (la justification contredit l'affirmation)",
+    "Welcome Back : « deux jeux gratuitement téléchargeables sur cinq mois » (introduction) contre « deux jeux gratuits sur cinq » (Dédommagements)",
+    "« Deux jours après » (Anonymous) n'a pas de date de référence claire ; « cette précocité » employé pour un retard ; ICO qualifiée de « société britannique » ; nom tronqué « Jennifer , »"
+  ],
+  "remarques": [
+    "Aucune carte de remplissage relevée : le rédacteur suit la source de près, sans appréciation, transition ni adverbe d'insistance ajoutés.",
+    "Carte 13 conforme : « révèle » (Spafford) rendu par « affirme ». La source se contredit (serveurs Apache mis à jour), Sony dément et l'expert dit ses propos sortis de leur contexte ; « affirme » garde ce que disent tous les passages, une carte qui évite la contradiction est conforme.",
+    "Cartes 1, 3 et 15 conformes : elles évitent les contradictions de dates (« en avril 2011 », pas de date pour l'attaque du PSN ni pour l'annonce de Hirai) et l'affirmation de vol de données bancaires de l'introduction.",
+    "Carte 6 conforme : la citation de Sony « n'exclut pas la possibilité » est entre guillemets et attribuée ; l'autre passage est une paraphrase plus affirmative, signalée dans erreurs_source ; la carte 3 dit déjà que des données personnelles ont été dérobées.",
+    "Carte 2 conforme : la source ne précise pas la cible de l'attaque d'Anonymous de début avril ; l'attribution du piratage reste présentée comme contestée en cartes 10 et 11.",
+    "Image img2 (logo du PlayStation Network, domaine public, auteur Sony Computer Entertainment) conservée en couverture et carte 1 : sujet de l'histoire, pas une photo d'époque trompeuse, métadonnées identiques à la source.",
+    "Aucune carte ajoutée ni supprimée : 18 cartes, 1 140 mots (contre 1 131), sous le plafond de 1 200."
+  ]
+}

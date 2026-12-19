@@ -1,0 +1,70 @@
+{
+  "id": "programme-de-dames-de-christopher-strachey",
+  "revision_wiki": 220381996,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu, pas du remplissage : « Le programme propose ses réponses en fonction des actions du joueur. Un comportement anormal de sa part provoque ce message. » — « sa part » se rattache au sujet « Le programme » ; la source dit « un comportement anormal du joueur ». L'alternative de la source (« provoque « If you don't follow… » ou un brusque « I refuse… » ») était aussi perdue par « provoque ce message ».",
+      "action": "« Un comportement anormal du joueur peut provoquer ce message. » ; extrait inchangé"
+    },
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu, pas du remplissage : « Il naît en 1916 » suit la carte 2, qui se termine par « qu'il tourne alors » où « il » est le programme.",
+      "action": "« Christopher Strachey naît en 1916 » ; extrait inchangé"
+    },
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "Fait contredit ailleurs dans la source : « Il le termine en février 1951 » (fidèle à l'extrait) est contredit par « compile une version préliminaire du programme en mai 1951 », l'échec du 30 juillet 1951 et « le programme a principalement été développé en juin et juillet 1952 ». Référent ambigu aussi : « Le laboratoire continue les travaux grâce à Donald Davies, qui y travaille. Il réussit finalement à construire… » — « Il » peut désigner Davies alors que la source attribue la réussite au laboratoire.",
+      "action": "date de février 1951 retirée ; phrase reconstruite avec « Le laboratoire, grâce à Donald Davies qui y travaille, continue les travaux et réussit… » ; extrait raccourci avant « qu'il termine en février 1951 »"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "Ambiguïté de la source tranchée : « Les autres membres du laboratoire sont amusés que Strachey veuille passer son programme sur bande perforée dès le début. Après la rectification de quelques erreurs, il fonctionne, au grand étonnement de tout le monde, et joue God Save the King sur un haut-parleur. » Placée après la carte 9 (« le programme de dames sur le Ferranti Mark I »), la carte attribue ce premier essai au programme de dames. La source ne nomme pas le programme : le paragraphe suit le programme de simulation suggéré par Turing et les programmes audio, et passe ensuite à « finit le portage du programme de dames », ce qui laisse ouverte l'hypothèse d'un autre programme. Elle n'attribue God Save the King au programme de dames qu'en fin de partie (« Quand la partie est terminée, le programme joue God Save the King »).",
+      "action": "anecdote du premier essai retirée ; carte réécrite avec l'estime de Turing pour Strachey (même passage) puis « finit le portage du programme de dames », juillet 1952 ; extrait étendu au passage contigu « En outre, Turing apprécie Strachey… à une vitesse raisonnable. »"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": "Examiné : « un jeu sur ordinateur en 1952 » s'appuie sur l'année où le jeu fonctionne, sur laquelle tous les passages s'accordent (« au cours de l'été 1952 », « en juillet 1952 », « parvient à le faire fonctionner en 1952 »). Les dates contradictoires de la source (printemps 1951 ou 1952, février 1951, juin-juillet 1952) portent sur la découverte du Ferranti et l'écriture du programme, pas sur cette année-là. Le titre ne tranche donc aucune contradiction et ne revendique aucune primauté."
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "dates contradictoires de l'écriture du programme",
+      "raison": "l'histoire ne garde que les dates non contestées (créé en 1951, version préliminaire en mai 1951, essai le 30 juillet 1951, partie complète en juillet 1952) ; elle ne donne pas d'idée fausse"
+    },
+    {
+      "sujet": "messages erronés dus aux pannes de la machine",
+      "raison": "détail de fonctionnement, ne fausse pas l'accroche, qui cite un message voulu par le programme"
+    },
+    {
+      "sujet": "apprentissage automatique : Strachey devancé par Anthony Oettinger",
+      "raison": "hors du fil du programme de dames ; aucune carte ne prétend une primauté sur l'apprentissage automatique"
+    },
+    {
+      "sujet": "lettres d'amour et programmes audio réalisés avec Turing",
+      "raison": "autres programmes, hors du fil ; leur omission ne change pas l'idée du programme de dames"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « Au printemps 1952, Strachey apprend que l'université de Manchester dispose d'un ordinateur plus puissant » (introduction) contre « Parallèlement, au printemps 1951, Woodger apprend à Strachey que l'ordinateur Ferranti Mark I vient d'être installé » (Développement)",
+    "contradiction : programme « qu'il termine en février 1951 » contre « compile une version préliminaire du programme en mai 1951 » et « le programme a principalement été développé en juin et juillet 1952 »",
+    "contradiction : « La version finale du programme comporte près de 1 000 instructions » contre « comporte plus de 1 000 instructions » ; le programme désigné n'est pas clair (simulation de la machine ou programme de dames)",
+    "ambiguïté : le paragraphe du premier essai sur bande perforée (« joue God Save the King sur un haut-parleur ») ne nomme pas le programme concerné",
+    "ambiguïté : Samuel découvre le jeu lors d'une conférence « organisée la même année », placée après une phrase sur l'émulation de 2012"
+  ],
+  "remarques": [
+    "Aucune carte ne relevait du remplissage : les quatre cartes corrigées avaient des référents ambigus, un fait contredit ailleurs (carte 5) ou une ambiguïté de la source tranchée (carte 10).",
+    "Primautés vérifiées (carte 13) : « le premier jeu sur un ordinateur Turing-complet à usage général », « uniquement précédé par le programme d'échecs Turochamp théorisé par Alan Turing en 1948 », « « probablement » le premier à utiliser un affichage graphique » ; OXO (carte 14) garde « la plupart des ouvrages » et le doute « difficile de déterminer lequel des deux ».",
+    "God Save the King n'apparaît plus dans l'histoire : la seule attribution certaine (fin de partie) est hors des passages repris.",
+    "Pas d'image : les deux images de la source (siège de l'ONU, Pilot ACE au Science Museum aujourd'hui) seraient hors sujet ou trompeuses.",
+    "16 cartes, 915 mots (917 avant correction)."
+  ]
+}

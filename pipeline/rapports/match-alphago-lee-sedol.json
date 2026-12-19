@@ -1,0 +1,68 @@
+{
+  "id": "match-alphago-lee-sedol",
+  "revision_wiki": 237078085,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 6,
+      "verdict": "extrait_incomplet",
+      "probleme": "« Des doutes persistent » est dans la source (« Des doutes persistaient cependant quant à la possibilité pour ces méthodes d'atteindre le niveau des meilleurs joueurs humains ») mais hors de l'extrait, qui commençait à « certains commentateurs soulignant ». Ce n'est pas du remplissage. Le conditionnel « gagnerait » vient bien de la source (« il était alors certain que Lee Sedol gagnerait le match »)",
+      "action": "extrait étendu au début de la phrase source ; texte inchangé"
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "attribution élargie, pas du remplissage : « Selon Demis Hassabis, AlphaGo commet une « erreur grave » […], mais réussit à en limiter les conséquences » met aussi la seconde moitié de la phrase sous l'autorité de Hassabis, alors que la source ne lui attribue que l'« erreur grave » (« AlphaGo commit (selon Demis Hassabis) une « erreur grave » »)",
+      "action": "« AlphaGo commet, selon Demis Hassabis, une « erreur grave » […] » : même nombre de mots, portée de l'attribution limitée comme dans la source"
+    }
+  ],
+  "omissions": [
+    {
+      "sujet": "résultat du match (« AlphaGo a gagné toutes les parties sauf la quatrième ») jamais énoncé",
+      "action": "ajouté en tête de la carte 18, extrait étendu au 2e paragraphe de l'introduction ; « ce qui suscite un regain d'intérêt pour le go » retiré pour rester sous 1 200 mots (correction de l'éditeur après relecture)"
+    }
+  ],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "Lee Sedol se dit « vaincu psychologiquement, mais pas forcément techniquement » ; failles d'AlphaGo sur certains tesujis classiques",
+      "raison": "la faille de la partie 4 et l'« erreur grave » de la partie 5 sont racontées ; l'histoire ne présente pas AlphaGo comme infaillible"
+    },
+    {
+      "sujet": "coups « faibles » d'AlphaGo quand il se sait en avance (il maximise la probabilité de gain, non le territoire)",
+      "raison": "explication technique complémentaire, son absence ne fausse rien"
+    },
+    {
+      "sujet": "prix versé à des associations caritatives, 170 000 $ pour Lee Sedol",
+      "raison": "la carte 2 dit seulement que le gagnant « doit recevoir » un million, ce qui reste exact ; coupe sans effet sur le sens"
+    },
+    {
+      "sujet": "suites : match de 2017 contre Ke Jie, investissement du gouvernement coréen, Kasparov, Ken Jennings, Stuart Russell, Murray Campbell",
+      "raison": "hors du fil raconté"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : AlphaGo abandonne « au coup 181 » (Partie 4, 1er paragraphe) contre « après le coup 180 » (Partie 4, plus bas) ; la carte 16 ne donne pas de numéro",
+    "contradiction : le coup 79 est une « réponse déjà non optimale » (Partie 4, 1er paragraphe) contre « deux coups encore plausibles d'AlphaGo (79 et 81) » (plus bas) ; aucune carte ne qualifie 79",
+    "le début des coups incohérents diffère selon le passage : « puis une série de coups incohérents » après 79, effondrement de l'estimation « qu'au coup 87 », coups « jusqu'au coup 101 », contre « de 83 à 101 » ; les deux passages s'accordent sur une série incohérente allant jusqu'à 101, la carte 15 reprend « de 83 à 101 » de son extrait sans y mêler 79 ni 87",
+    "tension : Elon Musk rapporte qu'en 2015 les experts jugeaient qu'un succès « contre un professionnel » demanderait encore une décennie, alors qu'AlphaGo bat le professionnel Fan Hui en octobre 2015 ; la carte 1 suit le passage Réactions (« professionnels du plus haut niveau ») et évite la tension"
+  ],
+  "remarques": [
+    "Remplissage (appréciation, transition, insistance absentes de la source) : aucun relevé ; « peut-être la plus spectaculaire », « séquence brillante », « C'est alors que », « Il devient alors clair », « en fait » sont tous dans la source.",
+    "Attributions conformes : « coup divin » à Gu Li (carte 15, « brillant tesuji » laissé sans auteur comme dans la source) ; « créatif » et « unique » à Michael Redmond (carte 11) ; « chef-d'œuvre de Lee Sedol » à An Young-gil (carte 16, citation tronquée sans changer le sens) ; la phrase sur la dissipation des doutes à David Ormerod (carte 12) ; le coup 78 non envisagé et la probabilité d'un sur dix mille à Demis Hassabis (carte 14) ; « enfant prodige » à Jonathan Schaeffer (carte 6) ; l'« erreur grave » à Hassabis (carte 17, après correction).",
+    "Numéros, scores et dates vérifiés : 9-15 mars 2016, octobre 2015, 5 à 0, 27 janvier 2016, coups 102 et 186 (partie 1), 37 (partie 2), 131, 148 et 176 (partie 3), 78 et 83-101 (partie 4), 20 %, 1 sur 10 000, mai 2016.",
+    "Carte 1 : accroche conforme (« soit capable de battre » devenu « batte », compression sans perte) ; laissée telle quelle, à 45 mots.",
+    "Cartes 13 et 15 : « Dans cette partie » et « Les commentateurs » se rattachent à la troisième et à la quatrième partie, posées par les cartes 12 et 14 ; les extraits ne nomment pas la partie, mais c'est le cas « nom établi par une carte précédente » de verify.md : conforme.",
+    "Cartes 14-15 : la carte 15 revient sur le moment qui précède le coup 78 déjà présenté par la carte 14, comme la source (deux paragraphes) ; pas d'inversion trompeuse.",
+    "Carte 7 : « battrait » devient « battra », simple transposition au présent de narration du futur dans le passé, sans changement de modalité ; la carte 6 garde le « gagnerait » de la source.",
+    "Images : img2 (FHvAG5.jpg) vue en vignette 500 px : schéma de la partie 5 Fan Hui contre AlphaGo (description Commons : « Fan Hui vs AlphaGo – Game 5 »). C'est un diagramme de la partie elle-même, pas une photo, donc la règle « photo actuelle, récit passé » ne s'applique pas ; ajoutée à la carte 5, qui raconte ce match. Pas mise en couverture : sous le titre « AlphaGo contre Lee Sedol », elle passerait pour une partie de Séoul.",
+    "Images : img3 (FanHui.jpg) vue en vignette : Fan Hui en 2005, coupe à la main, vainqueur du Paris Meijin, à côté d'un homme non identifié ; écartée, car sur les cartes 5 à 7 (match de 2015 perdu 5 à 0) le trophée et l'inconnu induiraient en erreur. img1 est une icône générée par IA (DALL-E 3), écartée.",
+    "Thème « Informatique » : conforme (catégories « Intelligence artificielle », « Jeu de go et informatique »).",
+    "Longueur inchangée : 20 cartes, 1 196 mots."
+  ]
+}

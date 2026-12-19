@@ -1,0 +1,59 @@
+{
+  "id": "hitchbot",
+  "revision_wiki": 233355717,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 14,
+      "verdict": "imprecis",
+      "probleme": "Pas de remplissage : ordre trompeur. Le fait ajouté pour atteindre 45 mots (« Ses créateurs reçoivent via Twitter une photo du robot démembré, mais ils ne parviennent pas à le localiser immédiatement avec précision : ses batteries sont vides. ») est bien dans l'extrait et vient juste après le renvoi de la carcasse dans la source. Mais placé au présent narratif après « Sa carcasse est renvoyée au Canada. », il laisse croire que les créateurs cherchent à localiser le robot après le rapatriement de sa carcasse, ce qui est incohérent : la recherche « immédiate » précède forcément le renvoi.",
+      "action": "phrase « Sa carcasse est renvoyée au Canada. » déplacée en fin de carte, après la photo et l'échec de localisation ; aucun mot ajouté, extrait inchangé."
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "Pas de remplissage, nuance perdue : « En raison de l'échec du projet, la presse répond négativement » alors que la source restreint l'échec au « projet qui consistait à rallier San Francisco » ; le lecteur peut croire à l'échec de tout le projet HitchBOT, contredit par la suite de la carte (Canada, Europe). « Des nuances sont apportées : … » est en revanche soutenu mot pour mot par la source (« Mais des nuances sont apportées puisque… »), ce n'est pas une transition ajoutée.",
+      "action": "début réécrit « Le projet de rallier San Francisco ayant échoué, la presse… » ; pour rester à 75 mots, « la réponse est à l'opposé » devient « la réponse est opposée »."
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "avis de Kate Darling",
+      "raison": "va dans le sens des créateurs (carte 17), n'en change pas la portée. Passage : « Kate Darling, experte dans l'éthique des robots au MIT, rejoint l'opinion des concepteurs en s'étonnant que l'incident, qu'elle juge inéluctable, ait tant tardé à se produire. »"
+    },
+    {
+      "sujet": "médiatisation de la destruction (« hystérisation »)",
+      "raison": "détail de réception, ne fausse pas le sujet. Passage : « au point que le terme « hystérisation » est employé »"
+    },
+    {
+      "sujet": "bilan des créateurs sur la confiance entre humains et utilité du robot",
+      "raison": "la position des créateurs reste présente (« habituellement oui », carte 17) ; le lecteur n'en retire pas d'idée fausse. Passage : « Sur ce point, Frauke Zeller et David Harris Smith jugent les résultats globalement positifs. »"
+    },
+    {
+      "sujet": "projets frères (PhillyLoveBOT, Pope Bot) et pistes d'un nouveau robot",
+      "raison": "postérité hors du fil, la coupe laisse le lecteur moins informé sans le tromper."
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : la carcasse « est exposée au musée des sciences et de la technologie du Canada » (introduction) contre « ils envisagent de l'exposer […] lors de sa réouverture en novembre 2017 » (Postérité) ; la carte 20 garde la formulation prudente, compatible avec les deux",
+    "décompte des sorties : « Lors de sa quatrième sortie, organisée aux États-Unis » (introduction) contre « une seconde expérience a lieu aux Pays-Bas » (Europe) ; les cartes 11 et 12 ne numérotent aucune sortie",
+    "flottement sur le 1er août 2015 : « il est retrouvé démembré le 1er août 2015 » (introduction) contre « Le 1er août 2015, il est vandalisé » (Destruction) ; la carte 14 date le vandalisme et mentionne la photo du robot démembré sans la dater, ce qui reste compatible avec les deux",
+    "ordre du récit : la source annonce le renvoi de la carcasse au Canada avant l'échec de localisation immédiate du robot",
+    "coquille dans la citation : « Les robots peuvent-il avoir confiance » (carte 17 écrit « peuvent-ils », sans changement de sens)"
+  ],
+  "remarques": [
+    "Aucun remplissage relevé dans les 20 cartes : pas d'appréciation, de transition ni d'adverbe d'insistance absents de la source.",
+    "Anthropomorphisme contrôlé : « s'adapte à l'allemand », « tente de parcourir », « a du mal à trouver un conducteur », « cela lui permet d'assister à un match » reprennent la source ; aucune intention ni émotion n'est prêtée au robot.",
+    "Images vérifiées sur vignette : img1 (couverture, carte 1) et img2 (carte 7) montrent HitchBOT (seau, cloche, bras en frites, gants jaunes) ; auteur, licence et page_commons identiques à la source, sans droits de tiers.",
+    "Carte 18 : « plus développée aux États-Unis qu'ailleurs » pour « que dans d'autres pays », compression jugée conforme.",
+    "Thème Informatique : valide.",
+    "Longueur : 20 cartes, 1 193 mots (1 192 avant correction), plafond 1 200 respecté."
+  ]
+}

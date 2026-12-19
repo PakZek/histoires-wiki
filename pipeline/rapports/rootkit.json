@@ -1,0 +1,118 @@
+{
+  "id": "rootkit",
+  "revision_wiki": 230250319,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "autre (chiffre isolé) : « Un rootkit est présent sur quatre millions de CD produits en 2005 » sans les « 52 CD audio » de la même section, alors que la source conclut « XCP était présent sur un nombre limité de CD » ; « Le kit est parfois instable » : référent « le kit » après la mention des clés USB et de XCP",
+      "action": "accroche conservée en tête ; ajout de « présent sur 52 CD audio » (termes exacts de l'extrait) ; « Le kit » remplacé par « XCP » ; « de gestion numérique des droits » réduit à « DRM » pour tenir le plafond"
+    },
+    {
+      "numero": 2,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « mettant en œuvre cette technique » sans antécédent singulier ; la source dit que le terme peut désigner « la technique de dissimulation »",
+      "action": "texte réécrit : « Le terme peut désigner la technique de dissimulation ou, plus généralement, un ensemble d'objets informatiques qui la mettent en œuvre »"
+    },
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « Il ouvre la porte aux techniques des rootkits actuels » suit « le LKM, qui permet d'ajouter des modules au noyau » (c'est le cheval de Troie qui ouvre la porte) ; « une partie du noyau Linux » réduit à « le LKM »",
+      "action": "« détournant une partie du noyau Linux, le LKM » ; « Ce cheval de Troie ouvre la porte… » ; « le webzine » retiré"
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "qualificatif omis : « Le rootkit dissimule ses propres fichiers, ceux de l'attaquant, les processus… » présente comme exhaustive une liste que la source introduit par « notamment »",
+      "action": "« notamment » rétabli"
+    },
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "référent technique déplacé : « des chevaux de Troie, qui conservent leur horodatage » rattache l'horodatage aux chevaux de Troie, alors que ce sont les exécutables remplacés dont l'horodatage est conservé (« sont remplacés … tout en conservant leur horodatage »)",
+      "action": "« sont remplacés, tout en conservant leur horodatage, par des programmes malveillants… »"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "mode changé : « Certains rootkits se chargent intégralement en mémoire » pour « certains rootkits peuvent se charger »",
+      "action": "« peuvent se charger » rétabli ; « de manière beaucoup plus sophistiquée » retiré pour tenir le plafond"
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "portée élargie : « un module de persistance souvent implanté dans le BIOS » pour « souvent implanté dans le BIOS de certains systèmes »",
+      "action": "« de certains systèmes » rétabli ; phrase LoJack resserrée (« L'outil légitime LoJack emploie cette technique… »)"
+    },
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "glissement technique : « Le système d'exploitation original devient son hôte » ; la source précise « un hôte (invité) du rootkit » : le système devient l'invité, pas l'hôte ; « natif » perdu ; les deux-points de « intercepter tout appel au matériel : il devient quasiment impossible à détecter » ajoutent une causalité absente",
+      "action": "« lancé en tant qu'hyperviseur natif » ; « devient un invité du rootkit » ; phrase de détection séparée, sujet explicite « Le rootkit »"
+    },
+    {
+      "numero": 13,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « Adore est l'un d'eux » suit « rendant invisibles les fichiers du rootkit » (« eux » peut se rattacher aux fichiers)",
+      "action": "« Adore est l'un de ces rootkits »"
+    },
+    {
+      "numero": 14,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « celle du module d'impression LPRng de certains systèmes Linux, qui permet d'exécuter à distance du code arbitraire » : le « qui » peut désigner le module LPRng, alors que c'est la faille qui le permet",
+      "action": "phrase scindée : « Cette faille permet l'exécution à distance de code arbitraire » ; « semblent correspondre » et « moins de deux minutes » conservés"
+    },
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "compression trompeuse : « envoie une requête sur le port 515 » perd « spécialement formée » (c'est l'exploit) ; « Ce script cache des processus et corrige même la faille exploitée » présente comme complète une liste dont la source donne aussi la fermeture de services, l'installation de chevaux de Troie et l'envoi par mail du fichier des mots de passe",
+      "action": "« requête spécialement formée » ; liste complète des actions du script ; finalité « pour qu'un autre pirate ne prenne pas le contrôle » retirée pour tenir la longueur"
+    },
+    {
+      "numero": 18,
+      "verdict": "imprecis",
+      "probleme": "mode changé : « Il faut aussi … comparer ce que le système connaît des ports » alors que la source dit « Il est également possible de faire une recherche des ports ouverts et cachés »",
+      "action": "« Il convient aussi de surveiller… ; on peut comparer… »"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "niveaux bibliothèque et applicatif (la source en compte cinq)",
+      "raison": "aucune carte ne prétend en dénombrer trois ; le lecteur n'en tire pas d'idée fausse"
+    },
+    {
+      "sujet": "correctif possible de la faille LPRng (mise à jour ou blocage d'un port par pare-feu)",
+      "raison": "information utile mais son absence ne fausse pas le récit de l'attaque"
+    },
+    {
+      "sujet": "analyse Gartner de XCP, contournement par maquillage de la deuxième piste, condamnation allemande de 2009, Big Brother Awards 2006",
+      "raison": "détails du dossier Sony ; les cartes 1 et 20 n'en sont pas faussées"
+    },
+    {
+      "sujet": "« Il existe des outils de détection et des méthodes de protection … mais elles ne sont pas totalement efficaces »",
+      "raison": "les limites sont reflétées par les cartes 12, 18 et 19 (quasi indétectable, analyse non déterminante, sauf BIOS)"
+    }
+  ],
+  "erreurs_source": [
+    "tension sur l'ampleur de XCP : « présent sur 52 CD audio », « présent sur quatre millions de CD produits en 2005 », puis « XCP était présent sur un nombre limité de CD » ; compatible si l'on lit 52 titres et quatre millions d'exemplaires, mais la source ne le précise pas",
+    "terminologie hyperviseur : « Le système d'exploitation original devient alors un hôte (invité) du rootkit » : « hôte » est ici employé au sens d'invité (guest)",
+    "« le module d'impression LPRng présents dans certains systèmes Linux » : accord fautif dans la source"
+  ],
+  "remarques": [
+    "Aucune carte ajoutée ni supprimée : 20 cartes, 1 200 mots après correction (1 187 avant) ; raccourcis aux cartes 1, 3, 8, 10, 12, 15 et 19.",
+    "Cartes 10 et 19, conformes, seulement raccourcies (« La charge utile, partie active du rootkit, … » ; « contrôlée » retiré de « image saine, contrôlée et réputée valide »).",
+    "img3 (IAT hooking, couverture et carte 7) vue en vignette 500 px : schéma d'une table d'importation dont l'adresse d'une fonction est redirigée vers une DLL injectée, ce qui illustre bien le détournement par hooking de tables ; lisible ; conservée.",
+    "img2 (contrôle d'intégrité, carte 17) vue : empreintes de hachage d'une bibliothèque saine et d'une bibliothèque modifiée, différentes, donc fichier modifié ; correspond exactement ; conservée.",
+    "img1 (Complexité mot de passe, carte 5) : vignette non obtenue (Wikimedia a répondu 429, politique robots) ; jugée sur le nom du fichier, qui correspond à la force brute sur des mots de passe faibles de la carte ; conservée, à regarder à l'occasion.",
+    "Auteur, licence et page_commons des trois images identiques à la source.",
+    "Thème « Informatique » accepté par le validateur."
+  ]
+}

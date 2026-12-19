@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -136,6 +136,54 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/MatinCatastrophedOstende.jpg/1280px-MatinCatastrophedOstende.jpg"
+    },
+    {
+      "id": "match-alphago-lee-sedol",
+      "titre": "AlphaGo contre Lee Sedol : le match de go de Séoul",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": null
+    },
+    {
+      "id": "piratage-du-playstation-network",
+      "titre": "Avril 2011 : le PlayStation Network fermé après un piratage",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/PlayStation_Network_logo.png"
+    },
+    {
+      "id": "hitchbot",
+      "titre": "HitchBOT, le robot auto-stoppeur",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hitchbot_Goes_to_the_Fair_%2815844794490%29.jpg/1280px-Hitchbot_Goes_to_the_Fair_%2815844794490%29.jpg"
+    },
+    {
+      "id": "programme-de-dames-de-christopher-strachey",
+      "titre": "Le programme de dames de Christopher Strachey, un jeu sur ordinateur en 1952",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 16,
+      "couverture_url": null
+    },
+    {
+      "id": "marian-rejewski",
+      "titre": "Marian Rejewski, le mathématicien polonais qui a reconstruit Enigma",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Poland_Bydgoszcz_Rejewski_monument.jpg/1280px-Poland_Bydgoszcz_Rejewski_monument.jpg"
+    },
+    {
+      "id": "rootkit",
+      "titre": "Rootkit : les techniques qui cachent un accès à un ordinateur",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Iat_hooking.png"
     },
     {
       "id": "chartreux-cheval",
