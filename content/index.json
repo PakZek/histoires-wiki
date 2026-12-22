@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -176,6 +176,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hitchbot_Goes_to_the_Fair_%2815844794490%29.jpg/1280px-Hitchbot_Goes_to_the_Fair_%2815844794490%29.jpg"
+    },
+    {
+      "id": "kevin-mitnick",
+      "titre": "Kevin Mitnick, « le Condor » : la cavale et la traque d'un pirate informatique",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Kevin_Mitnick_ex_hacker_y_ahora_famoso_consultor_en_redes_en_Campus_Party_M%C3%A9xico_2010.jpg/1280px-Kevin_Mitnick_ex_hacker_y_ahora_famoso_consultor_en_redes_en_Campus_Party_M%C3%A9xico_2010.jpg"
     },
     {
       "id": "programme-de-dames-de-christopher-strachey",

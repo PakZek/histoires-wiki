@@ -1,0 +1,79 @@
+{
+  "id": "kevin-mitnick",
+  "revision_wiki": 240915424,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu : « DiCicco […] donne rendez-vous à Mitnick sur un parking, où deux agents du FBI l'arrêtent » : le sujet de la phrase est DiCicco, « l' » peut se lire comme lui (la source : « Quand ce dernier se présente, il est arrêté »). Ce n'est pas du remplissage.",
+      "action": "« où deux agents du FBI arrêtent Mitnick » ; extrait inchangé"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu : « Mitnick est accusé d'avoir enfreint sa mise à l'épreuve » : la seule mise à l'épreuve dite dans l'histoire est celle d'un an de 1980 (carte 3) ; la source précise « sa mise à l'épreuve datant de 1989 ». Ce n'est pas du remplissage.",
+      "action": "« sa mise à l'épreuve de 1989 » ; extrait inchangé (il contient déjà « datant de 1989 »)"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "« Sa technique, l'IP spoofing, est déjà connue à l'époque, mais personne ne l'avait encore mise en pratique » : fidèle à la lettre de l'extrait, mais c'est un superlatif absolu (« personne ») que la source, non labellisée, avance sans auteur ni appui ; l'histoire le présentait comme un fait établi (règle « Article non labellisé »). Ce n'est pas du remplissage.",
+      "action": "proposition « mais personne ne l'avait encore mise en pratique » retirée (55 → 47 mots) ; extrait inchangé"
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "« Il est condamné à cinq ans de prison, à l'époque la peine la plus lourde pour un délit informatique » : même cas que la carte 10, superlatif sans auteur d'un article non labellisé présenté comme un fait établi. Ce n'est pas du remplissage.",
+      "action": "superlatif retiré ; la lourdeur reste dite par ceux à qui la source l'attribue : « Choqués par la lourdeur de la peine, ses fans… » (64 → 56 mots) ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "condamnation de 1987 (cartes de paiement téléphoniques, vol d'un logiciel de Santa Cruz Operation, trois ans de mise à l'épreuve) et avis de recherche disparu des archives",
+      "raison": "l'histoire montre déjà un passé judiciaire répété avant l'affaire DEC (1980 : centre de redressement et mise à l'épreuve, carte 3 ; 1983 : six mois de détention, carte 5) ; la coupe laisse le lecteur moins informé sans lui donner l'idée fausse d'un casier vierge ou d'une première récidive"
+    },
+    {
+      "sujet": "accès au Pentagone",
+      "raison": "la source se contredit (voir erreurs_source) ; les cartes 2 et 5 n'affirment ni l'accès ni l'absence d'accès : « tente une intrusion dans le réseau du Pentagone », détention « pour s'être connecté à l'ARPANET », ce que disent les deux passages"
+    },
+    {
+      "sujet": "le FBI soupçonnait Mitnick d'avoir pris le contrôle du réseau téléphonique de Californie et d'écouter les agents qui le traquaient",
+      "raison": "soupçon coupé, pas transformé en fait ; ne fausse pas le sujet"
+    },
+    {
+      "sujet": "le procureur réclame 1,5 million de dollars de dédommagement et 5 à 10 millions de frais",
+      "raison": "montants réclamés par l'accusation, coupés ; la carte 17 garde que Mitnick conteste le chiffrage du manque à gagner"
+    },
+    {
+      "sujet": "après la condamnation : date de sortie de prison",
+      "raison": "la source ne la donne pas ; l'histoire dit la peine (cinq ans, carte 17) puis l'activité « à partir de 2000 » (carte 18), comme la source"
+    },
+    {
+      "sujet": "« Le FBI disait de lui que le profit n'était pas sa motivation » ; « Mitnick a simplement assouvi sa curiosité » (1983)",
+      "raison": "aucune carte ne lui prête un mobile d'argent ; coupe sans effet sur l'idée du sujet"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « Il n'a cependant pas accédé à celles du Pentagone » (introduction) contre « avoir obtenu un accès illégal à tous les fichiers du département de la Défense américaine » (Premières condamnations, 1983)",
+    "chronologie : Shimomura est appelé par l'usager de la WELL « Un mois après l'intrusion » du 25 décembre 1994, puis l'équipe, installée ensuite à Sausalito, observe Mitnick « le 17 janvier 1995 » ; la carte 13 ne reprend pas « un mois après »",
+    "lieu de mort : « mort le 16 juillet 2023 à Pittsburgh » (texte) contre la catégorie « Décès à Las Vegas » ; la carte 2 ne donne pas le lieu",
+    "la source affirme sans auteur ni appui « personne ne l'avait encore mise en pratique » (IP spoofing) et « la peine la plus lourde infligée à quelqu'un pour délit informatique »"
+  ],
+  "remarques": [
+    "Article non labellisé (22 références, 1 « référence nécessaire », sans bandeau) : attributions contrôlées avec une rigueur accrue.",
+    "Statuts gardés : établi selon la source (condamnations de 1980, 1983, affaire DEC, cinq ans de prison, arrestation du 15 février 1995) ; reproché ou allégué (DEC « accuse », mandat « accusé d'avoir », presse, article de Markoff) ; rumeurs niées (NORAD, Wargames) ; démentis de Mitnick (cartes 4 et 9).",
+    "Carte 15 : comme la source, elle ne nomme pas l'auteur du vol des 20 000 numéros de cartes de crédit de Netcom ; rien ne l'attribue à Mitnick.",
+    "Cartes 10 à 14 : l'intrusion chez Shimomura est imputée à Mitnick par la source sans condamnation citée pour ce fait ; l'histoire suit la source.",
+    "Carte 1 (accroche) conforme : Sacramento, fax, magasin de reprographie, fuite par le mur du parking et « Ils établiront plus tard qu'il s'agissait de Mitnick » figurent mot pour mot dans l'extrait ; l'identification reste attribuée aux agents.",
+    "Image img1 (portrait de 2010, Campus Party México, CC BY 2.0) vérifiée sur la vignette de 500 px : métadonnées identiques à la source. Gardée sur la carte 18 (activité depuis 2000) et en couverture : c'est un portrait du sujet, en conférencier avec badge et micro, qui illustre « devenu consultant » (carte 2) et ne passe pas pour une scène de la traque ; aucune carte d'événement passé ne la porte. img2 (Lamo, Mitnick, Poulsen) non utilisée.",
+    "Longueur : 18 cartes, 1 173 → 1 160 mots ; aucune carte ajoutée ni retirée."
+  ]
+}
