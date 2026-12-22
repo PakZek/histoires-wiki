@@ -1,0 +1,75 @@
+{
+  "id": "anonymous-collectif",
+  "revision_wiki": 241916822,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "« Le directeur de sa rédaction, Christophe Barbier » recopie un titre que la source contredit ailleurs (Critiques : « Christophe Barbier, directeur de la publication de L'Express »). Ce n'est pas du remplissage : la carte tranchait une contradiction de la source.",
+      "action": "texte réécrit avec ce que disent les deux passages : « Christophe Barbier, directeur à L'Express » ; extrait inchangé"
+    },
+    {
+      "numero": 17,
+      "verdict": "extrait_incomplet",
+      "probleme": "« En janvier 2012, une controverse apparaît » : la date est dans la source, mais l'extrait dit seulement « Le même mois ». Ce n'est pas du remplissage.",
+      "action": "carte 17 : « Le même mois » ; la date « En janvier 2012 » est rattachée à la carte 16, où son extrait la couvre (« En janvier 2012, après le piratage de son site ») ; extraits inchangés"
+    },
+    {
+      "numero": 18,
+      "verdict": "imprecis",
+      "probleme": "« le nom et l'adresse du prétendu harceleur, alors placé sous protection judiciaire » : l'apposition avec « alors » laisse croire que la personne était déjà protégée au moment de la publication. La source dit « Dès lors » : la protection suit la publication. C'est une chronologie inversée, pas du remplissage.",
+      "action": "texte réécrit : « Dès lors, celui-ci est placé sous protection judiciaire » ; guillemets rétablis sur la question citée de Numerama ; la personne désignée reste non nommée et qualifiée de « prétendu harceleur » ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "arrestations de membres présumés (adolescent néerlandais de 16 ans, cinq Britanniques de 15 à 26 ans, opération Payback)",
+      "raison": "les cartes 5 et 9 rendent déjà compte des arrestations et des poursuites ; les détails ne changent pas l'idée du sujet"
+    },
+    {
+      "sujet": "actions confondues avec celles de « black hats »",
+      "raison": "les cartes 1 et 20 disent déjà que n'importe qui peut se revendiquer Anonymous"
+    },
+    {
+      "sujet": "critiques de Cédric Biagini et de Christophe Barbier sur l'anonymat",
+      "raison": "les cartes 16, 17, 18 et 20 rendent déjà compte des critiques"
+    },
+    {
+      "sujet": "messages de 2020 sur la mort de Diana Spencer et documents liant Donald Trump à l'affaire Epstein",
+      "raison": "hors du fil raconté ; le conspirationnisme sous la bannière Anonymous figure à la carte 20 ; ne pas les reprendre évite d'ajouter des accusations non vérifiées"
+    },
+    {
+      "sujet": "opérations Tunisie, Iran, Égypte, pays que le collectif « ciblerait », Charlie Hebdo, George Floyd, Steubenville et Maryville, logotype Early Flicker",
+      "raison": "coupes qui laissent le lecteur moins informé sans fausser le sujet"
+    },
+    {
+      "sujet": "« Les Anonymous parviennent à le retrouver » (#OpAmanda)",
+      "raison": "omis volontairement : le reprendre affirmerait que la personne désignée est bien le harceleur, ce que la source elle-même nuance (« le prétendu harceleur »)"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : Christophe Barbier est « directeur de la rédaction » de L'Express (Actions) puis « directeur de la publication » (Critiques)",
+    "tension : « aucun moyen de communication unique » (Membres) contre « le site officiel du groupe Anonymous » (Actions, revendication de Killnet) ; la carte 19 garde l'affirmation attribuée à Killnet sans « officiel » et ne tranche pas",
+    "« Le groupe Anonyme a déclaré » (Booz Allen Hamilton) désigne visiblement Anonymous ; c'est sans doute une erreur de traduction",
+    "le projet Chanology est décrit comme « une série d'attaques informatiques » (Naissance chez 4chan) et comme « une série d'actions » qui comprennent des manifestations (Projet Chanology) ; la carte 3 suit la seconde formulation",
+    "« plusieurs membres du mouvement démasqués par la police » (Formes d'actions) contre « arrestations de plusieurs membres présumés » (Réactions internationales)"
+  ],
+  "remarques": [
+    "Article non labellisé : chaque carte garde l'attribution de la source. Les canulars, fax et DDoS de 2008 sont attribués à des « utilisateurs de 4chan », la fuite Booz Allen Hamilton à « des pirates », avec le motif « selon le groupe Anonymous ». Les sites pédopornographiques sont « revendiqués » par Anonymous, l'attaque du ministère russe est rapportée par « Le collectif dit », et la mise hors service du site d'Anonymous est rapportée par « Killnet affirme ».",
+    "Les affirmations que la source fait sans les attribuer sont recopiées telles quelles et ne servent ni d'accroche ni de titre : fermeture forcée des sites du FBI et de justice.gov, piratage du site du Kremlin, hameçonnage opéré par le gouvernement tunisien.",
+    "Les poursuites de décembre 2010 visent « plusieurs membres » (carte 9), pas le collectif ; aucune carte ne parle de condamnation.",
+    "#OpAmanda : la personne désignée n'est jamais nommée, et aucune carte ne la dit coupable.",
+    "Le vocabulaire technique est celui de la source : DDoS, attaque par déni de service, flood, LOIC, paquets TCP ou UDP, défacement, hameçonnage.",
+    "Carte 16, conforme au départ : elle reçoit « En janvier 2012 », couvert par son extrait, pour que « Le même mois » de la carte 17 ait un appui.",
+    "Les trois images ont été vérifiées sur leur vignette de 500 px. img4 (Occupy Wall Street 2011, manifestant au masque de Guy Fawkes) illustre une carte 1 générale au présent. img1 (manifestants masqués contre la scientologie, pancartes Chanology) est une photo de l'époque, adaptée au récit de 2008 de la carte 7. img3 (manifestation masquée à Bruxelles, pancarte « NO ACTA » coupée au bord) illustre une carte 8 générale sur les raids de rue ; ACTA n'est pas cité dans le texte mais l'image n'est pas trompeuse. Auteur, licence et page_commons sont identiques à la source.",
+    "Longueur : 20 cartes, 1 185 mots (1 179 avant correction)."
+  ]
+}

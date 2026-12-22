@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -146,6 +146,14 @@
       "couverture_url": null
     },
     {
+      "id": "anonymous-collectif",
+      "titre": "Anonymous : sans chef ni adhésion, un nom que n'importe qui peut revendiquer",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Occupy_Wall_Street_Anonymous_2011_Shankbone.JPG/1280px-Occupy_Wall_Street_Anonymous_2011_Shankbone.JPG"
+    },
+    {
       "id": "piratage-du-playstation-network",
       "titre": "Avril 2011 : le PlayStation Network fermé après un piratage",
       "theme": "Informatique",
@@ -184,6 +192,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Iat_hooking.png"
+    },
+    {
+      "id": "the-shadow-brokers",
+      "titre": "The Shadow Brokers : des armes informatiques aux enchères pour un million de Bitcoins",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 17,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/TSB_tools.jpg"
     },
     {
       "id": "chartreux-cheval",

@@ -1,0 +1,79 @@
+{
+  "id": "the-shadow-brokers",
+  "revision_wiki": 241422719,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu, pas du remplissage : « … avec les programmes de ces hackers présumés de la NSA. Ils « partagent des caractéristiques précises et rares » » : « Ils » se rattache au nom le plus proche, les hackers, et non aux fichiers comparés ; la conclusion de Kaspersky (« en conclut ») disparaissait aussi.",
+      "action": "texte réécrit : « … et en conclut que les deux « partagent des caractéristiques précises et rares » » ; « de sécurité informatique » retiré pour tenir 75 mots ; extrait inchangé"
+    },
+    {
+      "numero": 16,
+      "verdict": "imprecis",
+      "probleme": "Recopie d'une incohérence de la source, pas du remplissage : « C'est le cas de la faille EternalBlue » alors que la source nomme ailleurs EternalBlue un exploit (« l'exploit EternalBlue », carte 17).",
+      "action": "carte fusionnée avec la carte 15 (même paragraphe source) : « comme celle de l'exploit EternalBlue, patchée un mois avant la révélation de l'archive » ; extrait = paragraphe du 14 avril entier"
+    }
+  ],
+  "omissions": [
+    {
+      "sujet": "fin des enchères le 15 octobre 2016 et seuil de 10 000 Bitcoins pour une diffusion libre : sans elle, le titre promet une enchère à un million de Bitcoins dont l'histoire ne dit pas l'issue, et « son offre reste valable » (carte 13 d'origine) laisse croire que l'enchère à un million court jusqu'en 2017",
+      "passage_source": "Le 15 octobre, toujours par le biais de Twitter, le groupe annonce un nouveau message, publié sur Pastebin, Reddit et Medium, dans lequel il informe que les enchères sont terminées mais que si le montant de 10 000 Bitcoins était atteint (soit 7 millions de dollars), il mettrait en libre téléchargement les cyberarmes.",
+      "action": "carte 8 ajoutée (15 octobre, avec le dialogue parodique Clinton-Lynch) ; les cartes 15 et 16 sont fusionnées pour garder 17 cartes"
+    }
+  ],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "« un million de Bitcoins » est exact (source : « mises aux enchères pour un million de Bitcoins, soit 568 millions de dollars »), et c'est le prix annoncé par le groupe lui-même, attribué en carte 2. L'issue de l'enchère manquait : corrigée par la carte 8 ajoutée, le titre n'a pas eu à changer.",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "vente sur ZeroNet du 14 décembre (paquet entier à 1 000 Bitcoins, alias Boceffus Cleetus, querelles CIA-NSA suggérées)",
+      "raison": "la carte 13 mentionne les services en vente sur ZeroNet ; avec la fin des enchères (carte 8) et les 10 Bitcoins reçus (carte 14), le lecteur n'a pas d'idée fausse"
+    },
+    {
+      "sujet": "analyse linguistique de Shlomo Argamon (anglophone se faisant passer pour non natif, pour orienter vers la Russie)",
+      "raison": "la piste russe est déjà nuancée par la réfutation à « 99,9 % » des anciens agents de la NSA et par l'analyse de Flashpoint (cartes 12-13) ; l'omission ne fausse pas le débat sur l'identité"
+    },
+    {
+      "sujet": "archive du 8 avril 2017 (900 serveurs leurres, CaraMail détourné dès 2001)",
+      "raison": "coupe sans effet sur le fil ; la carte 15 raconte la réapparition du groupe"
+    },
+    {
+      "sujet": "détails de la publication du 31 octobre (PITCHIMPAIR, INTONATION, domaines .gov/.edu, Colt, Université de Genève, serveurs Unix)",
+      "raison": "la carte 10 en donne les chiffres principaux ; la coupe ne fausse rien"
+    },
+    {
+      "sujet": "saisie de 50 téraoctets chez Harold T. Martin (20 octobre)",
+      "raison": "la carte 7 garde l'hypothèse d'experts et le démenti du groupe ; le détail n'est pas nécessaire"
+    },
+    {
+      "sujet": "jugement de la source sur le « pouvoir de déstabilisation majeur » du groupe",
+      "raison": "appréciation non attribuée de l'article non labellisé : à juste titre absente"
+    },
+    {
+      "sujet": "cyber-braquage de la banque centrale du Bangladesh attribué au groupe Lazarus par Symantec",
+      "raison": "contexte sur un autre groupe, retiré lors de la fusion des cartes 15 et 16 ; sans effet sur le fil"
+    }
+  ],
+  "erreurs_source": [
+    "incohérence : « la faille EternalBlue » (Chronologie, 14 avril) contre « l'exploit EternalBlue » (Impact des publications)",
+    "« l'archive est ancienne et présente peu d'intérêt car déjà détectés par l'antivirus de Kaspersky Lab » : participe au pluriel sans nom auquel s'accorder (fichiers ou implants)",
+    "« 352 adresses IP distinctes 306 noms de domaine » : conjonction manquante",
+    "le 1er octobre, la source dit qu'aucune allusion n'est faite à Harold T. Martin, « accusé d'avoir volé », alors que son arrestation n'est annoncée que le 5 octobre",
+    "« Lorreta Lynch » dans le titre du dialogue parodique (Loretta ailleurs)"
+  ],
+  "remarques": [
+    "Hors du champ « cartes », les numéros de carte cités sont ceux d'après correction.",
+    "Article non labellisé : attributions contrôlées. Equation Group « agirait » pour le compte de la NSA (carte 1, conditionnel conservé) ; identité du groupe : hypothèses de Snowden, des anciens agents de la NSA, de Flashpoint et lien supposé avec Harold Martin gardés comme hypothèses ; Lazarus était attribué « d'après Symantec ».",
+    "Lien EternalBlue → WannaCry et NotPetya : la source l'affirme sans réserve (« est à l'origine de ») ; la carte 17 garde ce degré de certitude.",
+    "Carte 17 : fidèle à la source, mais « le plus grand piratage à rançon de l'histoire d'Internet » est un superlatif non attribué d'un article non labellisé, placé en carte de fin ; retiré par précaution (qualificatif omis sans changer le sens).",
+    "Carte 14 (13 avant correction) : « ces implants sont déjà détectés par l'antivirus de Kaspersky Lab » est une lecture raisonnable de la phrase fautive de la source (les 61 fichiers sont des implants) ; jugée soutenue.",
+    "Image img1 (TSB_tools.jpg) : capture de terminal listant des fichiers d'outils du groupe (dont Seconddate_Implant) ; illustration générique des outils, sans lieu ni personne ; auteur, licence et page Commons identiques à la source. Conservée en couverture et en carte 4. La source ne dit pas de quelle publication vient la capture.",
+    "Carte 8 ajoutée après la carte 7 (Martin, 5 octobre-15 décembre) pour précéder directement le 31 octobre ; dates explicites, pas de chronologie trompeuse.",
+    "Fusion des cartes 15 et 16 (14 avril) : la mention du braquage de la banque du Bangladesh par Lazarus est retirée. Résultat : 17 cartes, 1 128 mots (1 121 avant)."
+  ]
+}
