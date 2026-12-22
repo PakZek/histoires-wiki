@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -200,6 +200,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Poland_Bydgoszcz_Rejewski_monument.jpg/1280px-Poland_Bydgoszcz_Rejewski_monument.jpg"
+    },
+    {
+      "id": "pegasus-logiciel-espion",
+      "titre": "Pegasus, le logiciel espion de NSO Group qui peut infecter un téléphone sans un clic",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": null
     },
     {
       "id": "rootkit",

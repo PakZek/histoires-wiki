@@ -80,6 +80,9 @@ contrôle automatique (longueur, références, aucun bandeau) mais pas la relect
 Les marques « référence nécessaire » ne figurent pas dans le texte figé. Sois plus prudent :
 - un chiffre, une attribution ou un jugement que la source ne rattache à personne ne sert ni
   d'accroche ni de titre ;
+- un superlatif ou une affirmation absolue que la source ne rattache à personne (« le premier »,
+  « la plus lourde », « tous les systèmes de sécurité », « personne avant lui ») est omis, où
+  que ce soit dans l'histoire ;
 - une accusation (qui a piraté, qui est responsable) garde exactement le degré de certitude et
   l'attribution de la source (« attribué par… à », « soupçonné ») ;
 - sur un sujet récent, écris le présent de narration pour l'époque racontée, et ne présente pas

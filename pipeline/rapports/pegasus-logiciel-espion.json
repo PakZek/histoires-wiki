@@ -1,0 +1,59 @@
+{
+  "id": "pegasus-logiciel-espion",
+  "revision_wiki": 242210582,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "accroche au présent général détachée de sa date : « Un simple appel, même laissé sans réponse, permet au groupe NSO d'infecter un téléphone. » La source décrit une vulnérabilité du logiciel WhatsApp reconnue en mai 2019 (avec mise à jour demandée) ; la phrase en tête laissait croire que tout appel le permet encore aujourd'hui. Pas du remplissage : portée et époque élargies sur le sujet de l'accroche",
+      "action": "date « En mai 2019 » ramenée en tête de la phrase d'accroche, fait frappant conservé en tête ; reste de la carte inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": "« peut infecter un téléphone sans un clic » est soutenu par « depuis mai 2018, NSO recourt à des techniques dites « zero click » qui installent Pegasus sans action de l'utilisateur » (carte 9), au présent dans la source ; cas de 2019 en carte 1"
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "bilan WhatsApp : 1 400 utilisateurs infectés",
+      "raison": "lecteur moins informé, pas faussé"
+    },
+    {
+      "sujet": "licence d'exportation du ministère israélien de la Défense, interdiction de cibler les Five Eyes",
+      "raison": "contexte utile mais l'histoire ne prétend pas le contraire"
+    },
+    {
+      "sujet": "liste conditionnelle des États clients (« qui utiliseraient »), 26 pays en 2022, Suisse « aurait » acheté",
+      "raison": "aucune carte ne nomme d'État client au-delà de ce que la source établit ; pas d'idée fausse"
+    },
+    {
+      "sujet": "gouvernement polonais précédent revendiquant un cadre légal ; déni du gouvernement indien",
+      "raison": "la revendication de légalité est déjà représentée (NSO carte 3, Paz Esteban carte 16) ; l'Inde n'est pas racontée"
+    },
+    {
+      "sujet": "usage par la police israélienne, FBI, renoncement français, autres cas (Bahreïn, Belgique, Togo, Al Jazeera, Reynders, Sánchez, Serbie)",
+      "raison": "hors du fil raconté, ne fausse pas le sujet"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction interne : le résumé introductif parle de « cibles identifiées » et de « surveillance illégitime de milliers de personnes », la section Forbidden Stories de « mille cibles potentielles identifiées, sur 50 000 numéros de téléphone présélectionnés » ; l'histoire (carte 14) suit la version prudente",
+    "le résumé introductif écrit « des chefs d'états », la section Forbidden Stories « dont plusieurs chefs d'État » parmi des cibles potentielles ; l'histoire suit la seconde",
+    "phrase confuse sur Google (29 août 2024) : « dans leurs codes ayant été utilisés par les services de renseignement de la Russie » ; la carte 19 garde l'attribution à Google et ne dit pas que Pegasus lui-même a été utilisé par la Russie"
+  ],
+  "remarques": [
+    "Article non labellisé : attributions contrôlées une à une (Citizen Lab, Lookout, Amnesty, Forbidden Stories, presse polonaise, gouvernement Tusk, Paz Esteban, Google) ; toutes conservées.",
+    "« cibles potentielles » et « 50 000 numéros présélectionnés » restent distingués des téléphones infectés (carte 14) ; carte 18 garde « effectivement espionnées ou sélectionnées pour un espionnage potentiel ».",
+    "NSO : seule sa revendication d'une utilisation légale est rapportée (carte 3) ; aucun démenti ajouté, la source n'en contient pas.",
+    "Superlatifs non attribués de la source gardés au milieu du récit car fidèles et ni accroche ni titre : « contourner tous les systèmes de sécurité » (carte 2), « parfois de dictatures » (carte 3), « extrêmement proches » (carte 19, attribué à Google).",
+    "Vocabulaire technique conforme à la source : « zero-day », « zero click », vulnérabilités, failles, débridage ; le mot « exploit » n'est pas employé.",
+    "Personnes vivantes nommées (Ahmed Mansoor, Enrique Peña Nieto, Paz Esteban, Donald Tusk) : rien au-delà de la source.",
+    "Carte 13 mentionne le projet Pegasus avant que la carte 14 le présente ; ordre gardé, sans effet factuel.",
+    "Pas d'image : images vide.",
+    "Longueur inchangée : 19 cartes, 1 156 mots.",
+    "Correction de l'éditeur après relecture, carte 2 : « contourner tous les systèmes de sécurité » retiré (affirmation absolue non attribuée d'un article non labellisé) ; le reste de la carte est inchangé."
+  ]
+}
