@@ -1,0 +1,69 @@
+{
+  "id": "turc-mecanique",
+  "revision_wiki": 242459988,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 15,
+      "verdict": "extrait_incomplet",
+      "probleme": "Pas de remplissage : nom hors extrait. « Dans les années 1830, Mælzel reprend ses tournées aux États-Unis » alors que l'extrait dit « il reprend » ; aucune carte précédente n'établit que Mælzel a emmené le Turc aux États-Unis (la carte 14 s'arrête aux apparitions de l'époque de Napoléon), ni les tournées antérieures que suppose « reprend ».",
+      "action": "extrait étendu à la phrase précédente (« Mælzel continue ses expositions aux États-Unis jusqu'en 1828, puis repart visiter l'Europe avant de revenir en 1829. »), texte inchangé."
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "Pas de remplissage : fait contredit ailleurs dans la source. « un incendie éclate au Théâtre national de Philadelphie, atteint le musée et détruit l'automate. » est fidèle à l'extrait (« détruisant une partie de ses collections dont le Turc mécanique ») mais l'introduction dit « Il a été partiellement détruit dans un incendie » ; la carte tranchait pour la destruction totale.",
+      "action": "fin réécrite sur ce que disent les deux passages : « un incendie éclate au Théâtre national de Philadelphie et atteint le musée, où le Turc brûle. » (64 → 66 mots), extrait inchangé."
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "bilan des parties : « remporta la plupart des parties » (introduction), 45 victoires contre 3 défaites et 2 nulles en 1819, Cobenzl et les autres adversaires de 1770 vite vaincus",
+      "raison": "la carte 9 limite les défaites du Turc à « plusieurs des meilleurs joueurs » du Café de la Régence et aucune carte ne donne de bilan général ; le lecteur est moins informé sur la force du Turc, sans idée fausse sur le sujet (la mystification)"
+    },
+    {
+      "sujet": "partie contre le duc de Bouillon",
+      "raison": "la source la juge elle-même improbable (duc mort 12 ans plus tôt) ; l'omettre est conforme"
+    },
+    {
+      "sujet": "parties contre Catherine II (introduction seulement) et rencontre avec Frédéric II (« sujette à controverse »)",
+      "raison": "faits non développés ou contestés par la source, hors du fil ; leur omission ne fausse rien"
+    },
+    {
+      "sujet": "récit détaillé de la partie de 1809 contre Napoléon (coups illégaux, versions contradictoires)",
+      "raison": "la carte 14 garde le doute (« dont l'authenticité est douteuse ») et l'avis de Richard Eales ; ne pas raconter une partie douteuse est conforme"
+    },
+    {
+      "sujet": "révélation du secret avant 1857 (« expliqué ... au début des années 1820 », Mouret qui « aurait monnayé le secret » en 1834)",
+      "raison": "la carte 18 reprend seulement « ce n'est qu'à partir de 1857 que la divulgation du secret connaît un fort retentissement », compatible avec des divulgations antérieures ; les dates contradictoires ne sont pas tranchées"
+    },
+    {
+      "sujet": "Mælzel en Amérique de 1826 à 1829 (New York, Boston, Baltimore, Walker), Schlumberger opérateur",
+      "raison": "coupe de récit ; la carte 16 nomme Schlumberger sans l'avoir présenté, mais « laissant le Turc sans opérateur » suffit à comprendre son rôle"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « Il a été partiellement détruit dans un incendie » (introduction) contre « jusqu'à sa destruction en 1854 » et « l'automate a déjà été détruit dans l'incendie du musée Peale »",
+    "contradiction sur la révélation du secret : « expliqué, après bien des soupçons, au début des années 1820 » (introduction), Mouret qui « aurait monnayé le secret » en 1834, « fort retentissement » à partir de 1857, et secret « longtemps gardé du public (environ un siècle) »",
+    "tension sur le bilan : « remporta la plupart des parties » (introduction) contre des parties au Café de la Régence qui se terminent « souvent par la défaite du Turc »",
+    "la source relève elle-même que la défaite contre le duc de Bouillon « parait improbable », le duc étant mort 12 ans plus tôt",
+    "l'introduction cite Catherine II parmi les adversaires du Turc sans que le corps de l'article en parle (seulement dans le film de 1927)",
+    "faute de frappe « problement » pour « probablement » (avis de Richard Eales) : sens non ambigu, la carte 14 écrit « probablement »",
+    "Tom Standage, auteur d'un livre de 2002, est présenté comme « journaliste et auteur de l'époque »"
+  ],
+  "remarques": [
+    "Thème « Techniques » conforme à generate.md : l'histoire raconte un faux automate mécanique, son mécanisme et ses tournées ; la source ne le présente pas comme de l'informatique, de l'IA ou de la robotique (seules les cartes 19 et 20 touchent à l'ordinateur et aux algorithmes).",
+    "Croyances des contemporains bien distinguées : Thicknesse « est persuadé » qu'un enfant est caché (carte 11), Racknitz illustre « la manière dont il pense que la machine opère » (carte 12), les hypothèses de Poe sont dites incorrectes (carte 15) ; le mécanisme des cartes 4 à 6 est présenté comme l'établit la source.",
+    "Carte 9 : « En France » s'appuie sur la carte 8 (« la tournée commence en 1783 par la France ») ; la source situe le Café de la Régence à Paris. Accepté comme référent établi par une carte précédente.",
+    "Carte 10 (Franklin) garde « Selon les contemporains » ; carte 14 (Napoléon) garde le doute et l'avis d'Eales.",
+    "Images vérifiées : img9 montre bien l'impératrice Marie-Thérèse (carte 2), img2 Benjamin Franklin (carte 10), img3 Bonaparte Premier consul (carte 14), img5 le daguerréotype de Poe de 1848 (carte 15) ; portraits des personnes nommées par les cartes, non trompeurs. img1, img14 et img12 conformes. Auteurs, licences et pages Commons identiques à la source, sans droits de tiers.",
+    "Longueur : 20 cartes, 1 166 mots (1 164 avant correction)."
+  ]
+}

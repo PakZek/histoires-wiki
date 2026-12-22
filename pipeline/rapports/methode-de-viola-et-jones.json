@@ -1,0 +1,66 @@
+{
+  "id": "methode-de-viola-et-jones",
+  "revision_wiki": 241170028,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu, pas du remplissage : « Une caractéristique à deux rectangles se calcule alors en seulement 6 accès à cette image, donc en temps constant quelle que soit sa taille. » « sa » peut se rattacher à « cette image » (l'image intégrale), le nom le plus proche, alors que la source dit « quelle que soit la taille de la caractéristique ». Un ingénieur peut lire « indépendamment de la taille de l'image », ce qui n'est pas le propos.",
+      "action": "texte : « Quelle que soit sa taille, une caractéristique à deux rectangles se calcule alors en seulement 6 accès à cette image, donc en temps constant. » (même nombre de mots) ; extrait inchangé"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "Raccourci technique, pas du remplissage : « Le classifieur fort final construit par AdaBoost est la somme pondérée des classifieurs sélectionnés. » L'extrait dit « est composé de la somme pondérée », et la définition formelle de la source dit qu'il est « construit par seuillage de la somme pondérée des classifieurs faibles sélectionnés » : le classifieur fort n'est pas la somme elle-même.",
+      "action": "texte : « est composé de la somme pondérée » (+2 mots) ; extrait inchangé"
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "Temps changé, pas du remplissage : « La méthode est surtout appliquée à la détection de visages et de personnes » alors que la source dit « a essentiellement été appliquée » ; le présent général laisse entendre un usage actuel dominant, que la source n'affirme pas (l'introduction dit aussi « a été l'une des méthodes les plus connues et les plus utilisées »).",
+      "action": "texte : « La méthode a surtout été appliquée » (+1 mot) ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "méthode applicable à d'autres objets que les visages (voitures, avions, mains, cibles militaires)",
+      "raison": "les cartes 3 et 20 parlent d'« objet » et de « détection d'objet », la carte 16 des piétons : le lecteur ne croit pas la méthode limitée aux visages"
+    },
+    {
+      "sujet": "normalisation des fenêtres par la variance et fusion des détections multiples",
+      "raison": "étapes de détail du pipeline ; leur absence ne fausse pas la description du mécanisme"
+    },
+    {
+      "sujet": "RealBoost, jugé supérieur à AdaBoost dans plusieurs travaux",
+      "raison": "une variante parmi les améliorations ; la carte 15 dit déjà que de très nombreuses améliorations ont suivi"
+    },
+    {
+      "sujet": "statut de standard et méthode la plus influente en détection de visage dans les années 2000",
+      "raison": "la carte 20 rend l'importance de la méthode ; coupe qui laisse seulement moins informé"
+    },
+    {
+      "sujet": "implémentations matérielles (ASIC, FPGA, GPU) et optimisations dans les appareils photo",
+      "raison": "hors du fil raconté"
+    }
+  ],
+  "erreurs_source": [
+    "tension : l'introduction dit la méthode « capable[s] de détecter efficacement et en temps réel », alors que Performances donne 15 images par seconde, « assez proche des exigences du traitement vidéo en temps réel (soit 25 images par seconde) » ; la carte 1 ne garde que la formulation de Performances et évite la contradiction",
+    "texte aplati : les exposants sont perdus (« F=10−6 », « 0,6532=10−6 et 0,99732=0,9 ») ; seule lecture cohérente : F = 10⁻⁶, 0,65³² ≈ 1,0 × 10⁻⁶ et 0,997³² ≈ 0,91 ≈ 0,9"
+  ],
+  "remarques": [
+    "Carte 1 (75 mots, au plafond) conforme : chiffres exacts (600×, 15×, 0,067 s, 384 × 288, 15 images/s, 25 images/s, Pentium III 700 MHz), temps de traitement attribué aux auteurs (« ses auteurs rapportent ») comme dans la source.",
+    "Carte 2 conforme : la date du 13 juillet 2001 est celle de la source, que rien ne contredit ailleurs dans l'article ; l'omission de la revue IJCV est un qualificatif retiré sans changer le sens. Le soupçon d'erreur sur la revue vient d'une connaissance extérieure : non retenu comme erreur de la source, rien n'a été ajouté.",
+    "Carte 12 conforme : la lecture 10⁻⁶ est soutenue par l'extrait aplati (voir erreurs_source) ; 0,997 et 0,65 sont exacts.",
+    "Carte 15 suit l'usage de la source : « de 4 à 14 caractéristiques » désigne des types de caractéristiques, alors que les « 160 000 caractéristiques » de la carte 6 sont leurs instances par position et échelle ; la source emploie le même mot pour les deux.",
+    "Images : img1 (portrait de groupe avec visages encadrés, exemple OpenCV) convient à la couverture et à la carte 20 ; img2 (table ronde de la Wikimania 2009, visages encadrés, une personne non détectée) illustre la détection de la carte 3 ; aucune carte n'y nomme de personnage. Auteurs, licences et pages Commons identiques à la source, aucune mention de droits de tiers ; vignettes vérifiées via thumb.wikimedia.org.",
+    "Longueur : 20 cartes, 1 183 mots (1 180 avant correction)."
+  ]
+}

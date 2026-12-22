@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -226,6 +226,14 @@
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/TSB_tools.jpg"
     },
     {
+      "id": "methode-de-viola-et-jones",
+      "titre": "Viola et Jones : trouver des visages avec des rectangles de pixels et une cascade de classifieurs",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Face_detection_example_openCV.jpg"
+    },
+    {
       "id": "chartreux-cheval",
       "titre": "Chartreux, les chevaux des moines d'Andalousie",
       "theme": "Nature",
@@ -272,6 +280,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/YapAirport.jpg/1280px-YapAirport.jpg"
+    },
+    {
+      "id": "turc-mecanique",
+      "titre": "Le Turc mécanique, l'automate d'échecs qui cachait un joueur humain",
+      "theme": "Techniques",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Turk-engraving5.jpg"
     }
   ]
 }
