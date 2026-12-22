@@ -1,0 +1,56 @@
+{
+  "id": "programme-d-echecs-de-dietrich-prinz",
+  "revision_wiki": 242172190,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "Fait contredit ailleurs dans la source, pas du remplissage : « un simple coup demande, par exemple, quinze minutes à l'ordinateur pour imprimer la solution » est fidèle à l'extrait (et à l'introduction : « près de quinze minutes pour chaque coup ») mais contredit par « Le programme met environ deux secondes pour décider chacun de ses coups » (Fonctionnement). Garder les quinze minutes revenait à trancher la contradiction.",
+      "action": "chiffre retiré ; la carte garde ce que disent tous les passages (plus lent qu'un humain, temps pris par les tests d'autocontrôle et les transferts, neuf transferts par coup) ; exemple des sous-programmes et positions repris de l'extrait pour rester au-dessus de 45 mots ; extrait inchangé"
+    },
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "Primauté présentée comme consensus, pas du remplissage : « Le programme de Prinz est unanimement désigné comme le premier programme de jeu à fonctionner sur un ordinateur multi-usage ». Fidèle à la source, mais l'histoire publiée programme-de-dames-de-christopher-strachey dit que le programme de Strachey (1952) est « le premier jeu sur un ordinateur Turing-complet à usage général » : le lecteur des deux histoires lirait deux « premiers » contradictoires, dont l'un présenté comme unanime. La carte cumulait en outre deux primautés de jeu (ordinateur multi-usage, premier jeu fonctionnel).",
+      "action": "« unanimement désigné… multi-usage… premier ordinateur commercial » retiré ; une seule primauté gardée, attribuée et dans les termes de la source (« les ouvrages traitant de l'histoire de ce média le citent comme le premier jeu fonctionnel sur un ordinateur ») ; « À ce titre » non repris ; phrase suivante de la source (précurseurs de l'intelligence artificielle) ajoutée et extrait étendu à cette phrase contiguë"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": "Examiné : « des mats en deux coups sur ordinateur en 1951 » correspond à novembre 1951, date sur laquelle tous les passages s'accordent ; le titre ne revendique aucune primauté."
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "durée de calcul (quinze minutes ou deux secondes par coup)",
+      "raison": "contradiction de la source ; l'histoire ne donne plus de chiffre et garde la lenteur relevée par tous les passages"
+    },
+    {
+      "sujet": "inspirations probables (article de Donald Davies, El Ajedrecista) et décision prise avec Turing de se limiter aux finales",
+      "raison": "hypothèses de la source ou détail de genèse ; la carte 1 garde la limitation imposée par la machine, sans idée fausse"
+    },
+    {
+      "sujet": "problème « communément attribué, sans preuve aucune » à Paul Morphy",
+      "raison": "anecdote absente de l'histoire, donc pas d'attribution contestée reprise"
+    },
+    {
+      "sujet": "selon Prinz, un problème légèrement plus compliqué aurait demandé des heures de calcul ; selon Copeland, Turing ne s'intéresse pas à la force brute seule",
+      "raison": "compléments ; les critiques de Bowden et Bell (cartes 11 à 13) rendent déjà le caractère rudimentaire du programme"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « nécessite près de quinze minutes pour chaque coup » (introduction) et « un simple coup demande quinze minutes à l'ordinateur pour imprimer la solution » contre « Le programme met environ deux secondes pour décider chacun de ses coups » (Fonctionnement)",
+    "incohérence : « Prinz développe son programme sur le Ferranti Mark I à partir de 1949 » alors que le Ferranti Mark I « est livré en août 1950 à l'université » et « officiellement finalisé en février 1951 » ; la Genèse dit seulement « son programme d'échecs qu'il développe depuis 1949 »",
+    "contradiction entre articles : « unanimement désigné comme le premier programme de jeu à fonctionner sur un ordinateur multi-usage » (Prinz, novembre 1951) contre « C'est le premier jeu sur un ordinateur Turing-complet à usage général » (article non labellisé sur le programme de dames de Strachey, été 1952, même Ferranti Mark I)"
+  ],
+  "remarques": [
+    "Carte 1 examinée et jugée conforme : « Développé à partir de 1949, son programme est fonctionnel en novembre 1951, sur le Ferranti Mark I » ne rattache pas 1949 à la machine (la virgule rattache le Ferranti Mark I au fonctionnement de 1951), ce que soutient aussi la Genèse ; l'incohérence de la source n'est pas recopiée.",
+    "Carte 2 gardée : sa primauté (« premier programme informatique de jeu d'échecs à fonctionner sur un ordinateur ») est propre aux échecs et ne contredit pas l'histoire de Strachey (dames).",
+    "Images : images: [] conservé ; img1 est hors sujet, img2 est une photo actuelle de musée (SSEM) qui passerait pour une image d'époque. Aucune n'était utilisée, rien à retirer.",
+    "Côté Strachey, la carte 13 garde « le premier jeu sur un ordinateur Turing-complet à usage général » : superlatif non attribué d'un article non labellisé, contredit par cet article ; à retirer lors d'une prochaine vérification de cette histoire.",
+    "Longueur : 16 cartes, 1 011 mots (1 019 avant correction)."
+  ]
+}

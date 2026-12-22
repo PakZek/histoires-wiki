@@ -128,7 +128,7 @@ Le programme affiche le déroulement du jeu sur un écran cathodique. Strachey d
 
 ## Carte 13
 
-Le programme est le premier jeu sur un ordinateur Turing-complet à usage général, par opposition à des jeux comme Bertie the Brain, qui fonctionnent sur des machines dédiées. Le programme est l'un des premiers à faire fonctionner une intelligence artificielle et une méthode de recherche heuristique : seul le programme d'échecs Turochamp, théorisé par Alan Turing en 1948, le précède. Il est « probablement » le premier programme à utiliser un affichage graphique.
+L'importance de ce programme va au-delà du domaine des jeux sur ordinateur. Il est l'un des premiers à faire fonctionner une intelligence artificielle et une méthode de recherche heuristique : seul le programme d'échecs Turochamp, théorisé par Alan Turing en 1948, le précède. Il est « probablement » le premier programme à utiliser un affichage graphique.
 
 <details><summary>Extrait source</summary>
 

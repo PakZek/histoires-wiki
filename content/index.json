@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -192,6 +192,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Kevin_Mitnick_ex_hacker_y_ahora_famoso_consultor_en_redes_en_Campus_Party_M%C3%A9xico_2010.jpg/1280px-Kevin_Mitnick_ex_hacker_y_ahora_famoso_consultor_en_redes_en_Campus_Party_M%C3%A9xico_2010.jpg"
+    },
+    {
+      "id": "programme-d-echecs-de-dietrich-prinz",
+      "titre": "Le programme d'échecs de Dietrich Prinz, des mats en deux coups sur ordinateur en 1951",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 16,
+      "couverture_url": null
     },
     {
       "id": "programme-de-dames-de-christopher-strachey",
