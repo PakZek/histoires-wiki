@@ -1,0 +1,60 @@
+{
+  "id": "algorithme-de-colonies-de-fourmis",
+  "revision_wiki": 239034804,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "« α et β pondèrent intensité et visibilité » : la source dit « contrôlent l'importance relative de l'intensité et de la visibilité » ; « pondèrent » suggère des coefficients multiplicatifs, alors que la formule les place en exposants (interprétation). « pour explorer des pistes non découvertes, γ donne aux villes « inconnues » une probabilité d'exploration non nulle » : le sujet de « explorer » devient γ et γ « donne » la probabilité, alors que la source dit « pour que les fourmis explorent [...] on attribue une probabilité non nulle [...], contrôlée par le paramètre γ » (sujet déplacé, pas du remplissage)",
+      "action": "texte réécrit : « α et β contrôlent l'importance relative de τij et ηij » ; « pour que les fourmis explorent des pistes inédites, γ contrôle une probabilité non nulle d'explorer les villes « inconnues » » ; phrase sur Jik et ηij resserrée pour rester à 75 mots"
+    },
+    {
+      "numero": 14,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « Cet algorithme atteint de meilleurs résultats que l'original » ; lu après la carte 13 sur le cadre ACO, « l'original » n'a pas d'antécédent dans la carte ; la source dit « Une variante efficace du système formique »",
+      "action": "« est une variante efficace du système fourmi » (nom établi en carte 7)"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "équivalence établie en 2004 par Zlochin et ses collègues avec la descente stochastique de gradient, l'entropie croisée et les algorithmes à estimation de distribution",
+      "raison": "coupe qui laisse moins informé, ne fausse pas le sujet"
+    },
+    {
+      "sujet": "algorithmes « stigmergiques » qui se réclament des colonies de fourmis sans partager le cadre ACO",
+      "raison": "la carte 13 dit déjà que seule « une partie des algorithmes » relève d'ACO"
+    },
+    {
+      "sujet": "difficulté à définir un algorithme de colonies de fourmis (« la définition peut varier selon les auteurs et les usages »)",
+      "raison": "reflétée par « D'après certains auteurs » (carte 16) et la limite de la définition constructive (carte 17)"
+    },
+    {
+      "sujet": "schéma algorithmique ACO et chronologie détaillée (Historique)",
+      "raison": "détails hors du fil, sans controverse"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction sur « ACO » : l'introduction le donne comme nom anglais de toute la famille (« Les algorithmes de colonies de fourmis (en anglais : ant colony optimization, ou ACO) »), puis dit que « Les spécialistes réservent ce terme à un type particulier d'algorithme » et que seule « Une partie des algorithmes » y est regroupée ; l'histoire évite la contradiction (carte 2 sans le sigle, carte 13 sur la version « une partie »)",
+    "paramètre γ : le texte parle d'une probabilité non nulle d'exploration des villes « inconnues », mais la formule ajoute γ au terme de chaque ville de Jik, pas des seules villes inconnues ; l'histoire s'en tient au texte et ne décrit pas la seconde formule",
+    "formules aplaties dans la source figée (« 1dij », « QLk(t) », « ∑k=1m ») ; seules les lectures données en toutes lettres par la source (« l'inverse de la distance ») ou lisibles sans interprétation (« 0si(i,j)∉Tk(t) », somme sur les m fourmis) sont reprises ; la carte 10 ne dit pas que le dépôt vaut Q/Lk(t)",
+    "la section Origine, consacrée aux fourmis réelles, se termine par « L'algorithme va permettre de passer d'un état instable [...] » : mélange des fourmis réelles et de l'algorithme ; phrase non reprise",
+    "coquille « graph-base ant system » (pour graph-based) ; non reprise"
+  ],
+  "remarques": [
+    "carte 1 : « pourtant » est soutenu par la concession de la source (« bien qu'ayant individuellement des capacités cognitives limitées, sont capables collectivement ») : conforme, pas du remplissage",
+    "fourmis réelles (cartes 1 et 3 à 6 : expériences de 1989, phéromones, stigmergie, rétroactions) distinctes de l'algorithme (cartes 2 et 7 à 18) ; la carte 8 dit explicitement « Dans l'algorithme »",
+    "carte 11 : ρ est donné comme « un paramètre de réglage », comme dans la source, et pas comme un taux d'évaporation",
+    "carte 12 : « solutions quasi optimales » conforme ; carte 15 garde « pour certaines versions » pour la preuve de convergence",
+    "image img1 (Safari ants.jpg, vignette 500 px vérifiée : colonne de fourmis au sol) : sujet conforme en couverture et en carte 3, crédits identiques à la source",
+    "aucune autre histoire de content/stories/ sur ce sujet",
+    "longueur : 18 cartes, 1 187 mots (1 184 avant correction)"
+  ]
+}
