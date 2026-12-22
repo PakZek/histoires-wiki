@@ -1,6 +1,7 @@
 # histoires-wiki
 
-Mini-histoires de ~5 minutes tirées des articles labellisés de Wikipédia FR,
+Mini-histoires de ~5 minutes tirées des articles labellisés de Wikipédia FR (et, pour les
+thèmes peu couverts, d'articles non labellisés qui passent un contrôle de qualité),
 lues en cartes verticales dans une app Android.
 
 - `content/` : histoires publiées (JSON) lues par l'app.
@@ -16,6 +17,7 @@ Wikimedia limite les IP de cloud partagées : lance la collecte depuis ta machin
 pip install -r pipeline/requirements.txt
 python pipeline/fetch_articles.py --nombre 25 --graine 1   # tirage parmi AdQ + BA
 python pipeline/fetch_articles.py --titres "Tour Eiffel"   # articles précis
+python pipeline/fetch_articles.py --non-labellises --titres "Anonymous (collectif)"   # non labellisé, contrôlé
 ```
 
 Chaque article retenu est figé dans `pipeline/sources/<id>.json` (texte nettoyé,

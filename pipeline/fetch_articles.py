@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Collecte des articles labellisés de Wikipédia FR vers pipeline/sources/<id>.json.
+"""Collecte des articles de Wikipédia FR vers pipeline/sources/<id>.json.
+
+Par défaut, seuls les articles labellisés (AdQ, BA) sont retenus. Avec --non-labellises,
+un article non labellisé demandé par --titres est accepté s'il passe un contrôle de
+qualité (longueur, densité de références, pas de bandeau d'avertissement).
 
 Pour chaque article retenu, le fichier source fige :
 - le texte brut nettoyé (sans notes, références, liens externes…) ;
@@ -13,6 +17,7 @@ Exemples :
     python pipeline/fetch_articles.py --nombre 25
     python pipeline/fetch_articles.py --titres "Tour Eiffel" "Lascaux"
     python pipeline/fetch_articles.py --nombre 5 --labels adq --graine 7
+    python pipeline/fetch_articles.py --non-labellises --titres "Stuxnet"
 """
 
 from __future__ import annotations
@@ -63,6 +68,30 @@ SECTIONS_EXCLUES = {
     "lien externe",
     "galerie",
 }
+
+# Contrôle des articles non labellisés : à défaut de relecture par la communauté, on exige
+# un article long, dense en références, sans bandeau ni passage douteux en nombre.
+MIN_MOTS_NON_LABELLISE = 2500
+MOTS_PAR_REFERENCE_MAX = 150  # au moins une référence pour 150 mots
+MAX_REFERENCES_NECESSAIRES = 3
+# Catégories de maintenance posées par les bandeaux d'avertissement (comparaison en minuscules).
+BANDEAUX_REFUSES = (
+    "à sourcer",
+    "manquant de références",
+    "non neutre",
+    "neutralité",
+    "partialité",
+    "travail inédit",
+    "à recycler",
+    "à vérifier",
+    "admissibilité",
+    "promotionnel",
+    "publicitaire",
+)
+_REFERENCE = re.compile(r"<ref[\s>/]|\{\{\s*(?:sfn|harvsp|harvnb)\b", re.IGNORECASE)
+_REFERENCE_NECESSAIRE = re.compile(
+    r"\{\{\s*(?:référence nécessaire|refnec|réf nec|ref nec|citation nécessaire)\s*[|}]", re.IGNORECASE
+)
 
 MIN_MOTS_DEFAUT = 1500  # assez de matière pour 5 min de lecture
 MAX_MOTS_DEFAUT = 15000  # au-delà, la condensation devient trop sélective
@@ -201,6 +230,48 @@ def recuperer_article(client: ClientWiki, titre: str) -> dict | None:
     }
 
 
+def controler_qualite(client: ClientWiki, titre: str) -> dict:
+    """Label, nombre de références et bandeaux d'avertissement, lus dans le wikitexte."""
+    donnees = client.appeler(
+        {
+            "action": "query",
+            "titles": titre,
+            "redirects": "1",
+            "prop": "revisions|categories",
+            "rvprop": "content",
+            "rvslots": "main",
+            "cllimit": "max",
+        }
+    )
+    pages = donnees.get("query", {}).get("pages", [])
+    page = pages[0] if pages else {}
+    revisions = page.get("revisions") or [{}]
+    wikitexte = revisions[0].get("slots", {}).get("main", {}).get("content", "")
+    categories = [c["title"].removeprefix("Catégorie:") for c in page.get("categories", [])]
+    label = "adq" if "Article de qualité" in categories else "ba" if "Bon article" in categories else None
+    return {
+        "label": label,
+        "nb_references": len(_REFERENCE.findall(wikitexte)),
+        "references_necessaires": len(_REFERENCE_NECESSAIRE.findall(wikitexte)),
+        "bandeaux": sorted(c for c in categories if any(b in c.lower() for b in BANDEAUX_REFUSES)),
+    }
+
+
+def refus_qualite(qualite: dict, nb_mots: int) -> str | None:
+    """Raison de refuser un article non labellisé, ou None s'il passe le contrôle."""
+    if qualite["label"]:
+        return None
+    if nb_mots < MIN_MOTS_NON_LABELLISE:
+        return f"non labellisé et {nb_mots} mots (minimum {MIN_MOTS_NON_LABELLISE})"
+    if qualite["bandeaux"]:
+        return "bandeau : " + ", ".join(qualite["bandeaux"])
+    if qualite["references_necessaires"] > MAX_REFERENCES_NECESSAIRES:
+        return f"{qualite['references_necessaires']} « référence nécessaire » (maximum {MAX_REFERENCES_NECESSAIRES})"
+    if qualite["nb_references"] * MOTS_PAR_REFERENCE_MAX < nb_mots:
+        return f"{qualite['nb_references']} références pour {nb_mots} mots (minimum 1 pour {MOTS_PAR_REFERENCE_MAX})"
+    return None
+
+
 def nettoyer_texte(extrait: str) -> str:
     """Coupe les sections de fin (notes, références…) et normalise les blancs."""
     lignes_gardees: list[str] = []
@@ -318,9 +389,11 @@ def slugifier(titre: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", ascii_.lower()).strip("-")
 
 
-def construire_source(article: dict, texte: str, images: list[dict], label: str | None) -> dict:
+def construire_source(
+    article: dict, texte: str, images: list[dict], label: str | None, qualite: dict | None = None
+) -> dict:
     titre = article["titre"]
-    return {
+    source = {
         "id": slugifier(titre),
         "titre": titre,
         "url": "https://fr.wikipedia.org/wiki/" + urllib.parse.quote(titre.replace(" ", "_")),
@@ -331,6 +404,9 @@ def construire_source(article: dict, texte: str, images: list[dict], label: str 
         "texte": texte,
         "images": images,
     }
+    if qualite is not None:
+        source["qualite"] = {k: v for k, v in qualite.items() if k != "label"}
+    return source
 
 
 def collecter(
@@ -339,6 +415,7 @@ def collecter(
     label: str | None,
     min_mots: int,
     max_mots: int,
+    non_labellises: bool = False,
 ) -> tuple[dict | None, str]:
     """Retourne (source, raison). source vaut None si l'article est écarté."""
     article = recuperer_article(client, titre)
@@ -348,8 +425,22 @@ def collecter(
     nb_mots = compter_mots(texte)
     if not min_mots <= nb_mots <= max_mots:
         return None, f"{nb_mots} mots (bornes {min_mots}-{max_mots})"
+    qualite = None
+    if label is None:  # titre demandé : label inconnu, on le lit sur l'article
+        qualite = controler_qualite(client, article["titre"])
+        label = qualite["label"]
+        if label is None:
+            if not non_labellises:
+                return None, "non labellisé (accepter avec --non-labellises)"
+            refus = refus_qualite(qualite, nb_mots)
+            if refus:
+                return None, refus
     images = filtrer_images(recuperer_images(client, article["titre"]), article["image_principale"])
-    return construire_source(article, texte, images, label), f"{nb_mots} mots, {len(images)} image(s)"
+    etiquette = label or f"non labellisé, {qualite['nb_references']} réf."
+    return (
+        construire_source(article, texte, images, label, qualite),
+        f"{nb_mots} mots, {len(images)} image(s), {etiquette}",
+    )
 
 
 def ecrire_source(source: dict, dossier: Path) -> Path:
@@ -370,6 +461,11 @@ def main(argv: list[str] | None = None, client: ClientWiki | None = None) -> int
     parser.add_argument("--sortie", type=Path, default=DOSSIER_SOURCES)
     parser.add_argument("--forcer", action="store_true", help="réécrire les sources déjà présentes")
     parser.add_argument("--pause", type=float, default=1.0, help="secondes entre deux requêtes")
+    parser.add_argument(
+        "--non-labellises",
+        action="store_true",
+        help="avec --titres : accepter un article non labellisé s'il passe le contrôle de qualité",
+    )
     args = parser.parse_args(argv)
 
     client = client or ClientWiki(pause=args.pause)
@@ -401,7 +497,7 @@ def main(argv: list[str] | None = None, client: ClientWiki | None = None) -> int
                 objectif -= 1  # titre demandé explicitement et déjà présent : rien à faire
             continue
         try:
-            source, raison = collecter(client, titre, label, args.min_mots, args.max_mots)
+            source, raison = collecter(client, titre, label, args.min_mots, args.max_mots, args.non_labellises)
         except ErreurWiki as exc:
             print(f"✗ {titre} : {exc}", file=sys.stderr)
             continue

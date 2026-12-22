@@ -75,6 +75,16 @@ contiennent parfois des erreurs (âge impossible, nom mal écrit, faute qui chan
   repose sur l'une des deux lectures. Formule autrement ou choisis un autre fait.
 - Dans l'extrait, en revanche, la faute reste telle quelle : c'est une citation.
 
+**Article non labellisé** (`label` vaut `null` et la source a un champ `qualite`) : il a passé un
+contrôle automatique (longueur, références, aucun bandeau) mais pas la relecture d'un label.
+Les marques « référence nécessaire » ne figurent pas dans le texte figé. Sois plus prudent :
+- un chiffre, une attribution ou un jugement que la source ne rattache à personne ne sert ni
+  d'accroche ni de titre ;
+- une accusation (qui a piraté, qui est responsable) garde exactement le degré de certitude et
+  l'attribution de la source (« attribué par… à », « soupçonné ») ;
+- sur un sujet récent, écris le présent de narration pour l'époque racontée, et ne présente pas
+  comme actuel un état que la source date.
+
 ## L'extrait source de chaque carte
 
 Chaque carte porte un `extrait_source` : le passage de la source qui prouve ce que dit la carte.

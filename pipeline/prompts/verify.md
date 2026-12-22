@@ -71,6 +71,10 @@ Seuils :
   seulement le lecteur moins informé n'en est pas une (note-la dans `remarques` si utile).
 - **Fait contesté** : une anecdote dont la source doute doit garder ce doute, et ne doit
   servir ni d'accroche ni de titre.
+- **Article non labellisé** (`label` à `null`, champ `qualite` dans la source) : contrôle avec
+  une rigueur accrue les accusations et attributions (qui a fait quoi, avec quelle certitude),
+  les chiffres sans auteur et l'accroche. Un fait que la source avance sans l'attribuer, s'il
+  est grave (culpabilité, nombre de victimes, montant), ne doit pas devenir accroche ou titre.
 - **Titre** : promet-il ce que l'histoire tient, sans exagérer ? Ne présente-t-il pas comme
   propre au sujet un trait que la source attribue à tout un groupe ?
 - **Accroche et fin** : la carte 1 et la dernière carte respectent-elles les mêmes règles que

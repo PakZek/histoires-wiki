@@ -63,8 +63,9 @@ def image(titre, *, repo="shared", mime="image/jpeg", largeur=2000, licence="CC 
 class FausseAPI:
     """Remplace urllib.request.urlopen : route selon les paramètres de la requête."""
 
-    def __init__(self, membres=None, articles=None, images=None, erreurs_http=0):
+    def __init__(self, membres=None, articles=None, images=None, erreurs_http=0, qualite=None):
         self.membres = membres or {}
+        self.qualite = qualite or {}
         self.articles = articles or {}
         self.images = images or {}
         self.erreurs_http = erreurs_http
@@ -100,6 +101,14 @@ class FausseAPI:
                 return reponse
             return {"query": {"pages": lots}}
         titre = p.get("titles")
+        if p.get("rvprop") == "content":
+            # Contrôle de qualité : par défaut, un bon article bien référencé.
+            categories, wikitexte = self.qualite.get(titre, (["Bon article"], "<ref>a</ref>" * 50))
+            return {"query": {"pages": [{
+                "title": titre,
+                "revisions": [{"slots": {"main": {"content": wikitexte}}}],
+                "categories": [{"title": "Catégorie:" + c} for c in categories],
+            }]}}
         if titre is None:
             return {"batchcomplete": True}
         if titre not in self.articles:
@@ -349,3 +358,55 @@ def test_parametres_de_suivi_retires():
     img = image("Fichier:A.jpg")
     img["imageinfo"][0]["thumburl"] += "?utm_source=fr.wikipedia.org&utm_campaign=imageinfo"
     assert "?" not in fa.filtrer_images([img], None)[0]["url"]
+
+
+# --- articles non labellisés --------------------------------------------------
+
+LONG = "== Histoire ==\n" + "Le ver se propage sur le réseau en quelques heures seulement. " * 300
+
+
+def test_qualite_lit_label_references_et_bandeaux():
+    wikitexte = '<ref name="a">x</ref> <ref name="a"/> {{sfn|Dupont|2001}} {{Référence nécessaire|date=2020}} {{refnec}}'
+    api = FausseAPI(qualite={"Ver": (["Bon article", "Article à sourcer", "Portail:Informatique"], wikitexte)})
+    q = fa.controler_qualite(client(api), "Ver")
+    assert q == {"label": "ba", "nb_references": 3, "references_necessaires": 2, "bandeaux": ["Article à sourcer"]}
+
+
+@pytest.mark.parametrize(
+    "qualite, nb_mots, motif",
+    [
+        ({"label": "ba", "nb_references": 0, "references_necessaires": 9, "bandeaux": ["Article à sourcer"]}, 100, None),
+        ({"label": None, "nb_references": 100, "references_necessaires": 0, "bandeaux": []}, 2000, "minimum 2500"),
+        ({"label": None, "nb_references": 100, "references_necessaires": 0, "bandeaux": ["Article non neutre"]}, 3000, "bandeau"),
+        ({"label": None, "nb_references": 100, "references_necessaires": 4, "bandeaux": []}, 3000, "référence nécessaire"),
+        ({"label": None, "nb_references": 19, "references_necessaires": 0, "bandeaux": []}, 3000, "19 références"),
+        ({"label": None, "nb_references": 20, "references_necessaires": 3, "bandeaux": []}, 3000, None),
+    ],
+)
+def test_refus_qualite(qualite, nb_mots, motif):
+    refus = fa.refus_qualite(qualite, nb_mots)
+    assert (refus is None) if motif is None else (motif in refus)
+
+
+def test_non_labellise_refuse_sans_option(tmp_path):
+    api = FausseAPI(articles={"Ver": article("Ver", extrait=LONG)}, qualite={"Ver": ([], "<ref>a</ref>" * 50)})
+    assert fa.main(["--titres", "Ver", "--sortie", str(tmp_path)], client=client(api)) == 1
+    assert not (tmp_path / "ver.json").exists()
+
+
+def test_non_labellise_accepte_avec_option_et_qualite_enregistree(tmp_path):
+    api = FausseAPI(
+        articles={"Ver": article("Ver", extrait=LONG)},
+        qualite={"Ver": (["Portail:Sécurité informatique"], "<ref>a</ref>" * 50)},
+        images={"Ver": [image("Fichier:Tour_Eiffel.jpg")]},
+    )
+    assert fa.main(["--non-labellises", "--titres", "Ver", "--sortie", str(tmp_path)], client=client(api)) == 0
+    source = json.loads((tmp_path / "ver.json").read_text(encoding="utf-8"))
+    assert source["label"] is None
+    assert source["qualite"] == {"nb_references": 50, "references_necessaires": 0, "bandeaux": []}
+
+
+def test_label_lu_sur_article_demande(tmp_path):
+    api = FausseAPI(articles={"Ver": article("Ver", extrait=LONG)}, qualite={"Ver": (["Article de qualité"], "")})
+    assert fa.main(["--titres", "Ver", "--sortie", str(tmp_path)], client=client(api)) == 0
+    assert json.loads((tmp_path / "ver.json").read_text(encoding="utf-8"))["label"] == "adq"
