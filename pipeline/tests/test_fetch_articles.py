@@ -376,7 +376,7 @@ def test_qualite_lit_label_references_et_bandeaux():
     "qualite, nb_mots, motif",
     [
         ({"label": "ba", "nb_references": 0, "references_necessaires": 9, "bandeaux": ["Article à sourcer"]}, 100, None),
-        ({"label": None, "nb_references": 100, "references_necessaires": 0, "bandeaux": []}, 2000, "minimum 2500"),
+        ({"label": None, "nb_references": 100, "references_necessaires": 0, "bandeaux": []}, 1700, "minimum 1800"),
         ({"label": None, "nb_references": 100, "references_necessaires": 0, "bandeaux": ["Article non neutre"]}, 3000, "bandeau"),
         ({"label": None, "nb_references": 100, "references_necessaires": 4, "bandeaux": []}, 3000, "référence nécessaire"),
         ({"label": None, "nb_references": 19, "references_necessaires": 0, "bandeaux": []}, 3000, "19 références"),

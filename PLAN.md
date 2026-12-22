@@ -8,7 +8,7 @@
 | Axe | Choix |
 |---|---|
 | Usage | Perso / MVP, publication éventuelle plus tard |
-| Source | Wikipédia FR, articles labellisés (AdQ + Bons articles) ; non labellisés acceptés sur demande s'ils passent le contrôle de `fetch_articles.py --non-labellises` (≥ 2 500 mots, ≥ 1 réf./150 mots, ≤ 3 « réf. nécessaire », aucun bandeau) |
+| Source | Wikipédia FR, articles labellisés (AdQ + Bons articles) ; non labellisés acceptés sur demande s'ils passent le contrôle de `fetch_articles.py --non-labellises` (≥ 1 800 mots, ≥ 1 réf./150 mots, ≤ 3 « réf. nécessaire », aucun bandeau) |
 | Ton | Vulgarisation fidèle, zéro invention |
 | Génération | À l'avance, sessions Claude Code (abonnement), pas d'API payante |
 | Contrôle | Citation source par carte + vérif mécanique + 2e passe Claude + relecture 1/5 |

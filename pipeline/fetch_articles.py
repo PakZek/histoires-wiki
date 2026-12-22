@@ -71,7 +71,7 @@ SECTIONS_EXCLUES = {
 
 # Contrôle des articles non labellisés : à défaut de relecture par la communauté, on exige
 # un article long, dense en références, sans bandeau ni passage douteux en nombre.
-MIN_MOTS_NON_LABELLISE = 2500
+MIN_MOTS_NON_LABELLISE = 1800
 MOTS_PAR_REFERENCE_MAX = 150  # au moins une référence pour 150 mots
 MAX_REFERENCES_NECESSAIRES = 3
 # Catégories de maintenance posées par les bandeaux d'avertissement (comparaison en minuscules).
