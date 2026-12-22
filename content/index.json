@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -136,6 +136,14 @@
       "duree_min": 5,
       "nb_cartes": 19,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/MatinCatastrophedOstende.jpg/1280px-MatinCatastrophedOstende.jpg"
+    },
+    {
+      "id": "air-cobot",
+      "titre": "Air-Cobot, le projet français d'un robot collaboratif pour inspecter les avions",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/AFI_03_2016_Air-Cobot_in_hangar.png"
     },
     {
       "id": "match-alphago-lee-sedol",

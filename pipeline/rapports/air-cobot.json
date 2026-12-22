@@ -1,0 +1,74 @@
+{
+  "id": "air-cobot",
+  "revision_wiki": 240442178,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "Référent sans antécédent : « Le robot mobile du projet est un cobot » ; aucun projet n'est nommé dans la carte, et l'accroche commence par le diagnostic envoyé au pilote ; seul le titre nomme Air-Cobot, alors que la source rattache le mot « cobot » au nom du projet (« Comme le nom du projet l'indique »). Ce n'est pas du remplissage ; l'ordre (diagnostic en tête) n'induit pas d'idée fausse.",
+      "action": "correction minimale : « Le robot mobile du projet Air-Cobot est un cobot » ; accroche gardée en tête ; extrait inchangé"
+    },
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "Rattachement : « Armines et à l'Institut Clément Ader (ICA), de l'École nationale supérieure des mines d'Albi-Carmaux » ; la virgule ajoutée fait porter « de l'École… » sur les deux partenaires, alors que la source écrit « l'Institut Clément Ader (ICA) de l'École… » sans virgule. « Dans le projet » et « La navigation autonome, elle, est l'affaire du » ne sont pas du remplissage au sens de verify.md : ces tournures n'ajoutent ni appréciation, ni commentaire, ni insistance, ni fait ; ce sont des reformulations neutres de « sont chargés du » et « s'occupe de ».",
+      "action": "virgule retirée ; extrait inchangé ; tournures gardées (la carte resterait sous 45 mots sans elles)"
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu : « le robot doit le détecter pour connaître sa pose, position et orientation, par rapport à lui » ; « sa » et « lui » peuvent se lire comme la pose de l'avion par rapport au robot, alors que la source dit la pose du robot « par rapport à l'aéronef ». Ce n'est pas du remplissage.",
+      "action": "texte : « pour connaître sa propre pose (position et orientation) par rapport à l'avion » ; extrait inchangé"
+    },
+    {
+      "numero": 15,
+      "verdict": "extrait_incomplet",
+      "probleme": "« Face aux obstacles, détection et suivi sont plus aisés dans la nappe laser 2D » : l'extrait commence à « La détection et le suivi sont plus aisés… » ; c'est la phrase précédente, hors extrait, qui dit qu'il s'agit de détecter, suivre et identifier les obstacles avec les lasers et les caméras. Texte fidèle ; ce n'est pas du remplissage.",
+      "action": "extrait étendu au début du paragraphe (« Dans les deux modes de navigation, Air-Cobot est également capable de détecter, suivre, identifier et éviter les obstacles… ») ; texte inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "« Air-Cobot est présenté comme le premier robot roulant d'inspection visuelle des avions »",
+      "raison": "superlatif ; son omission est prudente et ne fausse pas le sujet"
+    },
+    {
+      "sujet": "autres solutions d'inspection (Robair, drones d'EasyJet, de Donecle, projet Aircam d'Airbus)",
+      "raison": "hors du fil ; l'histoire ne prétend pas qu'Air-Cobot soit seul ou le premier"
+    },
+    {
+      "sujet": "hangar du futur d'Airbus Group à Singapour (2016), où Air-Cobot doit compléter l'analyse",
+      "raison": "suite prévue du projet ; la coupe laisse le lecteur moins informé sans lui donner une idée fausse"
+    },
+    {
+      "sujet": "navigation extérieure par GPS dans des couloirs dédiés, alertes à l'opérateur en zone interdite ou en excès de vitesse",
+      "raison": "le géorepérage et le GPS sont mentionnés (cartes 6, 8, 10) ; coupe sans distorsion"
+    },
+    {
+      "sujet": "objectifs attendus (fiabilité et répétabilité, réduction des temps d'inspection, sécurité) et financeurs",
+      "raison": "hors du fil technique ; la carte 2 garde le but annoncé au futur (« pourra être mise à jour »), sans le présenter comme atteint"
+    },
+    {
+      "sujet": "acquisitions laser ciblées envisagées (cale devant un train, loquets de turboréacteurs), optimisation du temps de calcul par circuits logiques programmables",
+      "raison": "détails techniques ; leur absence ne fausse pas le sujet"
+    }
+  ],
+  "erreurs_source": [
+    "« présentées dans dix-sept conférences » alors que la liste de la source compte 18 conférences (2 sans actes et 16 avec actes) ; l'histoire ne reprend pas ce nombre",
+    "« des informations sur sa forme, sa taille et sa profondeur » : possessif singulier pour « les défauts » ; la carte 17 écrit « la forme, la taille et la profondeur », ce qui évite l'erreur"
+  ],
+  "remarques": [
+    "Aucun résultat d'essai chiffré dans la source ; l'histoire n'en suggère pas. Les objectifs et prévisions gardent leur mode : « a pour objectif » (carte 3), « pourra » (carte 2), « sont envisagées », « est à l'étude » (carte 14), « coûterait », « envisage », « pourrait » (carte 20).",
+    "Techniques contrôlées une à une contre leurs extraits (navigation en deux phases, marquages au sol, suivi de personne, recalage 3D, localisation laser 2D, amers visuels et SURF, SLAM, évitement, inspection PTZ et scanner) : aucun glissement.",
+    "Images vérifiées sur les vignettes de 500 px (thumb.wikimedia.org, une requête refusée par un 429 puis acceptée au second essai) : img1 (couverture et carte 7) montre la plateforme d'Air-Cobot en hangar ; img7 (carte 2) un opérateur sur nacelle à l'empennage d'un Q400, inspection humaine générique ; img13 (carte 11) le recalage d'un nuage de points laser sur le modèle de l'avion ; img2 (carte 12) le robot sous un A320. Auteur, licence et page Commons identiques à la source ; aucun droit de tiers.",
+    "Longueur après correction : 20 cartes, 1 160 mots (+2), duree_min 5 inchangée."
+  ]
+}
