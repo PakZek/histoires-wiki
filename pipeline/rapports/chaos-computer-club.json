@@ -1,0 +1,83 @@
+{
+  "id": "chaos-computer-club",
+  "revision_wiki": 234549320,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 4,
+      "verdict": "extrait_incomplet",
+      "probleme": "L'extrait commence au milieu d'une phrase (« reposent sur les principes… ») : le sujet (« Les activités et la philosophie du Chaos Computer Club ») est coupé, donc « Le club suit les principes » n'est pas couvert par l'extrait. Ce n'est pas du remplissage ; le texte est fidèle.",
+      "action": "extrait étendu au début de la phrase (« Les activités et la philosophie du Chaos Computer Club reposent sur… ») ; texte inchangé"
+    },
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "« Le lundi, une conférence de presse est convoquée » tranche une contradiction de la source : « L'argent sera retourné le lendemain » (Histoire) contre « Le lundi, une conférence de presse est convoquée et l'argent restitué » (Piratage du BTX). Référent ambigu secondaire : « Ce piratage […] le fait connaître » peut renvoyer au BTX autant qu'au club. Ce n'est pas du remplissage.",
+      "action": "texte réécrit avec ce que disent les deux passages : « Une conférence de presse est ensuite convoquée » ; « fait connaître le club auprès du grand public » ; extrait inchangé"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "« Un autre membre développe un rootkit pour l'exploiter » : finalité ajoutée (connecteur « pour ») ; la source dit « un rootkit permettant de l'exploiter » (capacité, pas intention). Ce n'est pas du remplissage.",
+      "action": "texte réécrit : « un rootkit permettant de l'exploiter » ; extrait inchangé"
+    },
+    {
+      "numero": 13,
+      "verdict": "extrait_incomplet",
+      "probleme": "« selon le club, il est possible de modifier le décompte des voix » est dans la source, mais hors de l'extrait, qui s'arrête à « PC-Wahl, le logiciel de comptage des votes. ». Ce n'est pas du remplissage. Le retour en 2006 après l'affaire KGB n'est pas trompeur : la carte renvoie explicitement aux machines reprogrammées pour les échecs de la carte 1, sans lien de temps ou de cause avec les cartes 9 à 12.",
+      "action": "extrait étendu à la phrase suivante (« Selon le club, les « principes élémentaires de sécurité informatique ne sont pas respectés » au point qu'il est possible de modifier le décompte des voix. ») ; texte inchangé"
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu : « Le ministre de l'Intérieur appelle les Länder… » (2011) sans nom, alors que la carte 14 a présenté « Wolfgang Schäuble, ministre de l'Intérieur » (2008) : le lecteur peut les confondre ; la source nomme Hans-Peter Friedrich. De plus, l'extrait commence au milieu d'une phrase (« son utilisation… ») et coupe l'antécédent de « son » ainsi que « Si le recours à un logiciel espion par les autorités n'est pas prohibé en soi ». La nuance n'est pas perdue dans le texte (« strictement encadré », « le réserve à des circonstances exceptionnelles » disent bien que l'usage est permis sous conditions). Ce n'est pas du remplissage.",
+      "action": "texte : « Le ministre de l'Intérieur Hans-Peter Friedrich appelle » ; extrait étendu au début de la phrase (« Si le recours à un logiciel espion par les autorités n'est pas prohibé en soi, son utilisation… »)"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "en 1986, l'équipe de Koch s'attaque aussi à Philips France et SGS-Thomson",
+      "raison": "la carte 11 présente l'intrusion chez Philips France comme une accusation contre Wernéry, sans la lui imputer, et la carte 10 dit déjà que les services confondent les groupes ; la coupe laisse le lecteur moins informé sans lui donner une idée fausse"
+    },
+    {
+      "sujet": "juin 1988 : le JPL accuse d'abord le CCC avant de préciser que la méthode est différente",
+      "raison": "aucune carte n'impute ce piratage au club ; hors du fil"
+    },
+    {
+      "sujet": "arrestation de Bach et Handel, pris par la DGSE pour des membres du CCC",
+      "raison": "la carte 10 rend déjà compte de la confusion entre VAXBusters et CCC"
+    },
+    {
+      "sujet": "controverses internes (exclusion puis réhabilitation de Daniel Domscheit-Berg, démission d'Andy Müller-Maguhn, mort de Boris Floricic « Tron »)",
+      "raison": "hors du fil des actions racontées ; ne change pas l'idée du sujet"
+    },
+    {
+      "sujet": "CCC France, faux groupe monté pour la DST",
+      "raison": "hors du fil ; ne concerne pas le club allemand"
+    },
+    {
+      "sujet": "2018 : tromperie des systèmes de reconnaissance veineuse",
+      "raison": "coupe qui laisse le lecteur moins informé ; les cartes 14 à 16 couvrent déjà la biométrie"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « L'argent sera retourné le lendemain » (Histoire) contre « Le lundi, une conférence de presse est convoquée et l'argent restitué » (Piratage du BTX)",
+    "tension : « Bien qu'aucun des pirates en question ne soit membre du Chaos Computer Club » (Piratage du KGB) contre la section Philosophie, qui cite Hans Hübner, protagoniste de l'affaire, juste après « ces principes offrent des lignes directrices aux membres du CCC. Ainsi, lorsque Hans Hübner… » ; l'histoire ne présente pas Hübner comme membre",
+    "référent flou : « les services de renseignements perçoivent les deux groupes comme étant une seule entité » suit un paragraphe sur les pirates de Hanovre, puis la phrase suivante parle des « VAXBusters et le CCC »",
+    "coquille : « Waw Holland » pour Wau Holland (Histoire)"
+  ],
+  "remarques": [
+    "Article non labellisé : accroche et titre vérifiés ; la carte 1 garde « le CCC affirme », le défi du constructeur et « Un mois plus tard », mot pour mot ; le titre est soutenu par « la démonstration effectuée par le club ».",
+    "Affaire KGB : aucune carte ne présente Koch, Hübner, les pirates de Hanovre ou les VAXBusters comme membres du CCC ; la carte 10 reprend « Aucun des pirates en question n'est membre » et la carte 12 « des liens […] ténus ».",
+    "Attributions : la déclaration de 1987 sur la NASA (« le club déclare »), le contournement de Touch ID (« Krissler annonce »), PC-Wahl et l'illégalité de R2D2 (« selon le club ») gardent leur attribution ; l'installation à la douane garde son conditionnel.",
+    "Images : img3 (lettres CCC sur le mur Blinkenlights, 22C3), couverture seulement ; img4 (terminal BTX de la Bundespost), carte 5 ; img9 (carte MILNET de mars 1986, document d'époque), carte 9 ; img5, carte 18 : figurine de cheval de Troie aux couleurs allemandes ; selon Commons, il s'agit d'une représentation du Bundestrojaner par le CCC datée de mai 2007, donc antérieure au logiciel de 2011. Elle est gardée parce qu'on voit tout de suite que c'est un symbole du nom « Bundestrojaner », pas une image du logiciel ni une scène de 2011. Auteurs, licences et pages Commons sont identiques à la source.",
+    "Corrections sans allongement : 20 cartes, 1 186 mots (1 183 avant)."
+  ]
+}

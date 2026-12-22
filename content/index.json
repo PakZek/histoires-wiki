@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -160,6 +160,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/PlayStation_Network_logo.png"
+    },
+    {
+      "id": "chaos-computer-club",
+      "titre": "Chaos Computer Club : les hackers qui ont fait jouer des machines à voter aux échecs",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Blinkenlights_CCC_at_22C3.jpg/1280px-Blinkenlights_CCC_at_22C3.jpg"
     },
     {
       "id": "hitchbot",
