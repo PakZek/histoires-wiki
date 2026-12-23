@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -280,6 +280,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Poland_Bydgoszcz_Rejewski_monument.jpg/1280px-Poland_Bydgoszcz_Rejewski_monument.jpg"
+    },
+    {
+      "id": "openai",
+      "titre": "OpenAI : du laboratoire à but non lucratif à l'entreprise",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pioneer_Building%2C_San_Francisco_%282019%29_-1.jpg/1280px-Pioneer_Building%2C_San_Francisco_%282019%29_-1.jpg"
     },
     {
       "id": "pegasus-logiciel-espion",

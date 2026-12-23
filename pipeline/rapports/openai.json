@@ -1,0 +1,116 @@
+{
+  "id": "openai",
+  "revision_wiki": 242590873,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "« Créée en 2015 sous le nom d'OpenAI, Inc., l'organisation à but non lucratif » : nom contredit par Structure (« La filiale à but lucratif plafonné OpenAI, Inc. devient… ») ; « quitte le conseil d'administration, après avoir tenté de convaincre Altman de laisser Tesla acheter OpenAI » ne retient qu'une des deux versions du départ de Musk (Débuts : « à la suite d'un conflit de direction ») ; première phrase redondante avec la carte 2",
+      "action": "carte supprimée ; seul le fait commun aux deux versions (« En 2018, Elon Musk quitte OpenAI ») est fusionné dans l'ancienne carte 8"
+    },
+    {
+      "numero": 8,
+      "verdict": "imprecis",
+      "probleme": "« OpenAI adopte un statut à but lucratif plafonné » tranche pour la version « l'association devient une entreprise » contre « elle a créé OpenAI Global, LLC, une filiale à profit plafonné » ; « lorsque la société commercialisera », privé de « avec l'organisme », peut se rattacher à Microsoft",
+      "action": "« se dote d'une structure à but lucratif plafonné » (admis par les deux versions), « partenariat privilégié avec OpenAI » ; départ de Musk en 2018 ajouté, extrait étendu à la phrase précédente"
+    },
+    {
+      "numero": 9,
+      "verdict": "imprecis",
+      "probleme": "« En 2019, OpenAI crée une filiale à profit plafonné, OpenAI Global, LLC » : autre version du statut de 2019 et nom contredit par Structure ; lue après la carte 8, l'histoire présente les deux versions comme deux événements successifs",
+      "action": "phrase retirée ; carte réduite à la critique (« La structure à profit plafonné, le partenariat avec Microsoft… ») et extrait raccourci à partir de « La création de cette filiale »"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "« Greg Brockman, président d'OpenAI, perd son poste de président du conseil d'administration » tranche pour « est également destitué » contre « annonce son départ comme président du conseil d'administration » (section 2023)",
+      "action": "« cesse aussi d'être président du conseil d'administration »"
+    },
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "« Le conseil d'administration contacte Dario Amodei… Amodei décline les deux offres » : le présent date au 19 novembre un contact que la source rapporte au passé composé, sans date",
+      "action": "« a contacté », « Le but était », « a décliné »"
+    },
+    {
+      "numero": 13,
+      "verdict": "imprecis",
+      "probleme": "« si le conseil d'administration ne réembauche pas Altman comme PDG puis ne démissionne pas » corrige la condition mal formée de la source par une double négation ambiguë ; « signent » date la lettre au 20 novembre alors que la source dit « ont signé » sans date",
+      "action": "« ont signé une lettre ouverte : ils quitteraient leur emploi et rejoindraient Microsoft, à moins que le conseil d'administration ne réembauche Altman comme PDG puis ne démissionne »"
+    },
+    {
+      "numero": 18,
+      "verdict": "imprecis",
+      "probleme": "« évaluées à 135 milliards de dollars, OpenAI étant alors valorisée à 500 milliards » : chiffres sans auteur présentés comme faits ; « La fondation obtient près de 26 % du capital » appartient à une répartition incohérente (27 + 26 + 47 % = 100 %) ; l'extrait affichait les noms d'entités inversés par la source (« L'organisation à but non lucratif OpenAI Global, LLC »)",
+      "action": "extrait remplacé par le passage d'introduction (« À la suite d'une restructuration en octobre 2025… »), sans noms inversés ; valorisations et 26 % retirés ; engagement Azure de 250 milliards (engagement d'OpenAI) ajouté"
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "« OpenAI récuse ces accusations » : le présent après « En 2025 » date la réponse d'OpenAI ; la source dit « a récusé », sans date",
+      "action": "« OpenAI a récusé ces accusations »"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "accords de non-dénigrement imposés aux employés partants (2024)",
+      "raison": "controverse interne, hors du fil statut/gouvernance ; ne fausse pas le sujet"
+    },
+    {
+      "sujet": "usage militaire et contrat avec le département de la Défense (2024-2026), perçu par certains comme une trahison des idéaux fondateurs",
+      "raison": "fil distinct ; la dérive par rapport à la mission initiale est déjà rendue par les critiques de Musk, de Not For Private Gain et le procès"
+    },
+    {
+      "sujet": "statut de société d'intérêt public au Delaware « offre très peu de garanties »",
+      "raison": "jugement non attribué dans un article non labellisé ; l'histoire rapporte déjà les critiques et le débat sur la légalité"
+    },
+    {
+      "sujet": "la restructuration « pourrait offrir à Altman des parts de l'entreprise »",
+      "raison": "hypothèse non attribuée"
+    },
+    {
+      "sujet": "crainte d'une bulle financière autour de la valorisation (« certains analystes »)",
+      "raison": "la valorisation de 500 milliards n'est plus dans l'histoire"
+    },
+    {
+      "sujet": "départs de Murati, McGrew et Zoph (septembre 2024) après des rumeurs de changement de structure",
+      "raison": "simple juxtaposition temporelle dans la source ; le départ de chercheurs est déjà rendu par la carte sur Sutskever et Leike"
+    },
+    {
+      "sujet": "lancement de ChatGPT, Sama, RGPD, droit d'auteur",
+      "raison": "traités par l'histoire chatgpt ou hors du fil"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « En mars 2019, l'association devient une entreprise à but lucratif plafonné » (Débuts) contre « En 2019, elle a créé OpenAI Global, LLC, une filiale à profit plafonné » (Transition)",
+    "contradiction : « Elon Musk quitte OpenAI en 2018 à la suite d'un conflit de direction » (Débuts) contre « a quitté le conseil d'administration d'OpenAI, après avoir tenté de convaincre Altman de laisser Tesla acheter OpenAI » (Transition)",
+    "noms d'entités inversés : OpenAI, Inc. est l'organisation à but non lucratif et OpenAI Global, LLC l'entité à profit plafonné (2024, Transition), mais « L'organisation à but non lucratif OpenAI Global, LLC devient la fondation » et « La filiale à but lucratif plafonné OpenAI, Inc. devient… » (octobre 2025)",
+    "poste d'Altman : « directeur de l'information » (Bref départ, quatre occurrences, y compris pour Emmett Shear) contre « PDG » (section 2023 et retour du 21 novembre) ; l'erreur reste dans les extraits des cartes 9, 10 et 11 (nouvelle numérotation), car elle se trouve dans la phrase qui porte la date ou entre deux phrases nécessaires",
+    "contradiction : Brockman « est également destitué de son poste de président du conseil d'administration » (Bref départ) contre « annonce son départ comme président du conseil d'administration » (2023)",
+    "contradiction : après le retour, « Greg Brockman réintègre le conseil d'administration » (2023) contre « Brockman et Sutskever ne sont plus membres du conseil d'administration » (21 novembre)",
+    "contradiction : « Deux jours plus tard, Emmett Shear est annoncé… tandis qu'Altman et Brockman rejoignent les rangs de Microsoft » (2023) contre l'annonce de Nadella datée du 20 novembre et « Le partenariat n'a pas été certifié »",
+    "condition mal formée : « si le conseil d'administration ne réembauche pas Altman comme PDG puis démissionne »",
+    "répartition du capital : Microsoft 27 %, fondation « près de 26 % » et « 47 % reviennent aux salariés » font 100 %, sans part pour les autres investisseurs que cite la source (Thrive Capital, levée de 6,6 milliards en 2024)",
+    "valorisation de 500 milliards sans auteur dans Structure ; la section 2025 la rattache à « une vente d'actions dans le courant de l'été »",
+    "Jakub Pachocki figure parmi les chercheurs démissionnaires de novembre 2023 puis remplace Sutskever en mai 2024, sans mention d'un retour"
+  ],
+  "remarques": [
+    "Ancienne carte 6 fusionnée dans l'ancienne carte 8 : 19 cartes, 1 129 mots (contre 20 et 1 182).",
+    "La tentative de rachat d'OpenAI par Tesla (2018) n'est plus dans l'histoire : version unique du départ de Musk, non conciliable avec « conflit de direction » dans un seul extrait.",
+    "Carte 1 (offre de février 2025, 97 milliards, rejet unanime) conforme : le montant est celui de l'offre du consortium, et le rejet est rapporté au bon temps.",
+    "Départ d'Altman : le motif reste celui que cite le conseil (« un manque de confiance en lui ») ; rôle de Sutskever attribué à Kara Swisher et Alex Heath ; chronologie datée du 17 au 21 novembre 2023, sans conclusion.",
+    "Procès de Musk : griefs attribués à la plainte, réponse attribuée à OpenAI, aucune issue ni procès prévu en 2026 présenté comme actuel.",
+    "Images conservées : img1 (Pioneer Building, photo de 2019) décrit le lieu du siège initial ; img6 (portrait de Musk, domaine public, USAF) sur la carte de son offre ; img5 (portrait d'Altman à TechCrunch Disrupt) sur la carte des débuts, qui le nomme.",
+    "img5 : les métadonnées EXIF de la vignette portent « STEVE JENNINGS » et « 2019 Getty Images », alors que Commons crédite TechCrunch sous CC BY 2.0 ; le champ auteur ne mentionne pas de droits de tiers, image conservée, à surveiller.",
+    "L'API Commons a répondu 429 à deux reprises : dates de prise de vue non confirmées sur les pages Commons (vignettes thumb.wikimedia.org vues).",
+    "Aucune contradiction avec l'histoire chatgpt (OpenAI n'y apparaît que comme éditeur de ChatGPT, GPT-3 en 2020, Altman en 2025)."
+  ]
+}
