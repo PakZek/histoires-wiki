@@ -1,0 +1,63 @@
+{
+  "id": "geoffrey-hinton",
+  "revision_wiki": 241772152,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "nuance perdue sur le risque d'IA agissant contre l'intention des programmeurs : « chercher à gagner en pouvoir ou empêcher sa propre désactivation : de tels sous-objectifs sont généralement utiles pour atteindre des objectifs ultérieurs » omet « même si ce n'est pas l'intention des programmeurs » de la source",
+      "action": "texte réécrit au plus près de la source (« même si ce n'est pas l'intention des programmeurs, car ces sous-objectifs sont généralement utiles… »), attribution au discours rapporté (« Hinton déclare ») ; la phrase « nous devons réfléchir sérieusement… » déplacée en tête de la carte 13 pour tenir sous 75 mots ; extrait raccourci en conséquence"
+    },
+    {
+      "numero": 15,
+      "verdict": "imprecis",
+      "probleme": "« Sur l'emploi, Hinton change d'avis en 2023 » sans dire l'ancienne position : le lecteur ne peut pas comprendre le changement ; la source le précède de « Geoffrey Hinton explique avoir été longtemps trop optimiste quant aux effets économiques de l'IA » et de sa position de 2018 (remplacement des choses routinières)",
+      "action": "ancienne position ajoutée a minima (trop optimiste ; en 2018, remplacement des choses routinières), citation « bouleverseront à terme le marché du travail » rétablie entre guillemets, phrase finale sur l'enrichissement des riches retirée pour tenir sous 75 mots ; extrait étendu au paragraphe « Impacts économiques »"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "prises de position politiques (« Je suis socialiste », lettre de soutien au projet de loi SB1047 en 2024, critique du manque de volonté politique en 2025, IA agentique)",
+      "raison": "l'histoire couvre déjà les alertes de Hinton ; leur absence laisse le lecteur moins informé sans fausser le sujet"
+    },
+    {
+      "sujet": "interview BBC de début mai 2023 (chatbots « assez effrayants »)",
+      "raison": "redondant avec les alertes de 2023 déjà racontées"
+    },
+    {
+      "sujet": "« deuxième scientifique vivant le plus cité au monde »",
+      "raison": "superlatif non attribué dans un article non labellisé ; ne doit pas entrer dans le récit"
+    },
+    {
+      "sujet": "départ des États-Unis pour le Canada (désillusion de l'ère Reagan, opposition au financement militaire de l'IA)",
+      "raison": "hors du fil raconté, ne fausse pas le sujet"
+    },
+    {
+      "sujet": "études, autres distinctions (Princesse des Asturies 2022, Queen Elizabeth Prize 2025), doctorants encadrés, vie personnelle",
+      "raison": "hors du fil raconté"
+    }
+  ],
+  "erreurs_source": [
+    "deux libellés du motif du Nobel 2024 : « leurs découvertes fondamentales et inventions qui ont rendu possible l'apprentissage automatique et les réseaux de neurones artificiels » (introduction) contre « leurs découvertes et interventions fondamentales qui permettent l'apprentissage automatique avec des réseaux de neurones artificiels » (Distinctions) ; la carte 14 n'en cite aucun et s'en tient au communiqué du jury",
+    "faute de syntaxe dans la source : « Il explique qu'… , et exprimé des craintes » (auxiliaire manquant)",
+    "graphies variables : « Yann Le Cun » et « Yann LeCun » (Distinctions 2025)"
+  ],
+  "remarques": [
+    "Carte 11 conforme : « une partie de lui regrette maintenant le travail de sa vie » est, dans la source, attribué à Hinton (« Il explique qu'… ») dans l'interview au New York Times publiée le 1er mai 2023 ; la carte garde ce cadre et cette date. La tournure à la troisième personne est celle de la source (paraphrase du journal probable) ; rien n'a été ajouté de l'extérieur.",
+    "Carte 13 (conforme au départ) modifiée par contrecoup de la carte 12 : elle reçoit la citation « nous devons réfléchir sérieusement à la façon de contrôler » ; « cette question du contrôle » devient « ce sujet », comme la source ; extrait étendu au passage contigu.",
+    "La déclaration de la carte 12 (« pas inconcevable », sous-objectifs) et la note de la carte 17 sur les mauvais acteurs ne sont pas datées par la source : aucune date ajoutée, elles restent au discours rapporté.",
+    "Contributions scientifiques conformes : rétropropagation appliquée avec Rumelhart et Williams, invention attribuée à Rumelhart par Hinton lui-même, antériorité de Linnainmaa (1970) et Werbos (1974) ; machines de Boltzmann avec Ackley et Sejnowski ; t-SNE « co-invente » ; AlexNet avec Krizhevsky et Sutskever ; Science 2024 avec Bengio et Song.",
+    "Cohérence avec yann-le-cun : la carte 9 (prix Turing de 2018 reçu en 2019, avec Le Cun et Bengio) concorde avec « Le 27 mars 2019, il reçoit le prix Turing 2018 ». Seule nuance : la carte 9 dit, comme sa source, « le Français Yann Le Cun » quand l'histoire yann-le-cun le dit « franco-américain » ; pas de contradiction stricte, signalé sans modifier yann-le-cun.",
+    "Postes : Google 2013-2023 au présent de narration daté (cartes 2 et 6) ; seul état au présent, « spécialiste… à l'université de Toronto » (carte 2), est la description d'identité que la source donne au présent (« Il est professeur… de l'université de Toronto »).",
+    "Image img1 (portrait de 2026, Cmichel67, CC BY-SA 4.0, attributs identiques à la source, vignette 500 px regardée : portrait seul, sans droits de tiers) gardée en couverture et sur la carte 2 : c'est la carte de présentation (identité, nationalité, spécialité) ; elle ne raconte aucun événement que le portrait passerait pour illustrer, la naissance de 1947 exclut toute lecture « d'époque » et la période 2013-2023 n'y est qu'un résumé de carrière.",
+    "Longueur : 18 cartes, 1 138 mots (contre 1 131), sous le plafond de 1 200 ; aucune carte ajoutée."
+  ]
+}

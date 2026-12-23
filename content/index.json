@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -208,6 +208,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Libreplanet_2016_-_Edward_Snowden_Keynote.png/1280px-Libreplanet_2016_-_Edward_Snowden_Keynote.png"
+    },
+    {
+      "id": "geoffrey-hinton",
+      "titre": "Geoffrey Hinton : des réseaux de neurones à l'alerte sur les risques de l'IA",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Geoffrey_Hinton_in_2026.jpg/1280px-Geoffrey_Hinton_in_2026.jpg"
     },
     {
       "id": "hitchbot",
