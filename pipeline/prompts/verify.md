@@ -78,6 +78,9 @@ Seuils :
   Un superlatif ou une affirmation absolue non attribués (« le premier », « tous les systèmes »)
   est retiré, même au milieu du récit (`imprecis`). Un fait daté écrit au présent général
   (« un appel permet d'infecter un téléphone » pour une faille de 2019) est ancré dans son époque.
+  Une attaque, une origine ou une intention imputée à un État ou un groupe sans que la source
+  nomme qui l'impute est retirée, même au milieu du récit (`imprecis`) ; un mobile ou une
+  finalité qui désigne implicitement un auteur compte comme une imputation.
 - **Cohérence avec les histoires publiées** : une primauté (« le premier… ») ou un chiffre que
   contredit une autre histoire de `content/stories/` sur le même sujet est retiré ou attribué, et
   signalé dans `remarques` avec l'histoire concernée.

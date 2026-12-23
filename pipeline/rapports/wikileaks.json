@@ -1,0 +1,102 @@
+{
+  "id": "wikileaks",
+  "revision_wiki": 242556046,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "Date déduite dans l'accroche, pas du remplissage : « En décembre 2010, un quotidien français abrite sur ses serveurs un miroir du site WikiLeaks ». La source ne date pas les miroirs de Libération et de Dagsavisen (« apparus dans les semaines suivantes » le 5 décembre 2010) ; seule la prise de position en une du 11 décembre 2010 est datée.",
+      "action": "date retirée de la première phrase ; « Le 11 décembre 2010 » porte désormais l'année ; extrait inchangé"
+    },
+    {
+      "numero": 3,
+      "verdict": "imprecis",
+      "probleme": "Contradiction de la source tranchée, pas du remplissage : « Les créateurs de WikiLeaks n'ont pas été formellement identifiés. » La source dit ailleurs « fondée par Julian Assange en 2006 » et nomme John Young « cofondateur de WikiLeaks ».",
+      "action": "phrase retirée ; carte complétée par la composition de la communauté d'internautes, dans l'extrait ; extrait inchangé"
+    },
+    {
+      "numero": 6,
+      "verdict": "conforme",
+      "probleme": "Texte conforme, mais l'extrait affiché au lecteur porte « une affaire de blanchiment aux îles Caïmans l'impliquant », accusation non attribuée que la carte n'utilise pas ; impossible de couper l'extrait sans couper la phrase.",
+      "action": "carte fusionnée avec la carte 7 ; extrait = même paragraphe à partir de « Devant une cour de justice de Californie », qui nomme la banque Julius Bär à la fin ; « attaque en justice » et « affaire aux îles Caïmans » retirés"
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "Jugement non attribué repris (article non labellisé), pas du remplissage : « Les divulgations de WikiLeaks provoquent des réactions, majoritairement hostiles, venues des États… ». « majoritairement hostiles » n'a pas d'auteur dans la source. Aussi « prennent généralement sa défense » : « sa » sans antécédent proche.",
+      "action": "« majoritairement hostiles » retiré ; « sa défense » remplacé par « la défense de WikiLeaks » ; extrait inchangé"
+    },
+    {
+      "numero": 16,
+      "verdict": "imprecis",
+      "probleme": "Référent ambigu, pas du remplissage : « Cette plateforme française permet de faire des dons à diverses associations, dont WikiLeaks. Le site est à nouveau accessible dès le 14 août. » « Le site » se rattache au site du FDN2 qui vient d'être décrit, alors que la source parle du site de WikiLeaks (« se connecter au site et également à celui du FDN2 »).",
+      "action": "« Le site de WikiLeaks est à nouveau accessible » ; extrait inchangé"
+    },
+    {
+      "numero": 19,
+      "verdict": "imprecis",
+      "probleme": "Jugement non attribué, pas du remplissage : « Ces fuites sont partielles et semblent orientées » n'a pas d'auteur. L'extrait était coupé au milieu d'une phrase (« …avec les médias russes d’État »), sans sa fin « selon le responsable d'Amnesty International », dont la portée est ambiguë ; la phrase entière porte « Vanessa Beeley, une propagandiste pro-Assad », qualification d'une personne vivante que la carte n'utilise pas.",
+      "action": "carte réécrite sans cette phrase : Vault 7 (2017), puis publication par le groupe pro-Assad des documents de l'OIAC fuités par WikiLeaks ; extrait = deux phrases entières et consécutives (Vault 7, Douma)"
+    },
+    {
+      "numero": 20,
+      "verdict": "conforme",
+      "probleme": "Texte fidèle à la source, mais la source s'arrête au 20 avril 2022 (« décision dont il peut encore faire appel ») : placée en clôture, la carte ferait croire que la procédure d'extradition est encore en cours.",
+      "action": "carte retirée (décision éditoriale) ; l'histoire se termine sur l'ancienne carte 19"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "arrestation d'Assange (11 avril 2019) et procédure d'extradition vers les États-Unis",
+      "raison": "carte 20 retirée : la source est périmée sur ce point (arrêtée au 20 avril 2022) ; le fil raconté est celui de l'organisation et de son maintien en ligne ; l'enquête américaine reste en carte 13"
+    },
+    {
+      "sujet": "liens de l'origine de la fuite de l'OIAC avec des ambassades russes, WikiLeaks et les médias russes d'État",
+      "raison": "le seul passage qui le dit est une phrase qui qualifie une personne vivante de « propagandiste pro-Assad » et dont l'attribution à Amnesty est ambiguë ; la dernière carte garde l'orientation du groupe (« pro-Assad ») et les cartes 16-17 rendent compte des accusations de liens avec la Russie (CIA, Pompeo)"
+    },
+    {
+      "sujet": "affaire suédoise, refuge à l'ambassade d'Équateur, avis du groupe de travail de l'ONU",
+      "raison": "concerne la personne d'Assange, pas l'organisation racontée ; l'omission ne donne pas d'idée fausse sur WikiLeaks"
+    },
+    {
+      "sujet": "appréciation du New York Times sur les télégrammes (« panorama inédit »)",
+      "raison": "les défenseurs de WikiLeaks sont présents en carte 10 ; le lecteur a les deux camps"
+    },
+    {
+      "sujet": "tentative d'Éric Besson d'interdire l'hébergement chez OVH et décision en référé du 6 décembre 2010",
+      "raison": "épisode du fil de l'hébergement, mais sa coupe laisse seulement le lecteur moins informé"
+    },
+    {
+      "sujet": "vidéo Collateral Murder (5 avril 2010), début de la célébrité du site",
+      "raison": "coupe sans effet sur le fil ; les publications de 2010 sont racontées"
+    },
+    {
+      "sujet": "critiques d'anciens membres (OpenLeaks : « manque de transparence », « autoritarisme » d'Assange)",
+      "raison": "critique de la personne d'Assange, hors du fil"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction sur l'arrêt d'Amazon : « Le 3 décembre 2010, à la suite du Cablegate, Amazon avait décidé d'arrêter l'hébergement » (France et Suisse) contre « hébergé jusqu'au 1er décembre par Amazon à Seattle » (Réactions, France) ; la carte 11 ne donne pas de date",
+    "contradiction sur les fondateurs : « fondée par Julian Assange en 2006 » (introduction) et « John Young, cofondateur de WikiLeaks » contre « Les créateurs de WikiLeaks n'ont pas été formellement identifiés » (Historique) ; l'histoire ne nomme plus de fondateur, hors « selon son fondateur » (carte 14) qui reprend l'attribution de la source",
+    "volumes de 2007 divergents : « plus de 1,1 million de documents auraient été ajoutés » contre « En novembre 2007, WikiLeaks annonçait avoir déjà reçu 1,2 million de documents » ; la carte 3 garde « plus de 1,1 million », au conditionnel, compatible avec les deux",
+    "phrase sur la fuite de l'OIAC : l'attribution finale « selon le responsable d'Amnesty International » a une portée ambiguë (fin de phrase ou phrase entière, enquêtes comprises)",
+    "l'introduction parle de « câbles diplomatiques américains sur la guerre en Irak et en Afghanistan », alors que la section Années 2010 distingue documents militaires (War Logs, Irak) et télégrammes diplomatiques (Cablegate) ; l'histoire suit la section détaillée"
+  ],
+  "remarques": [
+    "Carte 20 (arrestation d'Assange et procédure d'extradition au 20 avril 2022) retirée sur décision éditoriale : la source est périmée sur ce point et la carte, placée en clôture, ferait croire l'affaire en cours. La nouvelle dernière carte (Vault 7, fuite de l'OIAC en 2019) est datée et n'affirme rien d'actuel.",
+    "Extraits affichés au lecteur : plus d'extrait portant « affaire de blanchiment » (carte 6) ni « une propagandiste pro-Assad » (Vanessa Beeley, carte 19) ; chaque extrait corrigé est fait de phrases entières et consécutives.",
+    "Cartes 6 et 7 fusionnées (même paragraphe source) : l'histoire passe de 20 à 18 cartes et de 1 173 à 1 067 mots ; duree_min 5 inchangée.",
+    "« un groupe pro-Assad » (dernière carte) est la qualification que la source donne au Working group on Syria, propaganda and media, un collectif, sans auteur ; gardée car elle ne vise pas une personne nommée, mais à surveiller.",
+    "Histoires liées : anonymous-collectif (Mastercard interrompt ses services à WikiLeaks en décembre 2010) et edward-snowden (Sarah Harrison) ne contredisent rien.",
+    "Aucune image : img1 (Anonymous à Los Angeles) est hors sujet, images: [] accepté.",
+    "Numérotation : « cartes » utilise les numéros d'avant correction ; omissions_ecartees et erreurs_source citent les numéros de l'histoire corrigée (18 cartes)."
+  ]
+}

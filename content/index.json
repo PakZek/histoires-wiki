@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 32,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -186,6 +186,14 @@
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Safari_ants.jpg/1280px-Safari_ants.jpg"
     },
     {
+      "id": "cyberguerre",
+      "titre": "Cyberguerre : de l'Estonie à Stuxnet, attaques et défenses dans le cyberespace",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": null
+    },
+    {
       "id": "hitchbot",
       "titre": "HitchBOT, le robot auto-stoppeur",
       "theme": "Informatique",
@@ -234,6 +242,14 @@
       "couverture_url": null
     },
     {
+      "id": "rancongiciel",
+      "titre": "Rançongiciels : de PC Cyborg à Reveton, chiffrer ou bloquer pour faire payer",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 19,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Goldeneye-ransomware-161212.jpg/1280px-Goldeneye-ransomware-161212.jpg"
+    },
+    {
       "id": "rootkit",
       "titre": "Rootkit : les techniques qui cachent un accès à un ordinateur",
       "theme": "Informatique",
@@ -256,6 +272,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Face_detection_example_openCV.jpg"
+    },
+    {
+      "id": "wikileaks",
+      "titre": "WikiLeaks : publier des secrets et rester en ligne",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 18,
+      "couverture_url": null
     },
     {
       "id": "chartreux-cheval",

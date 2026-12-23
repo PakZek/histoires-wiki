@@ -1,0 +1,81 @@
+{
+  "id": "rancongiciel",
+  "revision_wiki": 239777223,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 2,
+      "verdict": "imprecis",
+      "probleme": "Nuance perdue (pas du remplissage). « un exécutable qui chiffre les fichiers du disque dur » laisse croire que tous les fichiers du disque sont chiffrés, alors que la source dit « les fichiers de l'utilisateur sur son disque dur ». « L'auteur détient la clé privée de déchiffrement » perd l'exclusivité qui fait l'intérêt de la cryptographie hybride (« l'auteur du logiciel malveillant est le seul qui connaisse la clé privée »).",
+      "action": "texte : « chiffre les fichiers de l'utilisateur sur son disque dur » ; « Seul l'auteur détient la clé privée de déchiffrement »"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "Glissement technique (pas du remplissage). « il chiffre les données personnelles en RSA, la clé secrète étant stockée sur des serveurs pirates » : « en RSA » laisse entendre que les données sont chiffrées directement par RSA, et « la clé secrète », sans « RSA », se lit en jargon comme une clé symétrique. La source dit seulement « il chiffre les données personnelles de l'utilisateur via une clé RSA secrète – stockée sur des serveurs pirates ».",
+      "action": "texte ramené aux mots de la source : « il chiffre les données personnelles via une clé RSA secrète, stockée sur des serveurs pirates »"
+    },
+    {
+      "numero": 16,
+      "verdict": "imprecis",
+      "probleme": "Qualificatif omis qui change le sens (pas du remplissage). Dans « Le chiffrement d'un crypto-verrouilleur vise des extensions (Microsoft Office, Open Document, AutoCAD, images) », la liste se lit comme exhaustive, alors que la source dit « vise certaines extensions de fichiers, notamment celles des fichiers Microsoft Office… ».",
+      "action": "« vise notamment des extensions (…) »"
+    },
+    {
+      "numero": 18,
+      "verdict": "imprecis",
+      "probleme": "État non daté présenté comme actuel (pas du remplissage). La source ne date ni la création de l'International Counter Ransomware Initiative ni son effectif, et « L'initiative rassemble 40 pays » se lit au présent comme un effectif d'aujourd'hui.",
+      "action": "« Cette initiative, non datée dans l'article, rassemble 40 pays… »"
+    },
+    {
+      "numero": 20,
+      "verdict": "imprecis",
+      "probleme": "Chiffres sans auteur présentés comme établis dans un article non labellisé (pas du remplissage). « Les attaques par rançongiciel deviennent de plus en plus lucratives : en 2023, 40 % des structures attaquées payent les hackers, pour une rançon médiane de 200 000 dollars. » La source n'attribue ni la tendance, ni le taux de paiement, ni la médiane, et rien dans le texte ne permet de les attribuer.",
+      "action": "chiffres conservés mais présentés comme une affirmation de l'article : « L'article affirme, sans attribuer ces chiffres, que les attaques deviennent de plus en plus lucratives : … » ; la mention « l'article ne date pas ce constat » sur l'ANSSI et LockBit est conservée"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "chiffres d'ampleur attribués (McAfee : 120 000 nouveaux échantillons au 2e trimestre 2012 ; Symantec : près de 320 000 rançongiciels bloqués au 1er semestre 2017, avec WannaCry)",
+      "raison": "ils ne contredisent pas le récit ; leur absence laisse seulement le lecteur moins informé sur l'ampleur du phénomène"
+    },
+    {
+      "sujet": "rançon moyenne stabilisée autour de 550 dollars en 2017",
+      "raison": "chiffre lui aussi sans auteur, et sur une autre mesure (moyenne des rançons exigées) ; son absence ne fausse pas le sujet"
+    },
+    {
+      "sujet": "rançongiciel de 2011 imitant Windows Product Activation, avec un appel surtaxé",
+      "raison": "le procédé est évoqué en carte 4 ; c'est un détail du fil"
+    },
+    {
+      "sujet": "SSMSI, dispositifs des antivirus (signatures, heuristique, sandbox), conseils sur les courriels",
+      "raison": "ce sont des compléments sur la prévention ; leur absence ne fausse pas le sujet"
+    },
+    {
+      "sujet": "CryptoLocker « tourne sous Windows et Android »",
+      "raison": "détail de plateforme qui ne change pas le récit de la carte 10"
+    }
+  ],
+  "erreurs_source": [
+    "incohérence interne : le Mode opératoire décrit un chiffrement hybride où la clé publique chiffre et où seule la clé privée de l'auteur déchiffre, alors que la section CryptoLocker écrit qu'il « chiffre les données personnelles de l'utilisateur via une clé RSA secrète » ; la carte 10 reprend la formule de la source, faute de pouvoir la corriger sans connaissance extérieure",
+    "« Adam L. Young et Moti Yung en 1996, qui a présenté » : accord au singulier pour deux auteurs",
+    "les chiffres de 2023 (40 %, médiane de 200 000 dollars) sont rangés sous « Impact des rançongiciels en France », mais la phrase ne dit pas qu'ils portent sur la France, et la phrase suivante commence par « En France » : leur périmètre est ambigu"
+  ],
+  "remarques": [
+    "Carte 10 : le nom CryptoLocker n'apparaît que dans le titre de section « ==== CryptoLocker ==== », dont le paragraphe (« Ce type de rançongiciel… ») porte bien sur ce logiciel. Par décision éditoriale, ce titre suffit à nommer le sujet dans la carte : accepté, sans extrait_incomplet.",
+    "Carte 20 : le périmètre des chiffres de 2023 (France ou monde) reste celui, ambigu, de la source. La carte ne les rattache pas à la France.",
+    "Superlatifs non attribués de la source (« Le premier rançongiciel référencé » pour PC Cyborg, « le premier rançongiciel visant les systèmes MacOSX » pour KeRanger) : déjà absents de l'histoire. Ils ne doivent pas y revenir.",
+    "Carte 1 (accroche) conforme : l'arrêt du service est raconté d'abord, et sa mise en ligne par FireEye et Fox-IT au plus-que-parfait, donc l'ordre reste lisible. La cause (« de nombreux pirates l'imitaient ») est celle de la source.",
+    "Images vérifiées sur la vignette de 500 px. img1 (écran de rançon de GoldenEye, disques chiffrés, paiement par Tor) illustre la couverture et la carte 2 (chiffrement sur le disque dur) ; le récit ne nomme pas GoldenEye. img2 (faux écran FBI, amende de 200 dollars) illustre la carte 4 (alerte faussement gouvernementale). Les deux correspondances sont acceptables, et l'auteur, la licence et la page Commons sont identiques à la source.",
+    "Aucune autre histoire de content/stories ne traite des rançongiciels : pas de conflit de primauté ni de chiffres.",
+    "Longueur : 20 cartes, 1 198 mots (1 184 avant correction). Aucune carte ajoutée ni retirée.",
+    "Correction de l'éditeur : carte 20 retirée (chiffres de 2023 sans auteur, qui n'auraient pu figurer qu'avec un méta-commentaire sur l'article, et constat ANSSI non daté) ; l'histoire se clôt sur la prévention. Carte 18 : « non datée dans l'article » retiré (présent de narration)."
+  ]
+}

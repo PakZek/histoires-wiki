@@ -84,7 +84,9 @@ Les marques « référence nécessaire » ne figurent pas dans le texte figé. S
   « la plus lourde », « tous les systèmes de sécurité », « personne avant lui ») est omis, où
   que ce soit dans l'histoire ;
 - une accusation (qui a piraté, qui est responsable) garde exactement le degré de certitude et
-  l'attribution de la source (« attribué par… à », « soupçonné ») ;
+  l'attribution de la source (« attribué par… à », « soupçonné ») ; une imputation à un État ou
+  un groupe que la source ne rattache à personne (ni enquêteur, ni gouvernement, ni média) est
+  omise, comme un mobile qui désigne implicitement l'auteur ;
 - sur un sujet récent, écris le présent de narration pour l'époque racontée, et ne présente pas
   comme actuel un état que la source date.
 

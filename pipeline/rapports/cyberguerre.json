@@ -1,0 +1,77 @@
+{
+  "id": "cyberguerre",
+  "revision_wiki": 241817474,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "Accroche, attribution : « Cette attaque est une réaction à la décision du gouvernement estonien de faire déboulonner la statue du soldat soviétique ». La source le dit sans auteur (« une réaction des Russes ») ; la seule attribution portée par quelqu'un est celle du gouvernement américain, au conditionnel. Ce mobile présenté comme établi, en tête de l'accroche, désigne implicitement la Russie.",
+      "action": "remplacé par « Elle survient après la décision… » (la chronologie suffit) ; l'attribution « D'après le gouvernement américain, ce serait la Russie… » est conservée telle quelle"
+    },
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "Attributions d'État non sourcées présentées comme établies (article non labellisé) : « un virus d'origine israélienne rend inopérants les systèmes de défense sol-air de la Syrie, pour donner plus de sécurité aux chasseurs-bombardiers de Tsahal » et « les armées géorgienne et russe se livrent une guerre informatique ». La source n'attribue ces faits à personne.",
+      "action": "origine israélienne et finalité retirées (« un virus rend inopérants… lors de l'attaque du réacteur… par les chasseurs-bombardiers de Tsahal ») ; Ossétie réduite au piratage des sites officiels géorgiens, sans désigner d'auteur"
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "Attribution d'État non sourcée présentée comme établie : « Il est issu du programme américain de cyberattaque « Olympic Games », comme deux autres virus, Flame et DuQu. Ce programme […] résulte d'une coopération entre la NSA américaine et l'unité 8200 israélienne. » La source le dit une fois sans auteur ; la seule attribution portée par quelqu'un est « Selon Moscou, ce logiciel malveillant serait l'œuvre d'Israël et des États-Unis » (carte 8).",
+      "action": "phrases sur Olympic Games, la NSA et l'unité 8200 retirées ; la carte réunit la détection, la date des premières versions et la description de Symantec (systèmes Scada) ; l'attribution reste celle de Moscou, carte 8"
+    },
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "Intention prêtée aux auteurs sans source, ce qui revient à une attribution : « La mission stratégique de Stuxnet : remplacer les frappes militaires préventives envisagées par Israël, afin de ralentir le programme nucléaire iranien ». La source l'affirme sans auteur, dans la même phrase non attribuée que Olympic Games.",
+      "action": "mission retirée ; la carte garde les cibles selon Symantec (centrifugeuses de Natanz) et ajoute l'avis attribué de Patrick Pailloux (ANSSI), au degré de la source (« il semble que »)"
+    },
+    {
+      "numero": 16,
+      "verdict": "imprecis",
+      "probleme": "« Selon l'ancien ministre Jean-Marie Bockel, la France reste cependant particulièrement vulnérable » : la source pose la vulnérabilité elle-même, sans auteur, et ne cite Bockel que pour la sous-estimation de la menace (mauvais rattachement). S'y ajoutent l'intensif « particulièrement » non attribué et un présent général sur un constat d'époque non daté (la source ne date pas la déclaration de Bockel).",
+      "action": "vulnérabilité au présent retirée ; reste ce que Bockel dit, au passé composé de la source : « l'ampleur de la menace » comme son caractère stratégique ont cependant été « largement sous-estimés »"
+    }
+  ],
+  "omissions": [],
+  "titre": { "verdict": "conforme", "probleme": "", "action": "" },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "rôle de sabotage attribué à Flame",
+      "raison": "carte 11 : « Parmi ses rôles » signale une liste partielle ; le lecteur n'en retire pas d'idée fausse"
+    },
+    {
+      "sujet": "cyberguerre des États-Unis contre la Corée du Nord et critique de Bruce Cumings",
+      "raison": "hors du fil des attaques racontées ; l'histoire n'attribue aucune attaque aux États-Unis autrement que « selon Moscou »"
+    },
+    {
+      "sujet": "accusations du secrétaire américain à la Défense contre l'armée chinoise, corps de 9 600 hommes, La Guerre hors limites",
+      "raison": "contexte non raconté ; sans cette partie, le lecteur n'a pas d'idée fausse de ce qui est raconté"
+    },
+    {
+      "sujet": "Anonymous et la révolution tunisienne, manuel de Tallinn, Harold Koh, programme israélien pour adolescents, Armée électronique syrienne, équipe chinoise de cyberdéfense",
+      "raison": "coupes, sans effet sur le fil"
+    }
+  ],
+  "erreurs_source": [
+    "Natanz qualifié de « centrale nucléaire » (section Quelques cyber-attaques) ; la carte 8 écrit « sites nucléaires », formulation plus vague, impliquée par la source, donc conforme",
+    "Nick Harvey présenté comme « Le ministre de la Défense » ; la carte 17 écrit « au ministère de la Défense », formulation plus vague, impliquée par la source, donc conforme",
+    "Stuxnet : attribution affirmée sans auteur (« est issu du programme américain […] Olympic Games », NSA et unité 8200) contre « Selon Moscou, ce logiciel malveillant serait l'œuvre d'Israël et des États-Unis »",
+    "même paragraphe : « programme américain de cyber-attaque » puis « Ce programme de défense »",
+    "chronologie de Stuxnet : « Détecté en juin 2010 » contre « En septembre 2010, l'Iran a été attaqué par le ver informatique Stuxnet » ; la carte 8 ne reprend pas la date",
+    "la destruction de centrifugeuses est dite ralentir « la mise au point de la centrale nucléaire civile énergétique iranienne » : lien causal peu cohérent, repris tel quel par la carte 8",
+    "coquilles : « le principale argument », « l'unité l'Unité 61398 », « ces créateurs » pour « ses créateurs »"
+  ],
+  "remarques": [
+    "Article non labellisé : chaque attribution d'État affirmée sans auteur (Estonie, Syrie, Ossétie, Stuxnet) est retirée ou réduite aux faits ; restent les attributions portées par quelqu'un : gouvernement américain (Estonie), Moscou (Stuxnet), « les Américains » (banques), Mandiant (Unité 61398).",
+    "Flame et DuQu : l'histoire garde « Son étude montre qu'il vient de la même équipe que Stuxnet et DuQu », au degré de la source, sans désigner d'État ; les adresses IP en Chine (carte 14) restent des traces, pas une attribution.",
+    "Chiffres sans auteur conservés hors de l'accroche (au moins un cinquième des centrifugeuses détruites, 30 000 ordinateurs d'Aramco, plus de 60 % des machines en Iran) : la source les affirme, ils ne servent ni d'accroche ni de titre.",
+    "Superlatifs : « entièrement paralysé », « un des plus dématérialisés du monde » et « tous les systèmes automatiques » ne sont pas repris ; ceux qui restent sont attribués (Panetta, « probablement » ; Pailloux, « il semble »).",
+    "Aucun remplissage relevé.",
+    "Aucune autre histoire de content/stories ne traite de Stuxnet, de l'Estonie, de Shamoon ni de Mandiant : pas de conflit de primauté ou de chiffre.",
+    "Longueur : 18 cartes, 1 145 mots avant correction, 1 098 après ; duree_min 5 inchangé.",
+    "Pas d'image dans la source ni dans l'histoire."
+  ]
+}
