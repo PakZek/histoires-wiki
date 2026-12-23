@@ -1,0 +1,68 @@
+{
+  "id": "edward-snowden",
+  "revision_wiki": 241998008,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 7,
+      "verdict": "imprecis",
+      "probleme": "« À partir du 5 juin 2013, Snowden rend publiques des informations top-secrètes » : la date du 5 juin tranche une contradiction de la source, dont l'introduction dit « À compter du 6 juin 2013 » et la section Exfiltration « À partir du 5 juin 2013 ». Type : contradiction de la source recopiée, pas du remplissage. (La carte 6, qui date du 5 juin le seul article de Greenwald sur Verizon comme le fait la section, reste conforme.)",
+      "action": "« À partir de juin 2013 », date commune aux deux passages ; extrait inchangé"
+    },
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "« il a retiré sa demande en apprenant les conditions posées par Vladimir Poutine pour qu'il reste » : la carte évoque des conditions sans les dire, alors que la source les donne (2 juillet : rester « uniquement s'il cessait « ses activités visant à faire du tort » aux Américains »). Le lecteur ne peut pas relier ces conditions à la promesse de l'avocat (carte 16). Type : imprécision par lacune, pas du remplissage.",
+      "action": "texte réécrit : la déclaration de Poutine du 2 juillet avec les mots de la source, puis le renoncement attribué à Peskov, puis l'accusation de Snowden résumée (« sans aucune décision de justice » coupé pour rester à 61 mots) ; extrait remplacé par le passage consécutif « Le 2 juillet 2013, le président russe… » jusqu'à « …Snowden a renoncé à sa demande »."
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "jugements officiels américains sur les dommages (Mueller, administration Obama en 2016, Brennan) et soutiens (Gore, Assange, Moore)",
+      "raison": "l'histoire rend compte du débat par l'inculpation (carte 9) et le sondage lanceur d'alerte / traître (carte 18), tous deux attribués ; le lecteur n'en retire pas d'idée fausse"
+    },
+    {
+      "sujet": "autres chiffres de documents (9 000 à 10 000 et 15 000 à 20 000 selon Greenwald, 58 000 saisis à Heathrow, 31 000 « clés du royaume »)",
+      "raison": "la carte 19 attribue et date chaque estimation de la NSA et garde l'incertitude du 14 décembre ; les autres chiffres portent sur d'autres périmètres"
+    },
+    {
+      "sujet": "refus de l'Équateur le 29 juin 2013 et demandes à vingt et un pays",
+      "raison": "détail du parcours d'asile ; la carte 15 dit que trois pays d'Amérique latine et Cuba sont prêts à l'accueillir et pourquoi il reste en Russie"
+    },
+    {
+      "sujet": "activités médiatiques après l'asile malgré la condition posée",
+      "raison": "hors de l'angle (révélations de 2013 à l'asile) ; la carte 16 attribue à l'avocat l'engagement de ne plus diffuser de documents"
+    },
+    {
+      "sujet": "arrêt d'une cour d'appel fédérale du 2 septembre 2020 jugeant le programme illégal",
+      "raison": "porte sur le programme, pas sur les poursuites contre Snowden ; hors du fil"
+    },
+    {
+      "sujet": "engagement américain du 23 juillet 2013 (ni peine de mort ni torture) et désaccord Gellman / Greenwald sur la chronologie",
+      "raison": "secondaires, ne faussent pas le sujet"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « À compter du 6 juin 2013, Snowden rend publiques » (introduction) contre « À partir du 5 juin 2013, Snowden rend publiques » (Exfiltration des documents)",
+    "le 12 juillet 2013, Peskov « réitère […] les conditions déjà fixées la semaine précédente par Vladimir Poutine », alors que la déclaration de Poutine est datée du 2 juillet",
+    "« après un mois de confinement » (sortie de l'aéroport le 1er août 2013) pour une arrivée le 23 juin : approximation",
+    "tension entre les « officiels de la NSA » du 22 juin 2013 (pas d'accès aux « bijoux de la couronne ») et l'officier du 15 décembre 2013 (accès aux « clés du royaume ») ; non reprise dans l'histoire"
+  ],
+  "remarques": [
+    "Article non labellisé, personne vivante : qualifications attribuées (« lanceur d'alerte » et « trahi » aux sondés de Quinnipiac, carte 18) ; chefs d'inculpation repris tels que la source les donne et attribués au Washington Post (carte 9), sans conclusion.",
+    "Carte 5 : « extrait » pour « dérobe » est neutre et soutenu par la source (« lui ont permis d'extraire d'énormes quantités de documents des serveurs de la NSA », Exfiltration) ; le caractère non autorisé reste lisible par la phrase du Los Angeles Times sur le contrôle contourné, et le « vol » figure comme chef d'inculpation en carte 9. Jugée conforme.",
+    "Carte 6 : « Gellman » sans prénom ni fonction, mais seul de ce nom et associé au Washington Post dans la même phrase ; référent non ambigu, jugée conforme.",
+    "Carte 8 : « invoquant une violation de son code d'éthique » se rattache au sujet Booz Allen Hamilton et reste attribué à l'employeur ; jugée conforme.",
+    "Carte 20 : renouvellements de 2017 et 2020, résidence permanente et citoyenneté datés au présent de narration, aucun statut présenté comme actuel ; cohérente avec « naturalisé russe en 2022 » (introduction).",
+    "Images vérifiées sur vignette : img5 (voiture diplomatique et journalistes, drapeau équatorien, arrivée à Cheremetievo en 2013) va à la carte 11 (diplomate équatorien) ; img6 (façade du terminal de Cheremetievo, même série de 2013) va à la carte 15, photo d'époque du lieu sans personnage ; img1 (LibrePlanet 2016, logo daté) en couverture et carte 20, qui couvre 2014-2022. Auteurs, licences et pages Commons identiques à la source.",
+    "Titre conforme : la clé USB est un fait non contesté par la source et ne porte pas de qualification judiciaire.",
+    "Longueur après correction : 20 cartes, 1 199 mots."
+  ]
+}

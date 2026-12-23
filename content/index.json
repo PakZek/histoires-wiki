@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -200,6 +200,14 @@
       "duree_min": 5,
       "nb_cartes": 16,
       "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Spammed-mail-folder-2024-french.png"
+    },
+    {
+      "id": "edward-snowden",
+      "titre": "Edward Snowden : d'une clé USB à Hawaï à l'asile en Russie",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Libreplanet_2016_-_Edward_Snowden_Keynote.png/1280px-Libreplanet_2016_-_Edward_Snowden_Keynote.png"
     },
     {
       "id": "hitchbot",
