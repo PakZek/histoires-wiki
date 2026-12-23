@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -192,6 +192,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": null
+    },
+    {
+      "id": "hameconnage",
+      "titre": "De « filoutage » à « hameçonnage » : les mots et les pièges du phishing",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 16,
+      "couverture_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Spammed-mail-folder-2024-french.png"
     },
     {
       "id": "hitchbot",

@@ -1,0 +1,80 @@
+{
+  "id": "hameconnage",
+  "revision_wiki": 242076488,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu : « ces attaques deviennent plus élaborées » suit directement l'attaque de l'homme du milieu de 2007 et peut s'y rattacher, alors que la source parle de l'hameçonnage (« l'hameçonnage reste une des menaces… ces attaques ») ; « ces criminels informatiques » n'a plus d'antécédent proche après le déplacement de la carte",
+      "action": "« les attaques d'hameçonnage deviennent plus élaborées » ; « En 2007, les criminels informatiques… » ; carte déplacée en 6e position"
+    },
+    {
+      "numero": 6,
+      "verdict": "imprecis",
+      "probleme": "référent ambigu (connecteur) : « il arrive que l'utilisateur soit ensuite redirigé vers la vraie adresse du site », lu après la carte 5 (homme du milieu, PaaS, 2FA), rattache « ensuite » à ces attaques ; dans la source il suit la page falsifiée",
+      "action": "carte placée juste après la carte 4 (hyperlien vers la fausse page), texte inchangé"
+    },
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "nuance perdue : « « www.pаypal.com » ressemble à « www.paypal.com » mais renvoie vers un autre site » ne dit pas que l'adresse est différente (« est pourtant bien différente ») alors que les deux chaînes s'affichent à l'identique ; « Certains caractères spéciaux » sans le rattachement à Unicode, qui précède l'extrait",
+      "action": "extrait étendu à la phrase « Une méthode plus élaborée… répertoire Unicode » ; texte : l'adresse, « écrite avec l'un d'eux » (un caractère Unicode d'apparence latine), « a la même apparence… mais est bien différente » ; caractère cyrillique de la source conservé ; contre-mesure ASCII resserrée"
+    },
+    {
+      "numero": 13,
+      "verdict": "imprecis",
+      "probleme": "recopie d'un mécanisme probablement erroné de la source : « une fausse page de double authentification incitant à envoyer un code à l'arnaqueur » (le rédacteur signale que, dans l'appairage par numéro, la victime saisit plutôt dans son application le code affiché pour l'appareil de l'attaquant) ; tendance non datée « se montre de plus en plus »",
+      "action": "mécanisme formulé au niveau commun : la technique « abuse de la fonction d'appairage » et « la victime est amenée, par un code, à appairer un appareil de l'arnaqueur à son compte » (sens de « appairage fantôme »), sans dire dans quel sens va le code ; « se montre de plus en plus » retiré pour tenir 75 mots"
+    },
+    {
+      "numero": 17,
+      "verdict": "imprecis",
+      "probleme": "remplissage : « Pour les sites web frauduleux francophones, Phishing Initiative, l'association à but non lucratif créée en 2010, est de son côté un autre service… » répète la carte 16 hors de l'extrait pour atteindre 45 mots ; « de son côté » ajouté",
+      "action": "carte retirée (16 cartes) : son seul fait nouveau, Signal spam, tient en une phrase et ne peut être fusionné dans la carte 16, dont l'extrait n'est pas contigu"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "Signal spam et le soutien des pouvoirs publics à Phishing Initiative",
+      "raison": "retirés avec la carte 17 ; le signalement en France reste couvert par la carte 16, le lecteur n'en retire pas d'idée fausse"
+    },
+    {
+      "sujet": "définition d'introduction (usurpation d'identité, tiers de confiance, renseignements visés)",
+      "raison": "les cartes 3 et 4 décrivent le principe ; coupe sans effet sur le sens"
+    },
+    {
+      "sujet": "filtres anti-spam, protections bancaires (virement par téléphone, clé à huit chiffres)",
+      "raison": "contre-mesures complémentaires, hors du fil ; l'histoire ne prétend pas à l'exhaustivité"
+    },
+    {
+      "sujet": "« les sociétés bancaires n'utilisent jamais la communication par courriel pour corriger un problème de sécurité »",
+      "raison": "affirmation absolue non attribuée dans un article non labellisé : son absence est voulue"
+    },
+    {
+      "sujet": "exemples Banque et Particuliers (réseaux sociaux, doxxing, épisode télévisé)",
+      "raison": "hors du fil, ne fausse pas le sujet"
+    }
+  ],
+  "erreurs_source": [
+    "ghost pairing : « incitant l'utilisateur à envoyer un code à l'arnaqueur » est probablement inexact selon le rédacteur (non vérifiable dans la source) ; la carte 13 ne reprend pas le sens du code",
+    "« dont le cas le plus célèbre est Walter Stephan, PDG…, qui a engendré une perte de 42 millions d'euros » : le relatif peut faire de Stephan l'auteur de la perte ; la carte 14 reste neutre (« celui de Walter Stephan… : 42 millions d'euros perdus ») et omet le superlatif non attribué"
+  ],
+  "remarques": [
+    "Article non labellisé, 2 « référence nécessaire » : leur emplacement n'a pas pu être identifié (récupération du wikitexte refusée), rigueur accrue appliquée à toutes les cartes.",
+    "Superlatifs et absolus non attribués déjà écartés par le rédacteur : « la première parade » (carte 7), « le cas le plus célèbre » (carte 14) ; conformes.",
+    "Carte 11 : « ne protège aucunement contre l'hameçonnage » reprend la phrase de la source sur ce qu'on expliquait du cadenas ; accepté tel quel.",
+    "Carte 1 : Commission générale de terminologie et de néologie 2006, OQLF avril 2004, Journal officiel du 14 septembre 2021 conformes à la source.",
+    "Services de signalement au présent : la source ne les date pas (seule la création de Phishing Initiative en 2010 est datée et figure dans la carte 16).",
+    "Image img1 vérifiée sur la vignette 500 px : dossier spam avec des courriels imitant des marques ; adaptée à la carte 4 (courriels frauduleux en masse) et à la couverture ; auteur, licence CC0 et page Commons identiques à la source.",
+    "Histoire ramenée de 17 à 16 cartes et de 1 091 à 1 051 mots ; ordre des cartes 5 et 6 inversé.",
+    "Pas d'autre histoire publiée en contradiction (pegasus-logiciel-espion mentionne le spear phishing sans chiffre ni primauté)."
+  ]
+}
