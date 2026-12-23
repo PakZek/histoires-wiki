@@ -1,0 +1,79 @@
+{
+  "id": "chatgpt",
+  "revision_wiki": 242248582,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 10,
+      "verdict": "imprecis",
+      "probleme": "temps : « Selon elle, le chatbot se prête à l'exercice dans 80 % des cas avec la version 3.5 et 100 % avec la 4 » ; la source ne date pas le test NewsGuard, et le présent de narration sans date se lit comme un état actuel de ChatGPT",
+      "action": "passé composé (« a testé », « s'est prêté ») : le chiffre reste attribué à NewsGuard et rattaché aux versions 3.5 et 4, sans date inventée"
+    },
+    {
+      "numero": 12,
+      "verdict": "imprecis",
+      "probleme": "portée de l'accusation élargie : « Elle reproche aussi à l'entreprise de ne pas respecter le RGPD » alors que la source dit « de ne pas respecter le […] RGPD concernant la collecte des informations »",
+      "action": "« Elle reproche à OpenAI de ne pas respecter le RGPD sur la collecte et de ne pas demander l'âge des utilisateurs » (phrase resserrée pour rester sous 75 mots)"
+    },
+    {
+      "numero": 20,
+      "verdict": "imprecis",
+      "probleme": "fidèle à son extrait mais contredite ailleurs : « produire 10 à 50 réponses […] nécessite environ un demi-litre d'eau douce » alors que la section Consommation énergétique donne, pour la même estimation de 2023, « 500 ml d'eau pour répondre à 20 à 50 questions »",
+      "action": "« quelques dizaines de réponses », commun aux deux passages ; GPT-3 conservé (passage le plus précis)"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "id": "img2",
+      "raison": "couverture : capture de l'interface ChatGPT (logo OpenAI, échange en ukrainien) ; la page Commons donne source {{own}}, auteur « ChatGPT », licences {{self|cc-zero}} et {{PD-algorithm}}, qui couvrent le texte généré mais rien ne couvre le logo ni l'interface d'OpenAI : motif du domaine public pas solide. Couverture retirée, images vide"
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "hallucinations « particulièrement marquées dans les premières versions » (Limites technologiques)",
+      "raison": "la carte 1 date l'anecdote (version 3.5, décembre 2022) et ne la présente pas comme un état actuel"
+    },
+    {
+      "sujet": "réutilisation par défaut des données des utilisateurs pour l'entraînement (Confiance dans cette IA)",
+      "raison": "la carte 11 illustre le risque de fuite par le bogue de mars 2023 et les faux sites ; lecteur moins informé, pas trompé"
+    },
+    {
+      "sujet": "opacité d'OpenAI sur sa consommation et divergence des estimations (énergie, eau)",
+      "raison": "les cartes 19 et 20 attribuent et datent chaque chiffre (université de Californie fin 2023, chercheurs 2023, Sam Altman juin 2025) sans en faire un fait établi ; le « cinq à dix fois plus » non attribué n'est pas repris"
+    },
+    {
+      "sujet": "ajout de Grokipedia aux sources de GPT-5.2 (Contamination par d'autres IA)",
+      "raison": "passage aux qualificatifs non attribués (« anti-woke », « très conservateur ») ; la carte 17 garde le « suggèrent » de la source pour le penchant politique et n'est pas contredite"
+    },
+    {
+      "sujet": "montant de l'amende italienne et « première interdiction de l'intelligence artificielle par un pays européen »",
+      "raison": "montant jugé douteux et superlatif non attribué : omis à bon droit, la décision et les dates (fin mars, 31 mars, 20 jours, 28 avril 2023) sont conformes"
+    },
+    {
+      "sujet": "interdictions internes (Samsung, banques, New York, Sciences Po, Montpellier, Stack Overflow)",
+      "raison": "hors du fil raconté, ne fausse pas le sujet"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction sur l'entraînement de GPT-3 : 1 287 MWh et 552 t d'équivalent CO2 (université de Californie, Critiques) contre 936 MWh (« Selon une estimation », Modèle économique > Entraînement) et 588 t de CO2 (AI Index)",
+    "contradiction sur l'eau : « 10 à 50 réponses […] par GPT-3 » (Critiques) contre « ChatGPT consomme environ 500 ml d'eau pour répondre à 20 à 50 questions » (Modèle économique > Inférence)",
+    "contradiction sur l'énergie par requête : « cinq à dix fois plus d'électricité qu'une recherche classique » (non attribué, Critiques) contre 0,42 Wh, « environ 40 % de plus qu'une recherche Google » (étude GPT-4o, Inférence)",
+    "« OpenAI ne fournit aucune information sur la consommation du programme » contre la déclaration chiffrée de Sam Altman en juin 2025 (même section)"
+  ],
+  "remarques": [
+    "Carte 1 conforme : Teresa Kubacka nommée, récit attribué (« Selon son récit »), aucun lien de cause ajouté ; la source juxtapose elle-même le test de décembre 2022 et l'anecdote.",
+    "Cartes 4 à 7 (fonctionnement) conformes : pré-entraînement, deuxième phase, RLHF et génération token par token suivent l'extrait sans glissement technique.",
+    "Carte 19 conforme : estimation attribuée et datée, présentée comme estimation ; la divergence avec les autres estimations est notée dans erreurs_source.",
+    "Cartes 14 et 15 (Kenya) conformes : enquête du Time datée du 18 janvier 2023, chiffres rattachés à l'enquête, aucune conclusion judiciaire.",
+    "Carte 18 (plainte pour incitation au suicide) conforme : accusation attribuée aux parents, conditionnel de la plainte conservé, adolescent non nommé, aucune issue judiciaire avancée.",
+    "Carte 16 (droit d'auteur) conforme : procès mentionnés sans issue, position d'OpenAI attribuée.",
+    "Aucune incohérence avec les histoires openai et hiver-de-l-ia.",
+    "Longueur après correction : 20 cartes, 1 159 mots."
+  ]
+}

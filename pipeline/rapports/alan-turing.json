@@ -1,0 +1,61 @@
+{
+  "id": "alan-turing",
+  "revision_wiki": 242598588,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "Superlatif non attribué d'un article non labellisé, pas du remplissage : « où Newman dirige le développement du Manchester Mark I, l'un des tout premiers véritables ordinateurs ». La source l'affirme sans auteur (« l'un des tout premiers véritables ordinateurs »).",
+      "action": "superlatif retiré ; remplacé, à longueur égale, par un fait du même extrait : « l'ordinateur Manchester Mark I, industrialisé ensuite par Ferranti » (cohérent avec le Ferranti Mark I des histoires de Strachey et de Prinz) ; extrait inchangé"
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "modifie",
+    "probleme": "« de la machine abstraite au test de la machine « consciente » » : le mot vient bien d'un passage rattaché au test et à Turing (« il tente de définir une épreuve permettant de qualifier une machine de « consciente » »), mais il n'y figure qu'une fois, entre guillemets de rédacteur et avec « tente de » ; le titre en fait l'objet même du test et la promesse de l'histoire. Partout ailleurs la source rattache le test à l'intelligence artificielle (« contribue au débat sur la possibilité de l'intelligence artificielle, en proposant le test de Turing » ; section « Vers l'intelligence artificielle : le test de Turing » ; « Turing explore le problème de l'intelligence artificielle ») et le pari porte sur l'impossibilité de « distinguer les réponses données par un homme ou un ordinateur ». Doute, donc retitré.",
+    "action": "titre réécrit : « Alan Turing, de la machine abstraite au problème de l'intelligence artificielle » (carte 12 et source : « explore le problème de l'intelligence artificielle ») ; « machines qui pensent » écarté, absent de la source"
+  },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "refus de février 2012 (Tom McNally : condamnation rendue « en fonction des lois de son temps », Turing « justement reconnu coupable ») et excuses de Gordon Brown en septembre 2009",
+      "raison": "la carte 20 ne dit pas que l'appel de décembre 2012 a obtenu la grâce, ni que la condamnation a été annulée (elle parle d'« acte royal de clémence ») ; aucun lien de cause ni idée fausse, le lecteur est seulement moins informé ; pas de place dans la carte (71 mots)"
+    },
+    {
+      "sujet": "hypothèse d'Andrew Hodges sur le choix de la pomme pour laisser à sa mère la possibilité de croire à un accident ; lien avec Blanche-Neige ; légende démentie du logo Apple",
+      "raison": "détails sur la mort ; les cartes 17 à 19 gardent le conditionnel, l'absence de certitude (pomme non analysée), la thèse accidentelle de Copeland et la position de Hodges, toutes attribuées"
+    },
+    {
+      "sujet": "fin de la « cure » en avril 1953, reprise des projets ; contexte des Cinq de Cambridge qui rend le contre-espionnage sensible au profil de Turing",
+      "raison": "contexte ; les cartes 18 et 19 disent déjà les projets notés et la fin du traitement un an avant la mort"
+    },
+    {
+      "sujet": "suite des travaux de guerre (Hut 8, Enigma navale, Banburismus, éloge de Hugh Alexander, mission aux États-Unis) et « raccourcir la guerre de 2 ans » « selon plusieurs historiens »",
+      "raison": "coupe qui n'induit pas d'idée fausse ; les cartes 8 et 9 ne revendiquent aucune primauté et mentionnent l'apport polonais et français, ce qui reste cohérent avec l'histoire marian-rejewski (bomba, Ultra dû à l'avancée polonaise)"
+    },
+    {
+      "sujet": "morphogenèse, thèse à Princeton, prix et hommages",
+      "raison": "hors du fil raconté"
+    }
+  ],
+  "erreurs_source": [
+    "tension chronologique : « Fin 1938, après les accords de Munich, […] Turing fait partie des jeunes cerveaux appelés à suivre des cours de chiffre » (Cryptanalyse) contre « À partir de septembre 1938, Turing travaille à temps partiel pour la Government Code and Cypher School » (Cryptanalyse d'Enigma) ; la carte 8 ne date que les cours et ne contredit aucun passage",
+    "auteur du programme d'échecs : « En mai 1952, Turing écrit un programme de jeu d'échecs » puis « Le code original écrit par Turing et Champernowne » ; la carte 14 nomme Champernowne après la carte 1",
+    "incohérence mineure : « Il aurait pu également inhaler […] ; c'est de cette façon que, pour Copeland, il aurait ingéré ou inhalé » (« cette façon » renvoie à deux voies) ; la carte 18 reprend la formule attribuée à Copeland",
+    "superlatifs non attribués de la source : « ce qui est sans doute le premier projet détaillé d'un ordinateur », « l'un des tout premiers véritables ordinateurs », ELIZA « sera le premier à donner l'illusion », bombe « l'outil fondamental le plus automatisé », « aucun expert d'Alan Turing » ; aucun n'est repris dans l'histoire corrigée (la carte 19 nomme Copeland et Hodges au lieu de « aucun expert »)"
+  ],
+  "remarques": [
+    "Article non labellisé (label null, 90 références, aucun bandeau) : attributions et superlatifs contrôlés avec rigueur accrue.",
+    "Carte 1 jugée conforme sans date ; à la demande de la coordination, « en mai 1952 » est rétabli et rattaché à l'écriture du programme comme dans la source (« En mai 1952, Turing écrit un programme de jeu d'échecs »), pas à la simulation ; extrait étendu au début de la phrase (295 caractères) ; « lui-même » retiré pour ne pas allonger.",
+    "Cohérence échecs : pas de contradiction avec programme-de-dames-de-christopher-strachey (Turochamp « théorisé » en 1948) ni avec programme-d-echecs-de-dietrich-prinz (Prinz fonctionnel en novembre 1951, « seul le précède le Turochamp […] théorique ») : ici 1952 date l'écriture et la partie simulée à la main ; aucune carte ne présente ce programme comme le premier programme d'échecs ni ne revendique de primauté.",
+    "Enigma (cartes 8 et 9) cohérentes avec marian-rejewski : apport polonais et français mentionné, bombe « plus efficace que la bomba polonaise », capacité doublée par Welchman ; aucune primauté contredite.",
+    "Mort : la source donne « mort le 7 juin 1954 » (introduction) et « retrouvé […] le 8 juin 1954 » : dates compatibles (décès et découverte) ; la carte 17 dit « retrouve […] le 8 juin » et garde le conditionnel sur la pomme et l'absence de certitude ; suicide attribué à l'autopsie, accident attribué à Copeland, thèse de Dawkins contestée par Copeland et Hodges.",
+    "Condamnation (cartes 15-16) : termes de la source (« indécence manifeste et de perversion sexuelle », Criminal Law Amendment Act 1885, « incarcération ou castration chimique », traitement d'un an) ; grâce datée du 24 décembre 2013 (carte 20).",
+    "Carte 13 conforme : « tente de définir une épreuve permettant de qualifier une machine de « consciente » » et le « pari » des cinquante ans sont repris mot pour mot de la source, qui les rattache à Turing.",
+    "Carte 6 examinée : « son travail » après « celle d'Alonzo Church » se rattache à Turing par la concessive (« Bien que sa preuve… ») : jugée conforme.",
+    "Pour une prochaine vérification de programme-de-dames-de-christopher-strachey : sa carte 4 dit l'ACE « élaboré et construit par Alan Turing », alors que cette source dit que Turing ne s'entend pas avec les ingénieurs du NPL chargés de le construire, qui préfèrent un prototype plus modeste.",
+    "Image img1 (portrait de Turing en 1936 à Princeton, « Photographe inconnu », domaine public) : vignette 500 px vue, portrait d'époque conforme à la couverture et à la carte 4 (1936) ; auteur, licence et page_commons identiques à la source ; gardée.",
+    "Longueur inchangée : 20 cartes, 1 168 mots."
+  ]
+}
