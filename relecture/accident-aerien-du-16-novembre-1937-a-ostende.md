@@ -195,11 +195,11 @@ La Sabena dit avoir demandé au pilote de ne pas se poser à Steene et de gagner
 
 ## Carte 18
 
-Le prince Louis ne se remet jamais complètement de la mort de sa famille, « coup du sort inconcevable » selon ses mots. Avec Margaret, il adopte sa nièce Jeanne, qui meurt d'une méningite le 14 juin 1939. La lignée des Hesse-Darmstadt s'éteint à la mort de Louis, en 1968. En 1960, il a toutefois adopté son cousin Maurice de Hesse : le titre grand-ducal revient ainsi aux Hesse-Cassel.
+Le prince Louis ne se remet jamais complètement de la mort de sa famille, « coup du sort inconcevable » selon ses mots. Malgré les soins de Louis et Margaret, leur nièce Jeanne meurt d'une méningite le 14 juin 1939. La lignée des Hesse-Darmstadt s'éteint à la mort de Louis, en 1968. En 1960, il a toutefois adopté son cousin Maurice de Hesse : le titre grand-ducal revient ainsi aux Hesse-Cassel.
 
 <details><summary>Extrait source</summary>
 
-> Seul enfant de Georges-Donatus et Cécile à n'avoir pas pris part au voyage en avion, Jeanne, âgée d'un an, est hébergée après l'accident avec sa gouvernante chez Théodora de Grèce à Salem, au bord du lac de Constance. Théodora a elle-même trois enfants d'environ le même âge et avait déjà accueilli Louis et Alexandre en 1936. Une fois rentrés à Darmstadt, Louis et Margaret adoptent leur nièce. En dépit de leurs soins, l'enfant meurt cependant d'une méningite moins de deux ans plus tard, le 14 juin 1939.
+> En dépit de leurs soins, l'enfant meurt cependant d'une méningite moins de deux ans plus tard, le 14 juin 1939.
 Louis ne parvient jamais à se remettre complètement de la mort accidentelle de sa famille, qu'il qualifie de « coup du sort inconcevable » dans un communiqué publié le 1er décembre 1937 dans les journaux de Darmstadt. Des années plus tard, il exprime encore sa tristesse dans des lettres et des poèmes. Une nouvelle action en justice intentée par Louis pour dommages-intérêts est rejetée par un tribunal de Bruxelles en 1958. Louis et Margaret n'ayant pas d'enfants, la lignée des Hesse-Darmstadt s'éteint à sa mort en 1968. En 1960, Louis a toutefois adopté son cousin Maurice de Hesse, fils de Philippe de Hesse-Cassel. Le titre grand-ducal revient ainsi à la branche des Hesse-Cassel.
 
 </details>

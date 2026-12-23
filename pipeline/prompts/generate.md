@@ -102,7 +102,8 @@ Chaque carte porte un `extrait_source` : le passage de la source qui prouve ce q
 - L'extrait doit couvrir **toutes** les affirmations de la carte. Si une carte combine deux
   faits éloignés dans l'article, scinde-la en deux cartes ou retire un des faits.
 - Prends le passage **le plus court** qui couvre la carte : visé ≤ 500 caractères, 800 au
-  maximum. Un extrait qui dépasse 800 caractères signale une carte qui en dit trop : scinde-la.
+  maximum. Un extrait qui dépasse 800 caractères signale une carte qui en dit trop : scinde-la ou
+  allège-la (`validate.py` refuse au-delà de 800).
 - Un extrait peut franchir un saut de paragraphe, jamais un titre de section.
 - Les cartes se lisent dans l'ordre : une carte peut s'appuyer sur ce qu'une carte **précédente**
   a déjà établi et prouvé (qui est « il », qui est « son époux », de quel lieu parle « y »).

@@ -34,7 +34,7 @@ Christopher Strachey naît en 1916, fils du cryptographe britannique Oliver Stra
 
 ## Carte 4
 
-Le NPL accueille le prototype d'ordinateur Automatic Computing Engine, élaboré et construit par Alan Turing à partir de 1945. Mais le projet traîne de longs mois, pour des raisons techniques, politiques et économiques. Turing, découragé et peu diplomate, abandonne ce projet très ambitieux en 1947.
+Le NPL accueille le projet d'ordinateur Automatic Computing Engine, élaboré par Alan Turing à partir de 1945. Mais le projet traîne de longs mois, pour des raisons aussi bien techniques que politiques et économiques. Turing, découragé et peu diplomate, abandonne ce projet très ambitieux en 1947.
 
 <details><summary>Extrait source</summary>
 
@@ -97,12 +97,11 @@ Néanmoins, les encouragements de Turing sont cruciaux pour Strachey qui parvien
 
 ## Carte 10
 
-En outre, Turing apprécie Strachey, qui a su amener des idées nouvelles du King's College dans l'atmosphère purement technique du laboratoire de Manchester, d'autant plus qu'ils se comportent de la même manière et ont le même sens de l'humour. Strachey apporte de nombreuses améliorations et finit le portage du programme de dames. En juillet 1952, le programme peut enfin jouer une partie complète à une vitesse raisonnable.
+À Manchester, Strachey bénéficie d'une réputation de « formidable » développeur. Il apporte de nombreuses améliorations au programme de dames et en finit le portage. En juillet 1952, le programme peut enfin jouer une partie de dames complète à une vitesse raisonnable. Il fait plus de 20 pages de long et comporte plus de 1 000 instructions.
 
 <details><summary>Extrait source</summary>
 
-> En outre, Turing apprécie Strachey, qui a su amener des idées nouvelles du King's College dans l'atmosphère purement technique du laboratoire de Manchester, d'autant plus qu'ils se comportent de la même manière et ont le même sens de l'humour. Parallèlement en 1952, ils s'amusent tous les deux à réaliser un programme sur le Mark I qui rédige des lettres d'amour au contenu aléatoire, grâce aux nombres aléatoires et à des morceaux de textes pré-enregistrés. En outre, Turing réussit à convaincre Strachey de réaliser deux programmes audio, les premiers du genre, qui permettent de jouer de la musique sur un ordinateur, notamment In the Mood de Glenn Miller et Baa, Baa, Black Sheep.
-Au départ, les autres membres du laboratoire sont amusés de voir que Strachey veut dès le début passer son programme sur bande perforée, pensant naïvement que le premier venu peut réussir du premier coup. Cependant, après la rectification de quelques erreurs, le programme fonctionne, au grand étonnement de tout le monde, et joue God Save the King sur un haut-parleur. À partir de là, Strachey bénéficie d'une réputation de « formidable » développeur. Le programme fait plus de 20 pages de long et comporte plus de 1 000 instructions. Strachey apporte de nombreuses améliorations et finit le portage du programme de dames qui, en juillet 1952, peut enfin jouer une partie de dames complète à une vitesse raisonnable.
+> À partir de là, Strachey bénéficie d'une réputation de « formidable » développeur. Le programme fait plus de 20 pages de long et comporte plus de 1 000 instructions. Strachey apporte de nombreuses améliorations et finit le portage du programme de dames qui, en juillet 1952, peut enfin jouer une partie de dames complète à une vitesse raisonnable.
 
 </details>
 

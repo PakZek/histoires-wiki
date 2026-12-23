@@ -32,7 +32,6 @@ Chaque message Enigma est chiffré avec des positions de départ des rotors, cho
 <details><summary>Extrait source</summary>
 
 > Pour des raisons de sécurité, chaque message est chiffré en utilisant différentes positions de départ des rotors, sélectionnées par l'opérateur. Ce message est composé de trois lettres. Pour le transmettre à l'opérateur destinataire, l'opérateur d'envoi commence le message en envoyant le paramètre du message sous une forme déguisée : un indicateur à six lettres. L'indicateur est créé à l'aide de l'Enigma avec ses rotors réglés sur un réglage de base, global et commun pour la journée, partagé par tous les opérateurs. La manière particulière dont l'indicateur est construit introduit une faille dans le chiffrement.
-Par exemple, si l'opérateur choisit le paramètre KYG pour un message, il commence par régler les rotors de l'Enigma sur le réglage de base, ce qui peut être GBL ce jour-là, puis chiffre le réglage du message sur l'Enigma à deux reprises, c'est-à-dire en entrant KYGKYG (ce qui peut donner quelque chose comme QZKBLX à la sortie).
 
 </details>
 

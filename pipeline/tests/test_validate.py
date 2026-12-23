@@ -88,6 +88,11 @@ def test_extrait_trop_court_rejete(histoire, source, validateur):
     assert any("trop court" in e for e in erreurs(histoire, source, validateur))
 
 
+def test_extrait_trop_long_rejete(histoire, source, validateur):
+    histoire["cartes"][0]["extrait_source"] = "x" * 801
+    assert any("carte 1" in e and "trop long" in e for e in erreurs(histoire, source, validateur))
+
+
 def test_revision_differente_rejetee(histoire, source, validateur):
     source["revision"] = REVISION + 1
     assert any("revision_wiki" in e for e in erreurs(histoire, source, validateur))

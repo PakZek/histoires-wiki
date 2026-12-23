@@ -153,12 +153,11 @@ En 2024, Hinton reçoit le prix Nobel de physique, conjointement avec le physici
 
 ## Carte 15
 
-Hinton dit avoir été longtemps trop optimiste sur les effets économiques de l'IA : en 2018, il pensait que de plus en plus de choses routinières seraient remplacées par des systèmes d'IA. En 2023, il change d'avis : les technologies d'IA « bouleverseront à terme le marché du travail » et remplaceront plus que de simples tâches ingrates. En 2024, il dit que le gouvernement britannique devra établir un revenu de base face aux inégalités.
+Hinton a d'abord pensé que de plus en plus de choses routinières seraient remplacées par des systèmes d'IA, sans que l'IA générale rende les humains redondants. En 2023, il change d'avis : les technologies d'IA « bouleverseront à terme le marché du travail » et remplaceront plus que de simples tâches ingrates. En 2024, il dit que le gouvernement britannique devra établir un revenu de base face à l'impact de l'IA sur les inégalités.
 
 <details><summary>Extrait source</summary>
 
-> Geoffrey Hinton explique avoir été longtemps trop optimiste quant aux effets économiques de l'IA.
-En 2018 il expliquait que : « l'expression intelligence artificielle générale sous-entend qu'un seul robot va soudainement devenir plus intelligent que vous. Je ne pense pas que ce sera le cas. Je pense que de plus en plus des choses routinières que nous faisons vont être remplacées par des systèmes d'IA. » ; et il avait auparavant soutenu que l'IA générale ne rendra pas les humains redondants : « [L'IA du futur] saura beaucoup de choses sur ce que vous allez probablement vouloir faire… Mais elle ne vous remplacera pas » pensait-il alors.
+> Je pense que de plus en plus des choses routinières que nous faisons vont être remplacées par des systèmes d'IA. » ; et il avait auparavant soutenu que l'IA générale ne rendra pas les humains redondants : « [L'IA du futur] saura beaucoup de choses sur ce que vous allez probablement vouloir faire… Mais elle ne vous remplacera pas » pensait-il alors.
 Cependant, au vu des progrès exponentiels et très rapide de l'IA, en 2023, Hinton change d'avis, et alerte sur « le fait que les technologies d'IA bouleverseront à terme le marché du travail » et remplaceront plus que de simples tâches ingrates.En 2024, il dit que le gouvernement britannique devra établir un revenu de base pour faire face à l'impact de l'IA sur les inégalités
 
 </details>

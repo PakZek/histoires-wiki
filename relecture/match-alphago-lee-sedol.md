@@ -181,14 +181,12 @@ Après la victoire de Lee Sedol dans la quatrième partie, il paraît possible q
 
 ## Carte 18
 
-AlphaGo gagne toutes les parties sauf la quatrième. Le match est suivi, surtout en Asie, par plusieurs centaines de millions de spectateurs. Des spécialistes d'intelligence artificielle saluent une avancée significative des techniques d'apprentissage automatique. La Hanguk Kiwon, fédération coréenne de go, décerne à AlphaGo un titre honorifique de 9e dan professionnel, le plus haut grade existant.
+AlphaGo gagne toutes les parties sauf la quatrième. Le match voit la première victoire d'un programme face à un professionnel du plus haut niveau ; il est comparé au match d'échecs entre Deep Blue et Garry Kasparov en 1997. La créativité d'AlphaGo a surpris les meilleurs professionnels, qui déclarent devoir repenser certaines de leurs idées sur le go.
 
 <details><summary>Extrait source</summary>
 
 > AlphaGo a gagné toutes les parties sauf la quatrième. Ce match voit la première victoire d'un programme face à un professionnel du plus haut niveau, et a été pour cette raison comparé avec le match d'échecs historique entre Deep Blue et Garry Kasparov en 1997.
-Au cours de la rencontre, AlphaGo a fait preuve d'une créativité et d'une précision de lecture et d'évaluation qui ont surpris les meilleurs professionnels et les ont amenés à déclarer devoir repenser certaines de leurs idées sur le go. Lee Sedol a cependant réussi, au cours de la quatrième partie, à découvrir une faiblesse dans le jeu d'AlphaGo, remportant ainsi une victoire qu'il a déclarée être « sans prix ».
-Le match a été suivi, surtout en Asie, par plusieurs centaines de millions de spectateurs, suscitant un regain d'intérêt pour le go. Il a provoqué également de nombreuses réactions des spécialistes d'intelligence artificielle qui ont salué une avancée significative des techniques d'apprentissage automatique.
-À la suite de ce match, la Hanguk Kiwon (la fédération coréenne de go) a décerné à AlphaGo un titre honorifique de 9e dan (professionnel) – le plus haut grade existant
+Au cours de la rencontre, AlphaGo a fait preuve d'une créativité et d'une précision de lecture et d'évaluation qui ont surpris les meilleurs professionnels et les ont amenés à déclarer devoir repenser certaines de leurs idées sur le go.
 
 </details>
 

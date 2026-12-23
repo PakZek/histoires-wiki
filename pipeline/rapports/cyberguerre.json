@@ -35,7 +35,11 @@
     }
   ],
   "omissions": [],
-  "titre": { "verdict": "conforme", "probleme": "", "action": "" },
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
   "images_retirees": [],
   "omissions_ecartees": [
     {
@@ -72,6 +76,7 @@
     "Aucun remplissage relevé.",
     "Aucune autre histoire de content/stories ne traite de Stuxnet, de l'Estonie, de Shamoon ni de Mandiant : pas de conflit de primauté ou de chiffre.",
     "Longueur : 18 cartes, 1 145 mots avant correction, 1 098 après ; duree_min 5 inchangé.",
-    "Pas d'image dans la source ni dans l'histoire."
+    "Pas d'image dans la source ni dans l'histoire.",
+    "Correction de l'éditeur (contrôle des extraits) : cartes 6 et 7 fusionnées : l'extrait de l'ancienne carte 6 (1 174 caractères) affichait l'imputation non attribuée à Olympic Games ; la détection de juin 2010 par une société biélorusse et les premières versions de 2009 sont abandonnées."
   ]
 }

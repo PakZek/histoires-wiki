@@ -121,7 +121,7 @@ Dans la nouvelle, David n'a pas pu aller jusqu'à sa maison et ne sait pas si sa
 
 <details><summary>Extrait source</summary>
 
-> La nouvelle, quant à elle, se termine sur le départ des survivants vers Hartford, dont David croit avoir entendu le nom crachoté à la radio. Il n'y a que quatre passagers (cinq dans le film) : Billy, Amanda, Mme Reppler et David. Ils sont arrêtés dans un motel près d'une sortie d'autoroute et ils n'ont plus d'essence. David écrit tout ce qui s'est passé pour ceux qui découvriraient l'endroit et mentionne seulement qu'au cas où cela serait nécessaire, il ne lui reste que trois balles alors qu'ils sont quatre. Il n'a pas pu aller jusqu'à sa maison et ne sait pas si sa femme est vivante (alors que dans le film on la voit morte entourée d'une toile d'araignée). D'une certaine façon, le film raconte comment la nouvelle aurait pu se finir dans le pire des cas pour les protagonistes. Stephen King affirme avoir beaucoup apprécié la fin du film de Darabont et compte celui-ci parmi ses adaptations préférées de son œuvre aux côtés des Évadés et de Stand by Me.
+> Il n'a pas pu aller jusqu'à sa maison et ne sait pas si sa femme est vivante (alors que dans le film on la voit morte entourée d'une toile d'araignée). D'une certaine façon, le film raconte comment la nouvelle aurait pu se finir dans le pire des cas pour les protagonistes. Stephen King affirme avoir beaucoup apprécié la fin du film de Darabont et compte celui-ci parmi ses adaptations préférées de son œuvre aux côtés des Évadés et de Stand by Me.
 
 </details>
 

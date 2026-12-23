@@ -96,7 +96,7 @@ Patrick Seybold explique que l'usage frauduleux lié au piratage n'est « pour l
 <details><summary>Extrait source</summary>
 
 > Patrick Seybold explique, auprès des utilisateurs, que « l'usage frauduleux lié au piratage n'est pour le moment que spéculation et dément l'existence d'une liste en vente sur les réseaux frauduleux, et le fait que Sony se soit vu proposer un rachat ».
-Lors de la conférence du 1er mai 2011, Kazuo Hirai envisage un remboursement éventuel des utilisateurs abonnés au réseau. Le 2 mai 2011, la firme confirme sa certitude concernant l'utilisation frauduleuse des cartes bancaires, les pirates ne possédant pas les trois chiffres du cryptogramme visuel. Le quotidien américain New York Times s'appuie sur les propos d'un chercheur de la sécurité informatique, Kevin Stevens, et soutient que 2,2 millions de cartes bancaires étaient mis en vente sur des sites clandestins (pour une somme entre 50 000 et 100 000 dollars).
+Lors de la conférence du 1er mai 2011, Kazuo Hirai envisage un remboursement éventuel des utilisateurs abonnés au réseau. Le 2 mai 2011, la firme confirme sa certitude concernant l'utilisation frauduleuse des cartes bancaires, les pirates ne possédant pas les trois chiffres du cryptogramme visuel. Le quotidien américain New York Times s'appuie sur les propos d'un chercheur de la sécurité informatique, Kevin Stevens, et soutient que 2,2 millions de cartes bancaires étaient mis en vente sur des sites clandestins
 
 </details>
 
@@ -162,11 +162,11 @@ Kazuo Hirai annonce officiellement la phase de restauration du réseau, à comme
 
 ## Carte 16
 
-Les pertes étaient au départ estimées à 10 millions de dollars par semaine depuis la fermeture du réseau le 20 avril 2011. Nobuo Kurahashi, analyste de Mizuho Investors Securities, pensait que le piratage des serveurs pouvait coûter 1,2 milliard de dollars, alors que Yuji Fujimori, de Barclays Capital, estimait que les chiffres s'élèveraient à 2,7 milliards de dollars. Le bilan des pertes estime que le chiffre total s'élève à 170 millions de dollars.
+Nobuo Kurahashi, analyste de Mizuho Investors Securities, pensait que le piratage des serveurs pouvait coûter 1,2 milliard de dollars, alors que Yuji Fujimori, de Barclays Capital, estimait que les chiffres s'élèveraient à 2,7 milliards de dollars. Le bilan des pertes estime que le chiffre total s'élève à 170 millions de dollars.
 
 <details><summary>Extrait source</summary>
 
-> Les pertes étaient au départ estimées à 10 millions de dollars par semaine depuis la fermeture du réseau le 20 avril 2011. D'après le Ponemon Institute, institut spécialisée en sécurité informatique, l'addition maximum était évaluée entre 1,5 et 24 milliards de dollars, parmi le manque de bénéfices et les plaintes des consommateurs. Nobuo Kurahashi, analyste de Mizuho Investors Securities, pensait que le piratage des serveurs pouvait coûter 1,2 milliard de dollars, alors que Yuji Fujimori, de Barclays Capital, estimait que les chiffres s'élèveraient à 2,7 milliards de dollars (soit 1,9 milliard d'euros). La porte-parole de Sony, Kumie Tanaka, explique dans le Wall Street Journal, que la firme examine l'ampleur et les chiffres exacts des pertes causée par le PSNGate. Des petits commerces dépendant du réseau ont vu leurs ventes et bénéfices diminuer. L'entreprise Capcom commente que les pertes se comptent en millions de dollars. Le bilan des pertes estime que le chiffre total s'élève à 170 millions de dollars, soit 121 millions d'euros.
+> Nobuo Kurahashi, analyste de Mizuho Investors Securities, pensait que le piratage des serveurs pouvait coûter 1,2 milliard de dollars, alors que Yuji Fujimori, de Barclays Capital, estimait que les chiffres s'élèveraient à 2,7 milliards de dollars (soit 1,9 milliard d'euros). La porte-parole de Sony, Kumie Tanaka, explique dans le Wall Street Journal, que la firme examine l'ampleur et les chiffres exacts des pertes causée par le PSNGate. Des petits commerces dépendant du réseau ont vu leurs ventes et bénéfices diminuer. L'entreprise Capcom commente que les pertes se comptent en millions de dollars. Le bilan des pertes estime que le chiffre total s'élève à 170 millions de dollars, soit 121 millions d'euros.
 
 </details>
 

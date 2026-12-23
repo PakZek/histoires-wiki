@@ -1,6 +1,6 @@
 # Cyberguerre : de l'Estonie à Stuxnet, attaques et défenses dans le cyberespace
 
-*Informatique · 5 min · 18 cartes* — [article source](https://fr.wikipedia.org/wiki/Cyberguerre) (révision 241817474)
+*Informatique · 5 min · 17 cartes* — [article source](https://fr.wikipedia.org/wiki/Cyberguerre) (révision 241817474)
 
 ## Carte 1
 
@@ -62,17 +62,7 @@ En 2008, durant la guerre d'Ossétie du Sud, l'armée géorgienne et l'armée ru
 
 ## Carte 6
 
-En juin 2010, une société de sécurité de Biélorussie détecte le virus Stuxnet, dont les premières versions dateraient de 2009. Selon l'éditeur Symantec, il s'installe dans les systèmes Scada, des ordinateurs professionnels qui pilotent des systèmes automatiques comme la signalisation routière, le métro ou les ascenseurs.
-
-<details><summary>Extrait source</summary>
-
-> Détecté en juin 2010, par une société de sécurité de Biélorussie, le virus Stuxnet est issu du programme américain de cyber-attaque « Olympic Games », comme les deux autres virus Flame et DuQu. Ce programme de défense date de la fin 2006, il est le fruit d'une coopération entre la NSA américaine et l'unité 8200 israélienne. Les premières versions de Stuxnet dateraient de 2009. Il était porteur d'une mission stratégique, remplacer les frappes militaires préventives envisagées par Israël, afin de ralentir le programme nucléaire iranien, pour donner du temps aux négociations et pressions internationales sur la république islamique. Selon le Français Patrick Pailloux, directeur de l'ANSSI : Il semble que l'on a franchi le Rubicon s'agissant de « la première attaque majeure de cette nature ayant entraîné des destructions physiques affectant une infrastructure importante ». Selon l'éditeur Symantec, il s'installait dans les systèmes Scada — des ordinateurs professionnels — qui pilotent tous les systèmes automatiques (signalisation routière, métro, ascenseurs, etc.) mais ses véritables cibles étaient les centrifugeuses iraniennes de Natanz, un objectif militaire.
-
-</details>
-
-## Carte 7
-
-Mais, toujours selon Symantec, ses véritables cibles sont les centrifugeuses iraniennes de Natanz, un objectif militaire. Selon le Français Patrick Pailloux, directeur de l'ANSSI, il semble que l'on a franchi le Rubicon avec « la première attaque majeure de cette nature ayant entraîné des destructions physiques affectant une infrastructure importante ».
+Selon l'éditeur Symantec, le virus Stuxnet s'installe dans les systèmes Scada, des ordinateurs qui pilotent des systèmes automatiques comme le métro ou les ascenseurs. Ses véritables cibles sont les centrifugeuses iraniennes de Natanz, un objectif militaire. Pour Patrick Pailloux, directeur de l'ANSSI, il semble que l'on a franchi le Rubicon avec « la première attaque majeure de cette nature ayant entraîné des destructions physiques affectant une infrastructure importante ».
 
 <details><summary>Extrait source</summary>
 
@@ -80,7 +70,7 @@ Mais, toujours selon Symantec, ses véritables cibles sont les centrifugeuses ir
 
 </details>
 
-## Carte 8
+## Carte 7
 
 L'Iran est attaqué par Stuxnet, un ver informatique dont le but est d'infecter les systèmes des sites nucléaires de Natanz et de Bouchehr. Au moins un cinquième des centrifugeuses iraniennes sont détruites, ce qui ralentit d'un an la mise au point de la centrale nucléaire civile énergétique du pays. Selon Moscou, ce logiciel malveillant serait l'œuvre d'Israël et des États-Unis.
 
@@ -90,7 +80,7 @@ L'Iran est attaqué par Stuxnet, un ver informatique dont le but est d'infecter 
 
 </details>
 
-## Carte 9
+## Carte 8
 
 Le 1er septembre 2011, le laboratoire de sécurité de l'université de Budapest détecte DuQu, un ver espion dont les premières versions dateraient de 2008. Il partage des modules identiques avec Stuxnet et utilise des failles inconnues de Windows. Sa première mission : dérober des certificats numériques afin de se faire passer pour un logiciel inoffensif, et collecter des données. Des ordinateurs situés en Europe, aux Philippines et en Chine le contrôlent.
 
@@ -100,7 +90,7 @@ Le 1er septembre 2011, le laboratoire de sécurité de l'université de Budapest
 
 </details>
 
-## Carte 10
+## Carte 9
 
 En mai 2012, l'éditeur russe de logiciels de sécurité Kaspersky détecte le virus Flame, dont les premières versions dateraient de 2007. Il s'installe en détournant « Windows Update », la fonction qui met à jour automatiquement Windows. Son étude montre qu'il vient de la même équipe que Stuxnet et DuQu. Il a des modules communs avec eux, mais il est plus gros et plus complexe.
 
@@ -110,7 +100,7 @@ En mai 2012, l'éditeur russe de logiciels de sécurité Kaspersky détecte le v
 
 </details>
 
-## Carte 11
+## Carte 10
 
 Plus de 60 % des machines infectées par Flame, dans les centres industriels militaires, les centrales nucléaires et les usines de traitement de l'eau, sont situées en Iran. Parmi ses rôles : transmettre à l'attaquant des copies de documents sensibles et des mots de passe, et prendre le contrôle des webcams et des micros.
 
@@ -120,7 +110,7 @@ Plus de 60 % des machines infectées par Flame, dans les centres industriels mil
 
 </details>
 
-## Carte 12
+## Carte 11
 
 En août 2012, le virus Shamoon vise la compagnie pétrolière saoudienne Aramco et la compagnie gazière qatarie RasGas, et entraîne la destruction des quelque 30 000 ordinateurs d'Aramco. Selon le secrétaire américain à la Défense Leon Panetta, il s'agit « probablement de l'attaque la plus destructrice que le secteur privé ait jamais vécu ». Il estime qu'il existe désormais un risque de « cyber-Pearl Harbor ».
 
@@ -130,7 +120,7 @@ En août 2012, le virus Shamoon vise la compagnie pétrolière saoudienne Aramco
 
 </details>
 
-## Carte 13
+## Carte 12
 
 Fin septembre 2012, à la suite de la sortie sur le web du film L'Innocence des musulmans, six grandes banques américaines sont attaquées à l'aide d'un virus par un groupe de hackers. Ce groupe se réfère à Izz al-Din al-Qassam, prêcheur musulman antisioniste des années 1920 et 1930. Les Américains voient l'Iran derrière ces attaques. Mi-octobre 2012, le même virus attaque une grande banque française.
 
@@ -140,7 +130,7 @@ Fin septembre 2012, à la suite de la sortie sur le web du film L'Innocence des 
 
 </details>
 
-## Carte 14
+## Carte 13
 
 Fin janvier 2013, le New York Times révèle que des pirates informatiques espionnaient ses journalistes (53 micro-ordinateurs piratés) depuis le 25 octobre 2012, date à laquelle il a publié un article sur la fortune accumulée par le Premier ministre chinois Wen Jiabao. Dans les jours suivants, Bloomberg News, le Washington Post et le Wall Street Journal révèlent des attaques similaires. Dans les quatre cas, les traces mènent vers des adresses IP en Chine.
 
@@ -150,7 +140,7 @@ Fin janvier 2013, le New York Times révèle que des pirates informatiques espio
 
 </details>
 
-## Carte 15
+## Carte 14
 
 Dans un rapport publié le 18 février 2013, la société américaine de sécurité informatique Mandiant accuse l'Unité 61398 de l'armée chinoise d'être à l'origine, depuis 2006, d'une vaste opération de cyberespionnage. Selon cette accusation, l'opération vise à s'approprier des volumes considérables de données sensibles au sein de 141 entreprises et organisations, principalement anglo-saxonnes.
 
@@ -160,7 +150,7 @@ Dans un rapport publié le 18 février 2013, la société américaine de sécuri
 
 </details>
 
-## Carte 16
+## Carte 15
 
 En 2008, la France crée l'Agence nationale de la sécurité des systèmes d'information (ANSSI), et un livre blanc de la Défense est publié. Selon l'ancien ministre Jean-Marie Bockel, « l'ampleur de la menace » comme son caractère stratégique ont cependant été « largement sous-estimés ».
 
@@ -170,7 +160,7 @@ En 2008, la France crée l'Agence nationale de la sécurité des systèmes d'inf
 
 </details>
 
-## Carte 17
+## Carte 16
 
 En mai 2011, la Grande-Bretagne annonce se doter de capacités offensives en matière de cyberguerre, et plus seulement défensives. Nick Harvey, au ministère de la Défense, estime que « le cybermonde fera désormais partie du champ de bataille de l'avenir ». En France, une chaîne de commandement, placée sous l'autorité du chef d'état-major des armées, est mise en place pour organiser et conduire la cyberdéfense militaire à partir de 2014.
 
@@ -181,7 +171,7 @@ En France, une chaîne de commandement opérationnel interarmées et ministérie
 
 </details>
 
-## Carte 18
+## Carte 17
 
 En France, un Livre blanc de 2013 prescrit de développer une réserve opérationnelle, activable en cas de crise majeure. Dès 2013, le ministère des Armées identifie les principales entreprises françaises du cyberespace, qui bénéficient d'un plan de surveillance et de sécurisation. En 2016, le ministre de la Défense Jean-Yves Le Drian décide de former un nouveau corps d'armée cyber, dont le centre opérationnel est situé à Bruz, en Ille-et-Vilaine.
 

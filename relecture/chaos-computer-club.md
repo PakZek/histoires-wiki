@@ -42,7 +42,7 @@ Le club suit les principes énoncés en 1984 par Steven Levy dans L'Éthique des
 
 <details><summary>Extrait source</summary>
 
-> Les activités et la philosophie du Chaos Computer Club reposent sur les principes énoncés en 1984 par Steven Levy dans son livre L'Éthique des hackers, auxquels le club ajoute les deux dernières lignes :
+> reposent sur les principes énoncés en 1984 par Steven Levy dans son livre L'Éthique des hackers, auxquels le club ajoute les deux dernières lignes :
 
 L'accès aux ordinateurs — ainsi que tout ce qui peut vous apprendre quelque chose sur le fonctionnement du monde — doit être illimité et total.
 Toute information devrait être libre.
@@ -219,7 +219,7 @@ L'usage d'un tel logiciel est strictement encadré : un jugement de la cour cons
 
 <details><summary>Extrait source</summary>
 
-> Si le recours à un logiciel espion par les autorités n'est pas prohibé en soi, son utilisation est strictement encadrée par le jugement de la cour constitutionnelle allemande du 27 février 2008 : un tel dispositif ne devant être mis en place que dans le cas de circonstances exceptionnelles constatées par un juge et en aucun cas prendre le contrôle du système informatique visé, afin de ne pas porter atteinte à l'intégrité de la preuve. Le jugement de la cour oblige également que soit préservé le « noyau dur » de la vie privée (les sentiments ou les relations intimes).
+> son utilisation est strictement encadrée par le jugement de la cour constitutionnelle allemande du 27 février 2008 : un tel dispositif ne devant être mis en place que dans le cas de circonstances exceptionnelles constatées par un juge et en aucun cas prendre le contrôle du système informatique visé, afin de ne pas porter atteinte à l'intégrité de la preuve. Le jugement de la cour oblige également que soit préservé le « noyau dur » de la vie privée (les sentiments ou les relations intimes).
 Alors que l'affaire provoque une vague d'indignation de tout le spectre politique et des médias, le ministre de l'Intérieur Hans-Peter Friedrich appelle les Länder à suspendre l'utilisation de logiciels espions, le temps de vérifier leur conformité à la constitution.
 
 </details>

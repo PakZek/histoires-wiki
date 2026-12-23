@@ -168,7 +168,7 @@ Face aux obstacles, détection et suivi sont plus aisés dans la nappe laser 2D,
 
 <details><summary>Extrait source</summary>
 
-> Dans les deux modes de navigation, Air-Cobot est également capable de détecter, suivre, identifier et éviter les obstacles qui sont sur son chemin. Les données laser en provenance des Hokuyos et les données visuelles en provenance des caméras peuvent servir à la détection, au suivi et à l'identification. La détection et le suivi sont plus aisés dans la nappe laser bidimensionnelle. Tandis que l'identification est plus facile dans les images en provenance des caméras. Les deux modalités sont donc complémentaires. De plus l'information en provenance des lasers peut être utilisée pour délimiter des zones de travail dans l'image.
+> La détection et le suivi sont plus aisés dans la nappe laser bidimensionnelle. Tandis que l'identification est plus facile dans les images en provenance des caméras. Les deux modalités sont donc complémentaires. De plus l'information en provenance des lasers peut être utilisée pour délimiter des zones de travail dans l'image.
 Le robot a plusieurs possibilités de réponse face aux obstacles. Ces réponses vont dépendre de son environnement (couloir de navigation, zone de tarmac dégagée, environnement intérieur encombré...) au moment de la rencontre. Il peut s'arrêter et attendre que la voie se dégage, ou éviter un obstacle en employant une technique basée sur les spirales, ou effectuer une planification de trajectoire.
 
 </details>

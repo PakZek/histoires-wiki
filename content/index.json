@@ -1,12 +1,12 @@
 {
-  "version": 39,
+  "version": 40,
   "histoires": [
     {
       "id": "tour-eiffel",
       "titre": "La tour qu'Eiffel n'a pas conçue",
       "theme": "Architecture",
       "duree_min": 5,
-      "nb_cartes": 18,
+      "nb_cartes": 19,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg"
     },
     {
@@ -206,7 +206,7 @@
       "titre": "Cyberguerre : de l'Estonie à Stuxnet, attaques et défenses dans le cyberespace",
       "theme": "Informatique",
       "duree_min": 5,
-      "nb_cartes": 18,
+      "nb_cartes": 17,
       "couverture_url": null
     },
     {

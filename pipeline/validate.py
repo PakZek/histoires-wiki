@@ -4,7 +4,7 @@
 Bloque toute histoire qui ne respecte pas le contrat :
 - schéma JSON (pipeline/schema/story.schema.json) ;
 - nombre de cartes et longueur de chaque carte ;
-- chaque `extrait_source` est une citation exacte du texte source figé ;
+- chaque `extrait_source` est une citation exacte du texte source figé, de 30 à 800 caractères ;
 - la révision Wikipédia correspond à celle de la source ;
 - les images ont une licence autorisée, un auteur, et sont référencées correctement ;
 - content/index.json liste exactement les histoires vérifiées (rapport publiable ou corrigée).
@@ -41,6 +41,9 @@ MAX_CARTES = 20  # plafond validé en relecture humaine : pas plus long
 MIN_MOTS_CARTE = 45
 MAX_MOTS_CARTE = 75
 MIN_CARACTERES_EXTRAIT = 30
+# L'extrait est affiché au lecteur (fiche « Source ») : au-delà, la carte en dit trop ou
+# l'extrait déborde de ce qu'elle utilise. Cible donnée au générateur : ≤ 500.
+MAX_CARACTERES_EXTRAIT = 800
 MAX_MOTS_TOTAL = 1200  # plafond validé en relecture humaine : ~5 min, pas plus long
 MOTS_PAR_MINUTE = 220  # vitesse de lecture sur mobile, en français
 TOLERANCE_DUREE_MIN = 1
@@ -114,6 +117,11 @@ def valider_histoire(
         if len(normaliser(carte["extrait_source"])) < MIN_CARACTERES_EXTRAIT:
             erreurs.append(
                 f"carte {i} : extrait_source trop court (< {MIN_CARACTERES_EXTRAIT} caractères)"
+            )
+        if len(carte["extrait_source"]) > MAX_CARACTERES_EXTRAIT:
+            erreurs.append(
+                f"carte {i} : extrait_source trop long ({len(carte['extrait_source'])} caractères, "
+                f"maximum {MAX_CARACTERES_EXTRAIT})"
             )
 
     if total_mots > MAX_MOTS_TOTAL:

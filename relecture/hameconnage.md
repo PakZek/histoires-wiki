@@ -114,11 +114,11 @@ Cette technique d'hameçonnage est donc aujourd'hui minoritaire.
 
 ## Carte 10
 
-Une méthode plus élaborée utilise des caractères Unicode ayant l'apparence de lettres latines. Ainsi, l'adresse « www.pаypal.com », écrite avec l'un d'eux, a la même apparence que « www.paypal.com » mais est bien différente : elle renvoie vers un autre site. De même pour « www.airfrạnce.com », surtout si le navigateur souligne l'adresse. Ne pas afficher les caractères hors ASCII est une contre-mesure difficilement compatible avec l'internationalisation des noms de domaine.
+Certains caractères spéciaux ont l'apparence des lettres de l'alphabet latin. Ainsi, l'adresse « www.pаypal.com », écrite avec l'un d'eux, a la même apparence que « www.paypal.com » mais est bien différente : elle renvoie vers un autre site. De même pour « www.airfrạnce.com », surtout si le navigateur souligne l'adresse. Ne pas afficher les caractères hors ASCII est une contre-mesure difficilement compatible avec l'internationalisation des noms de domaine, qui requiert le jeu de caractères Unicode.
 
 <details><summary>Extrait source</summary>
 
-> Une méthode plus élaborée pour masquer le nom de domaine réel consiste à utiliser des caractères bien choisis parmi les dizaines de milliers de caractères du répertoire Unicode. En effet, certains caractères spéciaux ont l'apparence des caractères de l'alphabet latin. Ainsi, l'adresse web « http://www.pаypal.com/ » a la même apparence que « http://www.paypal.com/ », mais est pourtant bien différente car elle renvoie vers un site web différent. De même, http://www.airfrạnce.com aura la même apparence que « http://www.airfrance.com », surtout si le navigateur souligne l'adresse internet.
+> En effet, certains caractères spéciaux ont l'apparence des caractères de l'alphabet latin. Ainsi, l'adresse web « http://www.pаypal.com/ » a la même apparence que « http://www.paypal.com/ », mais est pourtant bien différente car elle renvoie vers un site web différent. De même, http://www.airfrạnce.com aura la même apparence que « http://www.airfrance.com », surtout si le navigateur souligne l'adresse internet.
 Une contre-mesure à cette attaque est de ne pas permettre l'affichage des caractères hors du répertoire ASCII, qui ne contient que les lettres de A à Z, les chiffres et de la ponctuation. Cette dernière contre-mesure est cependant difficilement compatible avec l'internationalisation des noms de domaine, qui requiert le jeu de caractères Unicode.
 
 </details>
