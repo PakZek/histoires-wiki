@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -240,6 +240,14 @@
       "duree_min": 5,
       "nb_cartes": 20,
       "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hitchbot_Goes_to_the_Fair_%2815844794490%29.jpg/1280px-Hitchbot_Goes_to_the_Fair_%2815844794490%29.jpg"
+    },
+    {
+      "id": "hiver-de-l-ia",
+      "titre": "Hivers de l'IA : l'enthousiasme, la déception, puis les budgets coupés",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 20,
+      "couverture_url": null
     },
     {
       "id": "kevin-mitnick",

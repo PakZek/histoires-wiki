@@ -1,0 +1,73 @@
+{
+  "id": "hiver-de-l-ia",
+  "revision_wiki": 241649792,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "Accroche, chronologie sans point de départ : « Dans les années 1980, Roger Schank et Marvin Minsky […] avertissent le monde des affaires […] Trois ans plus tard, l'industrie de l'IA commence à s'effondrer. » Dans la source, « (dans les années 1980) » qualifie l'enthousiasme, pas l'avertissement. Celui-ci est daté de 1984 (débat public à la réunion annuelle de l'AAAI ; « En 1987, trois ans après la prédiction de Minsky et Schank »). Sans cette date, « trois ans plus tard » ne se rattache à rien.",
+      "action": "« Dans les années 1980 » remplacé par « En 1984 » (deux mots de moins). L'extrait commence à « en 1984 lors d'un débat public » (810 caractères). Le reste de la carte n'a pas changé."
+    },
+    {
+      "numero": 5,
+      "verdict": "imprecis",
+      "probleme": "Nuance perdue et connecteur non soutenu (pas du remplissage) : « On sait pourtant déjà que les perceptrons multicouches échappent à ces critiques. » La carte omet ce que la source ajoute dans la même phrase : « personne dans les années 1960 ne savait comment entraîner un perceptron multicouche ». Le « pourtant » laisse croire qu'une solution disponible a été ignorée, ce qui est une idée fausse pour un ingénieur.",
+      "action": "Remplacé par « On sait déjà que les perceptrons multicouches échappent à ces critiques, mais pas comment les entraîner. » C'est fidèle à la source sans reprendre l'absolu non attribué « personne ». La rétropropagation (« encore loin d'être inventée ») n'est pas mentionnée, voir remarques."
+    },
+    {
+      "numero": 11,
+      "verdict": "imprecis",
+      "probleme": "La carte recopie un côté d'une contradiction de la source : « S'estimant dupée, la DARPA annule en 1974 un contrat de trois millions de dollars par an. » La section SUR situe la fin du projet en 1976 : Carnegie Mellon y présente HEARSAY-II et HARPY. Le résumé, lui, donne « 1971-1975 ». Lue à la suite, la carte fait croire que le travail de Carnegie Mellon s'arrête en 1974. Il y a aussi un référent ambigu : « L'équipe de Carnegie Mellon en développe un », où « en » fait du système livré un des systèmes promis.",
+      "action": "« en 1974 » retiré : la carte garde l'annulation d'« un contrat », sans date ni fin de programme. « en développe un » remplacé par « développe un système » (même nombre de mots)."
+    }
+  ],
+  "omissions": [],
+  "titre": {
+    "verdict": "conforme",
+    "probleme": "",
+    "action": ""
+  },
+  "images_retirees": [
+    {
+      "id": "img2",
+      "raison": "Couverture retirée sur décision éditoriale. C'est une icône de cerveau générée par DALL-E 3 en janvier 2024 : une illustration générée par IA, non documentaire, n'est pas une couverture acceptable pour un récit historique. Aucune carte ne l'utilisait : « couverture » est supprimée et « images » vaut [], comme dans cyberguerre.json."
+    }
+  ],
+  "omissions_ecartees": [
+    {
+      "sujet": "second hiver majeur jusqu'en 2000 et mauvaise réputation de l'IA au début des années 2000 (chercheurs qui rebaptisent leurs travaux, Bostrom, Brooks)",
+      "raison": "Le lecteur est moins informé de la période 1992-2012, mais rien de ce qui est raconté n'en devient faux."
+    },
+    {
+      "sujet": "périodes des deux hivers majeurs données dans l'introduction (1974-1980, 1987-2000)",
+      "raison": "Les cartes datent chaque épisode : le lecteur n'en tire pas d'idée fausse."
+    },
+    {
+      "sujet": "SCI orientée aussi vers le calcul intensif et la microélectronique",
+      "raison": "Compression : la carte 18 parle du financement de l'IA par la SCI, ce qui est exact."
+    },
+    {
+      "sujet": "résultats de HARPY en 1976 et marché de la reconnaissance vocale (4 milliards de dollars en 2001)",
+      "raison": "Coupe. La carte 11 n'affirme plus de date de fin et ne contredit donc pas ce passage."
+    },
+    {
+      "sujet": "débat BBC (Michie, McCarthy, Gregory), étude de la DARPA, exigences d'Alvey qui déplaisent à l'international, chiffres du boom des années 2020",
+      "raison": "Coupes sans effet sur le fil."
+    }
+  ],
+  "erreurs_source": [
+    "Contradiction sur SUR : « en 1974, elle annule un contrat de trois millions de dollars par an » (section La débâcle du programme SUR). Pourtant, « À la fin du projet, en 1976 », Carnegie Mellon présente deux systèmes, et le résumé donne « 1971-1975 ». La carte 11 ne tranche pas.",
+    "Section Rapport Lighthill : « Il conclut que rien de ce qui était fait en IA ne pouvait être fait dans d'autres sciences » est peu cohérent. Le sens est vraisemblablement inversé (double négation perdue). La carte 7 évite la phrase.",
+    "« l'industrie de l'IA, qui pesait plusieurs milliards de dollars » (introduction) et « Une industrie entière, évaluée à un demi-milliard de dollars » (machines LISP) ne désignent pas le même périmètre. Les cartes 1 et 15 ne reprennent que le second chiffre, rattaché aux machines LISP."
+  ],
+  "remarques": [
+    "Le texte reste à 20 cartes et 1 194 mots. Les ajouts de la carte 5 (+4 mots) sont compensés par les coupes des cartes 1 et 11 (−2 chacune).",
+    "Carte 3 : le conditionnel « serait devenu », là où la source écrit « il est devenu », reprend le statut « apocryphe » que donne la source. Jugé conforme.",
+    "Carte 19 : « jamais livrés » est gardé. La source le dit de ces deux projets (« qui ne seront jamais livrés », au pluriel). C'est un fait précis sur deux projets nommés, pas une généralisation.",
+    "Cartes 12-13 (Thomas Haigh) : les deux cartes sont justifiées et attribuées. La carte 12 donne la thèse et l'indicateur, la carte 13 les chiffres. La question rhétorique de la carte 13 figure dans la citation de Haigh, ce n'est pas du remplissage. Sans ce point de vue contraire, l'existence d'un hiver dans les années 1970 passerait pour incontestée.",
+    "Carte 20 : présent de narration daté (2012, 2022, janvier 2023). Aucun état n'est présenté comme actuel.",
+    "Cohérence : la carte 5 ne dit pas que la rétropropagation était « encore loin d'être inventée ». geoffrey-hinton.json date sa première forme (Linnainmaa) de 1970.",
+    "Dates et montants vérifiés tels que la source les donne : ALPAC 1964/1966 et 20 millions de dollars, Lighthill 1973, ARPA/DARPA et amendement Mansfield 1969, machines LISP 1987 et début des années 1990, cinquième génération 1981 avec 850 millions de dollars et fin au 1er juin 1992, SCI 1983/1985 avec 92 projets, 60 institutions et 100 millions de dollars, Schwarz 1987."
+  ]
+}
