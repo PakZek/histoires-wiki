@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "histoires": [
     {
       "id": "tour-eiffel",
@@ -296,6 +296,14 @@
       "duree_min": 5,
       "nb_cartes": 18,
       "couverture_url": null
+    },
+    {
+      "id": "yann-le-cun",
+      "titre": "Yann Le Cun, des chèques lus par des réseaux de neurones au débat sur les risques de l'IA",
+      "theme": "Informatique",
+      "duree_min": 5,
+      "nb_cartes": 17,
+      "couverture_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Yann_LeCun_-_2025_%28cropped%29.jpg/1280px-Yann_LeCun_-_2025_%28cropped%29.jpg"
     },
     {
       "id": "chartreux-cheval",

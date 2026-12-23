@@ -1,0 +1,47 @@
+{
+  "id": "yann-le-cun",
+  "revision_wiki": 242558054,
+  "verdict": "corrigee",
+  "cartes": [
+    {
+      "numero": 1,
+      "verdict": "imprecis",
+      "probleme": "« Dans les années 1990, au Crédit mutuel de Bretagne, des chèques sont lus par des réseaux de neurones » : la date est déplacée ; la source date des années 1990 la contribution de Le Cun aux réseaux convolutifs, pas la lecture des chèques, dite seulement « rapide » ; « conçus pour la reconnaissance d'image » prête aussi une finalité de conception aux réseaux convolutifs en général",
+      "action": "date rattachée à la contribution de Le Cun (« Dans les années 1990, Yann Le Cun… a contribué à les développer »), « conçus » retiré ; fait frappant gardé en tête, « a contribué » conservé (aucune invention personnelle)"
+    }
+  ],
+  "omissions": [],
+  "titre": { "verdict": "conforme", "probleme": "", "action": "" },
+  "images_retirees": [],
+  "omissions_ecartees": [
+    {
+      "sujet": "critique des LLM et promotion des architectures JEPA (« ne travaillez pas sur les LLM », conférence de Genève, octobre 2024)",
+      "raison": "position technique hors du fil des risques et de la régulation ; JEPA est présenté carte 9, l'absence ne fausse pas le sujet"
+    },
+    {
+      "sujet": "« Il est opposé à toute régulation de l'intelligence artificielle qu'il qualifie d'anachronisme » et plaidoyer pour une infrastructure ouverte à l'instar de Linux",
+      "raison": "passage contredit par celui sur l'ONU ; la carte 16 présente seulement la position datée de décembre 2024, sans trancher ni généraliser"
+    },
+    {
+      "sujet": "« Son rôle dans la popularisation de l'apprentissage profond ne lui est pas contesté »",
+      "raison": "la carte 5 rapporte le reproche de « quelques auteurs » avec sa portée exacte (prédécesseurs ignorés ou passés sous silence) ; pas d'idée fausse sur ses contributions"
+    },
+    {
+      "sujet": "académies, doctorats honoris causa, Légion d'honneur, astéroïde, livres",
+      "raison": "coupe qui laisse seulement le lecteur moins informé"
+    }
+  ],
+  "erreurs_source": [
+    "contradiction : « Il est opposé à toute régulation de l'intelligence artificielle qu'il qualifie d'anachronisme » (Travaux) contre la défense devant l'ONU, en décembre 2024, d'une « gouvernance inclusive et transparente » avec critique des seules « tentatives de régulation trop centralisées ou alarmistes »",
+    "primauté non attribuée : « il conçoit le premier réseau de neurones convolutif (CNN LeNet) » ; la carte 4 omet « premier »",
+    "chronologie douteuse : DjVu et la reconnaissance de chèques présentés « ensuite », avant la conception de LeNet en 1989 ; la carte 4 suit l'ordre de la source sans « ensuite »",
+    "l'article compte une « référence nécessaire » non localisable dans le texte extrait"
+  ],
+  "remarques": [
+    "Personne vivante, article non labellisé : prises de position toutes attribuées et datées (cartes 10 à 13, 16) ; carte 14, non datée, garde l'accusation à Altman, Hassabis et Amodei attribuée (« à ses yeux »), au temps de la source.",
+    "Carte 8 : le prix Harold-Pender est un fait de la liste des prix de la source, sans appréciation ; ce n'est pas du remplissage au sens de verify.md, carte gardée (« Pour l'année 2018 » reste cohérent avec la remise du 27 mars 2019, carte 2).",
+    "Carte 17 : « il lance la startup AMI-Labs » pour « il fonde » (source) et « cofondateur » (introduction) : compatible avec les deux, conforme ; aucun poste n'est présenté comme actuel.",
+    "Cohérence avec geoffrey-hinton : prix Turing « de 2018 » reçu en 2019 avec Bengio et Le Cun ; aucune contradiction.",
+    "Images img1 (portrait 2025, couverture et carte 2) et img4 (portrait 2018, carte 5) vues en vignette 500 px : portraits d'un homme, nom de fichier et page Commons au nom de Yann LeCun, CC BY-SA 2.0, auteur, licence et page_commons identiques à la source ; cartes de présentation générale, pas d'événement daté illustré."
+  ]
+}
